@@ -43,7 +43,7 @@ def main():
             for accession,day,form,doc in zip(*(recent.get(k,[]) for k in ('accessionNumber','filingDate','form','primaryDocument'))):
                 if day<CUTOFF or form not in FORMS:continue
                 if accession in records:continue
-                records[accession]={"accession":accession,'fund':f['name'],'cik':f['cik'],'form':form,'filing_date':day,'url':f'https://www.sec.gov/Archives/edgar/data/{int(f["cik"]):010d}/{accession.replace("-","")}/{doc}','state':'queued','findings':[]}
+                records[accession]={"accession":accession,'fund':f['name'],'cik':f['cik'],'form':form,'filing_date':day,'url':f'https://www.sec.gov/Archives/edgar/data/{int(f["cik"])}/{accession.replace("-","")}/{doc}','state':'queued','findings':[]}
         except Exception as e:errors.append({'fund':f['name'],'message':str(e)})
     def priority(r):
         form=r['form']
