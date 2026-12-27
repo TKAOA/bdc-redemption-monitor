@@ -2,7 +2,8 @@
 import csv,json,os,time,urllib.request,urllib.error
 from datetime import datetime,timezone,timedelta
 from pathlib import Path
-from filing_parser import parse,results_8k,PARSER_VERSION
+from filing_parser import parse,results_8k
+from filing_enrichment import enrich_tender_amendment,PARSER_VERSION
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'data'
 USER_AGENT=os.environ.get('SEC_USER_AGENT','').strip()
@@ -47,11 +48,14 @@ def main():
     def priority(r):
         form=r['form']
         return 0 if form in ('SC TO-I/A','SC TO-T/A') else 1 if form in ('SC TO-I','SC TO-T') else 2 if form=='8-K' else 3
-    pending=sorted((r for r in records.values() if r['state']!='read' or r.get('parser_version',0)<PARSER_VERSION),key=lambda r:(priority(r),-int(r['filing_date'].replace('-',''))))
+    pending=sorted((r for r in records.values() if r['state']!='read' or r.get('parser_version',0)<PARSER_VERSION or (r['form'] in ('SC TO-I/A','SC TO-T/A') and r.get('exhibit_enrichment_version',0)<1)),key=lambda r:(priority(r),-int(r['filing_date'].replace('-',''))))
     for n,r in enumerate(pending[:MAX_DOCS],1):
         print(f'parse {n}/{min(MAX_DOCS,len(pending))} {r["form"]} {r["fund"]}',flush=True)
         try:
             r['findings']=parse(fetch(r['url']),r['form'],r['filing_date'])
+            if r['form'] in ('SC TO-I/A','SC TO-T/A'):
+                r['findings']=enrich_tender_amendment(r, r['findings'], fetch)
+                r['exhibit_enrichment_version']=1
             r['state']='read';r['parser_version']=PARSER_VERSION;r.pop('error',None)
         except Exception as e:
             r['state']='error';r['error']=str(e)
