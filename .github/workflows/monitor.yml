@@ -28,9 +28,6 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install dependencies
-        run: pip install -r requirements.txt
-
       - name: Scan SEC filings
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
@@ -42,8 +39,7 @@ jobs:
       - name: Save updated data
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email \
-            "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add data/
 
