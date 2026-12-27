@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:27:47.270693+00:00",
+  "updated_at": "2026-12-27T13:37:16.681837+00:00",
   "filings": [
     {
       "accession": "0001193125-26-505277",
@@ -14,14 +14,17 @@
           "headline": "tender results reported",
           "detail": "The Fund expects to announce the final results of its tender offer at a later date.",
           "evidence": "The Fund expects to announce the final results of its tender offer at a later date.",
-          "category": "tender",
-          "period": null
+          "category": "result",
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly",
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-505271",
@@ -31,10 +34,24 @@
       "filing_date": "2026-12-21",
       "url": "https://www.sec.gov/Archives/edgar/data/1851322/000119312526505271/d209612dsctoia.htm",
       "state": "read",
-      "findings": [],
+      "findings": [
+        {
+          "headline": "repurchase figures disclosed · review",
+          "detail": "offer limit percent: 5% · expiration date: December 4, 2026",
+          "evidence": "2 supplements and amends the Issuer Tender Offer Statement on Schedule TO originally filed on November 3, 2026 (together with any subsequent amendments and supplements thereto, the “Statement”) by North Haven Private Income Fund A LLC (the “Company”) in connection with an offer by the Company to purchase up to 737,508 of its outstanding Class I Units (the “Units”), representing approximately 5% of its outstanding Units as of September 30, 2026 at a price equal to the net asset value per Unit as of December 11, 2026, upon the terms and subject t",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "offer_limit_percent": "5%",
+            "expiration_date": "December 4, 2026"
+          },
+          "review_required": true
+        }
+      ],
       "feeds": [
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-505004",
@@ -46,23 +63,40 @@
       "state": "read",
       "findings": [
         {
+          "headline": "repurchase figures disclosed · review",
+          "detail": "requested shares: 0 · repurchased shares: 0",
+          "evidence": "No Shares were validly tendered prior to the expiration of the Offer. As a result, the Fund has accepted no Shares for purchase pursuant to the Offer.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_shares": "0",
+            "repurchased_shares": "0"
+          },
+          "review_required": true
+        },
+        {
           "headline": "no shares tendered",
           "detail": "No Shares were validly tendered prior to the expiration of the Offer.",
           "evidence": "No Shares were validly tendered prior to the expiration of the Offer.",
-          "category": "tender",
-          "period": null
+          "category": "result",
+          "period": null,
+          "metrics": {},
+          "review_required": true
         },
         {
           "headline": "no shares accepted",
           "detail": "As a result, the Fund has accepted no Shares for purchase pursuant to the Offer.",
           "evidence": "As a result, the Fund has accepted no Shares for purchase pursuant to the Offer.",
-          "category": "tender",
-          "period": null
+          "category": "result",
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-504338",
@@ -75,7 +109,8 @@
       "findings": [],
       "feeds": [
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-503260",
@@ -90,21 +125,26 @@
           "headline": "tender offer expired",
           "detail": "Prior to the expiration of the tender offer, approximately 15,957 Class I shares were validly tendered, representing 0.04% of the Fund's outstanding shares as of September 30, 2026.",
           "evidence": "Prior to the expiration of the tender offer, approximately 15,957 Class I shares were validly tendered, representing 0.04% of the Fund's outstanding shares as of September 30, 2026.",
-          "category": "tender",
-          "period": null
+          "category": "result",
+          "period": null,
+          "metrics": {},
+          "review_required": true
         },
         {
           "headline": "distribution announced",
           "detail": "December 2026 Distributions On December 18, 2026, the Fund declared a regular distribution for the Shares in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee* Net Distribution ",
-          "evidence": "December 2026 Distributions On December 18, 2026, the Fund declared a regular distribution for the Shares in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee* Net Distribution Class I Shares $ 0.1875 $ 0.00 $ 0.1875 On December 18, 2026, the Fund also declared a special distribution for the Shares in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee* Net Distribution Class I Shares $ 0.0300",
+          "evidence": "December 2026 Distributions On December 18, 2026, the Fund declared a regular distribution for the Shares in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee* Net Distribution Class I Shares $ 0.1875 $ 0.00 $ 0.1875 On December 18, 2026, the Fund also declared a special distribution for the Shares in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee* Net Distribution Class I Shares $ 0.0300 $ 0.00 $ 0.0300 The regular and special distribut",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly",
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001140361-26-048247",
@@ -116,17 +156,31 @@
       "state": "read",
       "findings": [
         {
+          "headline": "repurchase figures disclosed · review",
+          "detail": "offer limit percent: 5%",
+          "evidence": "BlackRock Private Credit Fund (the “Fund”) estimates that approximately 2,652,171 of its common shares, or approximately 3.89% of its outstanding common shares as of September 30, 2026, were validly tendered and not withdrawn pursuant to the Fund’s tender offer for up to 5% of its outstanding common shares that expired on December 9, 2026.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "offer_limit_percent": "5%"
+          },
+          "review_required": true
+        },
+        {
           "headline": "tender results reported",
           "detail": "The Fund expects to report the final results of its tender offer following the final calculation of the purchase price and the payment of proceeds of the tender offer to shareholders whose shares have been repurchased.",
           "evidence": "The Fund expects to report the final results of its tender offer following the final calculation of the purchase price and the payment of proceeds of the tender offer to shareholders whose shares have been repurchased.",
-          "category": "tender",
-          "period": null
+          "category": "result",
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly",
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-493327",
@@ -136,10 +190,23 @@
       "filing_date": "2026-12-10",
       "url": "https://www.sec.gov/Archives/edgar/data/1851322/000119312526493327/d110573dsctoia.htm",
       "state": "read",
-      "findings": [],
+      "findings": [
+        {
+          "headline": "repurchase figures disclosed · review",
+          "detail": "expiration date: December 4, 2026",
+          "evidence": "The Offer expired at 12:01 a.m., Eastern Time, on December 4, 2026 and, the Company accepted for purchase approximately 55.0% of the Units of the Company that were validly tendered and not withdrawn prior to the expiration of the Offer on a pro rated basis.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "expiration_date": "December 4, 2026"
+          },
+          "review_required": true
+        }
+      ],
       "feeds": [
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-489093",
@@ -152,7 +219,8 @@
       "findings": [],
       "feeds": [
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001213900-26-126661",
@@ -165,7 +233,8 @@
       "findings": [],
       "feeds": [
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001742313-26-000072",
@@ -175,10 +244,25 @@
       "filing_date": "2026-12-03",
       "url": "https://www.sec.gov/Archives/edgar/data/1742313/000174231326000072/mcip-scheduleto_aq42026.htm",
       "state": "read",
-      "findings": [],
+      "findings": [
+        {
+          "headline": "repurchase figures disclosed · review",
+          "detail": "requested shares: 12,108,434 · purchase value: $117,209,646. (units as filed) · expiration date: November 30, 2026",
+          "evidence": "The Offer expired at 11:59 P.M., Eastern Time, on November 30, 2026 and approximately 12,108,434 Shares were validly tendered and not withdrawn pursuant to the Offer as of such date. The Company purchased all Shares validly tendered and not withdrawn at a price equal to $9.68 per Share for an aggregate purchase price of approximately $117,209,646.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_shares": "12,108,434",
+            "expiration_date": "November 30, 2026",
+            "purchase_value": "$117,209,646. (units as filed)"
+          },
+          "review_required": true
+        }
+      ],
       "feeds": [
         "results"
-      ]
+      ],
+      "parser_version": 2
     }
   ]
 }

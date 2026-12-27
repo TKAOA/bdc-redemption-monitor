@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:27:47.270693+00:00",
+  "updated_at": "2026-12-27T13:37:16.681837+00:00",
   "cutoff": "2026-11-27",
   "fund_count": 29,
   "pending": 0,
@@ -15,16 +15,21 @@
       "state": "read",
       "findings": [
         {
-          "headline": "regulation FD disclosure furnished · item 7.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 7.01",
-          "category": "corporate",
-          "period": null
+          "headline": "repurchase figures disclosed · review",
+          "detail": "purchase value: $4,309 million",
+          "evidence": "As of November 30, 2026, the ten largest industries in which the Fund was invested, represented as a percentage of fair value, were as follows: Industry As of November 30, 2026 Software 22% Hotels, Restaurants & Leisure 7% Healthcare Technology 7% Insurance 7% Healthcare Equipment & Supplies 6% Healthcare Providers & Services 5% Diversified Financial Services 5% Diversified Consumer Services 4% Professional Services 4% Specialty Retail 4% As of November 30, 2026, the Fund’s aggregate net asset value (“NAV”) was approximately $4,309 million, the",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "purchase_value": "$4,309 million"
+          },
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001911321-26-000050",
@@ -36,16 +41,21 @@
       "state": "read",
       "findings": [
         {
-          "headline": "other corporate event disclosed · item 8.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 8.01",
-          "category": "corporate",
-          "period": null
+          "headline": "repurchase figures disclosed · review",
+          "detail": "purchase value: $861,595,183 (units as filed)",
+          "evidence": "NAV as of November 30, 2026 Class I Common Shares $ 19.54 Class S Common Shares $ 19.52 Class D Common Shares $ 19.54 As of November 30, 2026, the Company’s aggregate net asset value was $861,595,183 and the fair value of the Company’s investment portfolio was $1,446,531,947.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "purchase_value": "$861,595,183 (units as filed)"
+          },
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001872371-26-000023",
@@ -59,14 +69,17 @@
         {
           "headline": "distribution announced",
           "detail": "December 2026 Distribution On December 22, 2026, the Board of Trustees of Oaktree Strategic Credit Fund (the “ Fund ”) declared a regular distribution on the Fund’s outstanding common shares of beneficial interest (the “ Shares ”)",
-          "evidence": "December 2026 Distribution On December 22, 2026, the Board of Trustees of Oaktree Strategic Credit Fund (the “ Fund ”) declared a regular distribution on the Fund’s outstanding common shares of beneficial interest (the “ Shares ”) in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee Net Distributions Class I Common Shares $ 0.1600 $ 0.0000 $ 0.1600 Class D Common Shares $ 0.1600 $ 0.0046 $ 0.1554 Class S Common Shares $ 0.1600 $ 0.0156 $ 0.144",
+          "evidence": "December 2026 Distribution On December 22, 2026, the Board of Trustees of Oaktree Strategic Credit Fund (the “ Fund ”) declared a regular distribution on the Fund’s outstanding common shares of beneficial interest (the “ Shares ”) in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee Net Distributions Class I Common Shares $ 0.1600 $ 0.0000 $ 0.1600 Class D Common Shares $ 0.1600 $ 0.0046 $ 0.1554 Class S Common Shares $ 0.1600 $ 0.0156 $ 0.1444 Class T Common Shares $ 0.1600 $ 0.0156 $ 0.1444",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001628280-26-081111",
@@ -79,15 +92,18 @@
       "findings": [
         {
           "headline": "regulation FD disclosure furnished · item 7.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 7.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 7.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001140361-26-049452",
@@ -101,14 +117,17 @@
         {
           "headline": "distribution announced",
           "detail": "Distribution Declaration On December 22, 2026, the Fund declared a regular distribution for each class of its common shares of beneficial interest in the amounts per share set forth below: Gross Distribution Shareholder Servicing ",
-          "evidence": "Distribution Declaration On December 22, 2026, the Fund declared a regular distribution for each class of its common shares of beneficial interest in the amounts per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee Net Distribution Institutional Shares $0.1760 N/A $0.1760 Class S Shares $0.1760 $0.0165 $0.1595 Class D Shares $0.1760 $0.0049 $0.1711 The distribution will be payable to shareholders of record at the close of business on December 30, 2026 and w",
+          "evidence": "Distribution Declaration On December 22, 2026, the Fund declared a regular distribution for each class of its common shares of beneficial interest in the amounts per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee Net Distribution Institutional Shares $0.1760 N/A $0.1760 Class S Shares $0.1760 $0.0165 $0.1595 Class D Shares $0.1760 $0.0049 $0.1711 The distribution will be payable to shareholders of record at the close of business on December 30, 2026 and will be paid on January 27, 2027.",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001869453-26-000074",
@@ -121,15 +140,18 @@
       "findings": [
         {
           "headline": "other corporate event disclosed · item 8.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 8.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 8.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001812554-26-000070",
@@ -142,15 +164,18 @@
       "findings": [
         {
           "headline": "other corporate event disclosed · item 8.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 8.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 8.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001628280-26-080898",
@@ -162,16 +187,30 @@
       "state": "read",
       "findings": [
         {
+          "headline": "repurchase figures disclosed · review",
+          "detail": "offer limit percent: 2.0%",
+          "evidence": "However, if you buy Class I shares, Class D shares or Class S shares through certain selling agents, they may directly charge you transaction or other fees, including upfront placement fees or brokerage commissions, in such amount as they may determine, provided that selling agents limit such charges to a maximum of 2.0% of NAV for Class I shares, 2.0% of NAV for Class D shares and 3.5% of NAV for Class S shares.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "offer_limit_percent": "2.0%"
+          },
+          "review_required": true
+        },
+        {
           "headline": "distribution announced",
           "detail": "Distributions are calculated by annualizing the next month’s declared distribution per share and dividing by the most recent month-end NAV.",
           "evidence": "Distributions are calculated by annualizing the next month’s declared distribution per share and dividing by the most recent month-end NAV.",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-506809",
@@ -184,15 +223,18 @@
       "findings": [
         {
           "headline": "regulation FD disclosure furnished · item 7.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 7.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 7.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001859919-26-000109",
@@ -205,15 +247,18 @@
       "findings": [
         {
           "headline": "other corporate event disclosed · item 8.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 8.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 8.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001803498-26-000069",
@@ -226,15 +271,18 @@
       "findings": [
         {
           "headline": "regulation FD disclosure furnished · item 7.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 7.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 7.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-505277",
@@ -249,14 +297,17 @@
           "headline": "tender results reported",
           "detail": "The Fund expects to announce the final results of its tender offer at a later date.",
           "evidence": "The Fund expects to announce the final results of its tender offer at a later date.",
-          "category": "tender",
-          "period": null
+          "category": "result",
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly",
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-505271",
@@ -266,10 +317,24 @@
       "filing_date": "2026-12-21",
       "url": "https://www.sec.gov/Archives/edgar/data/1851322/000119312526505271/d209612dsctoia.htm",
       "state": "read",
-      "findings": [],
+      "findings": [
+        {
+          "headline": "repurchase figures disclosed · review",
+          "detail": "offer limit percent: 5% · expiration date: December 4, 2026",
+          "evidence": "2 supplements and amends the Issuer Tender Offer Statement on Schedule TO originally filed on November 3, 2026 (together with any subsequent amendments and supplements thereto, the “Statement”) by North Haven Private Income Fund A LLC (the “Company”) in connection with an offer by the Company to purchase up to 737,508 of its outstanding Class I Units (the “Units”), representing approximately 5% of its outstanding Units as of September 30, 2026 at a price equal to the net asset value per Unit as of December 11, 2026, upon the terms and subject t",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "offer_limit_percent": "5%",
+            "expiration_date": "December 4, 2026"
+          },
+          "review_required": true
+        }
+      ],
       "feeds": [
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-505250",
@@ -282,15 +347,18 @@
       "findings": [
         {
           "headline": "regulation FD disclosure furnished · item 7.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 7.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 7.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-505207",
@@ -306,12 +374,15 @@
           "detail": "Distribution On December 21, 2026, the board of directors of the Company declared a distribution in the form of a dividend in the amount of $0.068 per share to stockholders of record as of the close of business on December 22, 202",
           "evidence": "Distribution On December 21, 2026, the board of directors of the Company declared a distribution in the form of a dividend in the amount of $0.068 per share to stockholders of record as of the close of business on December 22, 2026, to be paid to stockholders on or about December 29, 2026.",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-505034",
@@ -324,15 +395,18 @@
       "findings": [
         {
           "headline": "material agreement disclosed · item 1.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 1.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 1.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-505004",
@@ -344,23 +418,40 @@
       "state": "read",
       "findings": [
         {
+          "headline": "repurchase figures disclosed · review",
+          "detail": "requested shares: 0 · repurchased shares: 0",
+          "evidence": "No Shares were validly tendered prior to the expiration of the Offer. As a result, the Fund has accepted no Shares for purchase pursuant to the Offer.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_shares": "0",
+            "repurchased_shares": "0"
+          },
+          "review_required": true
+        },
+        {
           "headline": "no shares tendered",
           "detail": "No Shares were validly tendered prior to the expiration of the Offer.",
           "evidence": "No Shares were validly tendered prior to the expiration of the Offer.",
-          "category": "tender",
-          "period": null
+          "category": "result",
+          "period": null,
+          "metrics": {},
+          "review_required": true
         },
         {
           "headline": "no shares accepted",
           "detail": "As a result, the Fund has accepted no Shares for purchase pursuant to the Offer.",
           "evidence": "As a result, the Fund has accepted no Shares for purchase pursuant to the Offer.",
-          "category": "tender",
-          "period": null
+          "category": "result",
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-504756",
@@ -373,15 +464,18 @@
       "findings": [
         {
           "headline": "regulation FD disclosure furnished · item 7.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 7.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 7.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-504338",
@@ -394,7 +488,8 @@
       "findings": [],
       "feeds": [
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001104659-26-139637",
@@ -407,15 +502,18 @@
       "findings": [
         {
           "headline": "other corporate event disclosed · item 8.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 8.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 8.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001104659-26-139632",
@@ -428,15 +526,18 @@
       "findings": [
         {
           "headline": "other corporate event disclosed · item 8.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 8.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 8.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001628280-26-080408",
@@ -449,15 +550,18 @@
       "findings": [
         {
           "headline": "material agreement disclosed · item 1.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 1.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 1.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-503443",
@@ -473,12 +577,15 @@
           "detail": "November 2026 Distribution On November 4, 2026, the Board of Directors of the Company declared a regular distribution per share with respect to the Class I, Class S and Class D shares for the month of November 2026 (the “November ",
           "evidence": "November 2026 Distribution On November 4, 2026, the Board of Directors of the Company declared a regular distribution per share with respect to the Class I, Class S and Class D shares for the month of November 2026 (the “November Distribution”).",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-503260",
@@ -493,21 +600,26 @@
           "headline": "tender offer expired",
           "detail": "Prior to the expiration of the tender offer, approximately 15,957 Class I shares were validly tendered, representing 0.04% of the Fund's outstanding shares as of September 30, 2026.",
           "evidence": "Prior to the expiration of the tender offer, approximately 15,957 Class I shares were validly tendered, representing 0.04% of the Fund's outstanding shares as of September 30, 2026.",
-          "category": "tender",
-          "period": null
+          "category": "result",
+          "period": null,
+          "metrics": {},
+          "review_required": true
         },
         {
           "headline": "distribution announced",
           "detail": "December 2026 Distributions On December 18, 2026, the Fund declared a regular distribution for the Shares in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee* Net Distribution ",
-          "evidence": "December 2026 Distributions On December 18, 2026, the Fund declared a regular distribution for the Shares in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee* Net Distribution Class I Shares $ 0.1875 $ 0.00 $ 0.1875 On December 18, 2026, the Fund also declared a special distribution for the Shares in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee* Net Distribution Class I Shares $ 0.0300",
+          "evidence": "December 2026 Distributions On December 18, 2026, the Fund declared a regular distribution for the Shares in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee* Net Distribution Class I Shares $ 0.1875 $ 0.00 $ 0.1875 On December 18, 2026, the Fund also declared a special distribution for the Shares in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee* Net Distribution Class I Shares $ 0.0300 $ 0.00 $ 0.0300 The regular and special distribut",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly",
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-502098",
@@ -520,15 +632,18 @@
       "findings": [
         {
           "headline": "regulation FD disclosure furnished · item 7.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 7.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 7.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-501753",
@@ -541,15 +656,18 @@
       "findings": [
         {
           "headline": "material agreement disclosed · item 1.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 1.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 1.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001872371-26-000019",
@@ -562,15 +680,23 @@
       "findings": [
         {
           "headline": "repurchases for Sep 30, 2026",
-          "detail": "7,217,516 shares repurchased; 3.77% of outstanding shares; $22.24 per share. Table amount: 160,518 (units as filed).",
+          "detail": "7,217,516 shares repurchased (3.77% of outstanding shares) at $22.24 per share.",
           "evidence": "September 30, 2026 7,217,516 3.77 % 22.24 160,518",
           "category": "repurchase",
-          "period": "2026-09-30"
+          "period": "2026-09-30",
+          "metrics": {
+            "repurchased_shares": "7,217,516",
+            "repurchased_percent": "3.77%",
+            "price_per_share": "$22.24",
+            "reported_amount": "160,518 (units as filed)"
+          },
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-500446",
@@ -583,15 +709,18 @@
       "findings": [
         {
           "headline": "material agreement disclosed · item 1.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 1.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 1.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001628280-26-079463",
@@ -604,15 +733,18 @@
       "findings": [
         {
           "headline": "regulation FD disclosure furnished · item 7.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 7.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 7.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-499452",
@@ -624,16 +756,21 @@
       "state": "read",
       "findings": [
         {
-          "headline": "regulation FD disclosure furnished · item 7.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 7.01",
-          "category": "corporate",
-          "period": null
+          "headline": "repurchase figures disclosed · review",
+          "detail": "purchase value: $3,126.2 million",
+          "evidence": "As of December 14, 2026, following the completion of the PIF A Acquisition, the Company's aggregate net asset value (\"NAV\") is estimated to be approximately $3,126.2 million with a net asset value per Class S unit of $17.71 and a net asset value per Class I unit of $17.71.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "purchase_value": "$3,126.2 million"
+          },
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001140361-26-048247",
@@ -645,17 +782,31 @@
       "state": "read",
       "findings": [
         {
+          "headline": "repurchase figures disclosed · review",
+          "detail": "offer limit percent: 5%",
+          "evidence": "BlackRock Private Credit Fund (the “Fund”) estimates that approximately 2,652,171 of its common shares, or approximately 3.89% of its outstanding common shares as of September 30, 2026, were validly tendered and not withdrawn pursuant to the Fund’s tender offer for up to 5% of its outstanding common shares that expired on December 9, 2026.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "offer_limit_percent": "5%"
+          },
+          "review_required": true
+        },
+        {
           "headline": "tender results reported",
           "detail": "The Fund expects to report the final results of its tender offer following the final calculation of the purchase price and the payment of proceeds of the tender offer to shareholders whose shares have been repurchased.",
           "evidence": "The Fund expects to report the final results of its tender offer following the final calculation of the purchase price and the payment of proceeds of the tender offer to shareholders whose shares have been repurchased.",
-          "category": "tender",
-          "period": null
+          "category": "result",
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly",
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-495906",
@@ -668,15 +819,18 @@
       "findings": [
         {
           "headline": "material agreement disclosed · item 1.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 1.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 1.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001104659-26-136895",
@@ -692,12 +846,15 @@
           "detail": "On December 14, 2026, the Board of Trustees of KKR FS Income Trust Select (the “Company”) declared a monthly dividend of $0.175 per share on the Company’s common shares of beneficial interest, which will be paid on or about Januar",
           "evidence": "On December 14, 2026, the Board of Trustees of KKR FS Income Trust Select (the “Company”) declared a monthly dividend of $0.175 per share on the Company’s common shares of beneficial interest, which will be paid on or about January 27, 2027 to shareholders of record as of the close of business on December 31, 2026.",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001104659-26-136894",
@@ -713,12 +870,15 @@
           "detail": "On December 14, 2026, the Board of Trustees of KKR FS Income Trust (the “Company”) declared a monthly dividend of $0.225 per share on the Company’s common shares of beneficial interest, which will be paid on or about January 27, 2",
           "evidence": "On December 14, 2026, the Board of Trustees of KKR FS Income Trust (the “Company”) declared a monthly dividend of $0.225 per share on the Company’s common shares of beneficial interest, which will be paid on or about January 27, 2027, to shareholders of record as of the close of business on December 31, 2026.",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001913724-26-000045",
@@ -731,15 +891,18 @@
       "findings": [
         {
           "headline": "regulation FD disclosure furnished · item 7.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 7.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 7.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-493327",
@@ -749,10 +912,23 @@
       "filing_date": "2026-12-10",
       "url": "https://www.sec.gov/Archives/edgar/data/1851322/000119312526493327/d110573dsctoia.htm",
       "state": "read",
-      "findings": [],
+      "findings": [
+        {
+          "headline": "repurchase figures disclosed · review",
+          "detail": "expiration date: December 4, 2026",
+          "evidence": "The Offer expired at 12:01 a.m., Eastern Time, on December 4, 2026 and, the Company accepted for purchase approximately 55.0% of the Units of the Company that were validly tendered and not withdrawn prior to the expiration of the Offer on a pro rated basis.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "expiration_date": "December 4, 2026"
+          },
+          "review_required": true
+        }
+      ],
       "feeds": [
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001104659-26-135975",
@@ -768,12 +944,15 @@
           "detail": "On December 7, 2026, Antares Strategic Credit Fund (the “Company”) entered into a Second Amended and Restated Senior Secured Revolving Credit Agreement (the “Agreement”), amending and restating its senior secured revolving credit ",
           "evidence": "On December 7, 2026, Antares Strategic Credit Fund (the “Company”) entered into a Second Amended and Restated Senior Secured Revolving Credit Agreement (the “Agreement”), amending and restating its senior secured revolving credit facility (the “Facility”).",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001859919-26-000107",
@@ -789,12 +968,15 @@
           "detail": "January 2027 Distribution On December 2, 2026, the Board of Directors declared a regular monthly distribution for January 2027 in the gross amount of $0.167 per share, payable on January 27, 2027 to stockholders of record on Janua",
           "evidence": "January 2027 Distribution On December 2, 2026, the Board of Directors declared a regular monthly distribution for January 2027 in the gross amount of $0.167 per share, payable on January 27, 2027 to stockholders of record on January 25, 2027.",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-489093",
@@ -807,7 +989,8 @@
       "findings": [],
       "feeds": [
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-489058",
@@ -823,12 +1006,15 @@
           "detail": "Capitalized terms used herein shall have the meanings in the Second Amended and Restated Credit Agreement.",
           "evidence": "Capitalized terms used herein shall have the meanings in the Second Amended and Restated Credit Agreement.",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001213900-26-126661",
@@ -841,7 +1027,8 @@
       "findings": [],
       "feeds": [
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001104659-26-134826",
@@ -854,15 +1041,18 @@
       "findings": [
         {
           "headline": "material agreement disclosed · item 1.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 1.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 1.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001911321-26-000048",
@@ -874,16 +1064,21 @@
       "state": "read",
       "findings": [
         {
-          "headline": "other corporate event disclosed · item 8.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 8.01",
-          "category": "corporate",
-          "period": null
+          "headline": "repurchase figures disclosed · review",
+          "detail": "purchase value: $872,705,116 (units as filed)",
+          "evidence": "NAV as of October 31, 2026 Class I Common Shares $ 19.85 Class S Common Shares $ 19.81 Class D Common Shares $ 19.85 As of October 31, 2026, the Company’s aggregate net asset value was $872,705,116 and the fair value of the Company’s investment portfolio was $1,436,150,769.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "purchase_value": "$872,705,116 (units as filed)"
+          },
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001742313-26-000072",
@@ -893,10 +1088,25 @@
       "filing_date": "2026-12-03",
       "url": "https://www.sec.gov/Archives/edgar/data/1742313/000174231326000072/mcip-scheduleto_aq42026.htm",
       "state": "read",
-      "findings": [],
+      "findings": [
+        {
+          "headline": "repurchase figures disclosed · review",
+          "detail": "requested shares: 12,108,434 · purchase value: $117,209,646. (units as filed) · expiration date: November 30, 2026",
+          "evidence": "The Offer expired at 11:59 P.M., Eastern Time, on November 30, 2026 and approximately 12,108,434 Shares were validly tendered and not withdrawn pursuant to the Offer as of such date. The Company purchased all Shares validly tendered and not withdrawn at a price equal to $9.68 per Share for an aggregate purchase price of approximately $117,209,646.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_shares": "12,108,434",
+            "expiration_date": "November 30, 2026",
+            "purchase_value": "$117,209,646. (units as filed)"
+          },
+          "review_required": true
+        }
+      ],
       "feeds": [
         "results"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-486299",
@@ -912,12 +1122,15 @@
           "detail": "On December 2, 2026, John Hancock Comvest Private Income Fund (the “Fund”) entered into a First Amendment to Senior Secured Revolving Credit Agreement (the “First Amendment”), which amends that certain Senior Secured Revolving Cre",
           "evidence": "On December 2, 2026, John Hancock Comvest Private Income Fund (the “Fund”) entered into a First Amendment to Senior Secured Revolving Credit Agreement (the “First Amendment”), which amends that certain Senior Secured Revolving Credit Agreement, dated as of December 2, 2025.",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001628280-26-076837",
@@ -930,15 +1143,18 @@
       "findings": [
         {
           "headline": "regulation FD disclosure furnished · item 7.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 7.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 7.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001859919-26-000105",
@@ -951,7 +1167,8 @@
       "findings": [],
       "feeds": [
         "offers"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001140361-26-046162",
@@ -964,7 +1181,8 @@
       "findings": [],
       "feeds": [
         "offers"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001104659-26-133095",
@@ -977,7 +1195,8 @@
       "findings": [],
       "feeds": [
         "offers"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001104659-26-133094",
@@ -990,7 +1209,8 @@
       "findings": [],
       "feeds": [
         "offers"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001911066-26-000129",
@@ -1006,12 +1226,15 @@
           "detail": "7 to Credit Agreement (the “Amendment”), amending the Credit Agreement, dated as of April 19, 2022 (as previously amended, and as further amended by the Amendment, the “Credit Agreement”), by and among SPV II, as the borrower, the",
           "evidence": "7 to Credit Agreement (the “Amendment”), amending the Credit Agreement, dated as of April 19, 2022 (as previously amended, and as further amended by the Amendment, the “Credit Agreement”), by and among SPV II, as the borrower, the co-borrowers party thereto, the lenders party thereto, Bank of America, N.A., as administrative agent (the “Administrative Agent”), the Fund, as servicer, U.S.",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001911066-26-000126",
@@ -1024,15 +1247,18 @@
       "findings": [
         {
           "headline": "regulation FD disclosure furnished · item 7.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 7.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 7.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-482198",
@@ -1048,12 +1274,15 @@
           "detail": "On November 24, 2026, the Company declared a regular distribution in the amount of $0.1846 per share for its Common Shares, which is payable to shareholders of record as of November 30, 2026, and will be paid on or about December ",
           "evidence": "On November 24, 2026, the Company declared a regular distribution in the amount of $0.1846 per share for its Common Shares, which is payable to shareholders of record as of November 30, 2026, and will be paid on or about December 30, 2026.",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-482193",
@@ -1069,12 +1298,15 @@
           "detail": "On November 24, 2026, Antares Private Credit Fund (the “Company”) declared a regular distribution in the amount of $0.1821 per share for its common shares of beneficial interest (the “Shares”), which is payable to shareholders of ",
           "evidence": "On November 24, 2026, Antares Private Credit Fund (the “Company”) declared a regular distribution in the amount of $0.1821 per share for its common shares of beneficial interest (the “Shares”), which is payable to shareholders of record as of November 30, 2026, and will be paid on or about December 30, 2026.",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-481441",
@@ -1087,15 +1319,18 @@
       "findings": [
         {
           "headline": "financial results furnished · item 2.02",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 2.02",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 2.02",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001193125-26-480945",
@@ -1108,15 +1343,18 @@
       "findings": [
         {
           "headline": "regulation FD disclosure furnished · item 7.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 7.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 7.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001913724-26-000041",
@@ -1129,15 +1367,18 @@
       "findings": [
         {
           "headline": "regulation FD disclosure furnished · item 7.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 7.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 7.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     },
     {
       "accession": "0001140361-26-045898",
@@ -1150,15 +1391,18 @@
       "findings": [
         {
           "headline": "regulation FD disclosure furnished · item 7.01",
-          "detail": "Review the original filing for the event details.",
-          "evidence": "SEC 8-K item 7.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 7.01",
           "category": "corporate",
-          "period": null
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly"
-      ]
+      ],
+      "parser_version": 2
     }
   ]
 }
