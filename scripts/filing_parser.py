@@ -1,43 +1,55 @@
-"""Conservative, evidence-linked event detection. No inferred final results."""
+"""Evidence-first SEC filing parser. All values are candidates, not verified final results."""
 import re
 from datetime import datetime
 from html.parser import HTMLParser
 from html import unescape
-
+PARSER_VERSION=2
 class Text(HTMLParser):
-    def __init__(self):
-        super().__init__(); self.parts=[]; self.skip=0
-    def handle_starttag(self, tag, attrs):
-        if tag in ('script','style'): self.skip+=1
-        if tag in ('p','div','tr','td','li','br','h1','h2','h3'): self.parts.append(' ')
+    def __init__(self):super().__init__();self.parts=[];self.skip=0
+    def handle_starttag(self,tag,attrs):
+        if tag in ('script','style'):self.skip+=1
+        if tag in ('p','div','tr','td','li','br','h1','h2','h3'):self.parts.append(' ')
     def handle_endtag(self,tag):
-        if tag in ('script','style'): self.skip=max(0,self.skip-1)
-        if tag in ('p','div','tr','td','li','br','h1','h2','h3'): self.parts.append(' ')
+        if tag in ('script','style'):self.skip=max(0,self.skip-1)
+        if tag in ('p','div','tr','td','li','br','h1','h2','h3'):self.parts.append(' ')
     def handle_data(self,data):
-        if not self.skip: self.parts.append(data)
-
+        if not self.skip:self.parts.append(data)
 def html_text(content):
     p=Text();p.feed(content.decode('utf-8','replace'))
     return re.sub(r'\s+',' ',unescape(' '.join(p.parts))).strip()
-
-RULES=[
- ('no shares tendered',r'\bno shares (?:were |have been )?(?:validly )?tendered\b|\bno (?:valid )?(?:tenders|repurchase requests)\b'),
- ('no shares accepted',r'\baccepted no shares\b|\bno shares (?:were )?accepted for (?:purchase|repurchase)\b'),
- ('tender offer expired',r'\b(?:tender|repurchase) offer (?:has )?expired\b|\bexpiration of (?:the |its )?(?:tender|repurchase) offer\b'),
- ('tender results reported',r'\b(?:final|preliminary) results of (?:the |its )?(?:tender|repurchase) offer\b'),
- ('tender terms amended',r'\b(?:amended|extended) (?:the |its )?(?:tender|repurchase) offer\b'),
- ('credit facility updated',r'\b(?:entered into|amended|extended|terminated)\b.{0,95}\b(?:credit facility|credit agreement)\b'),
- ('distribution announced',r'\b(?:declared|announced)\b.{0,90}\b(?:dividend|distribution)\b'),
-]
+MONTHS=r'(?:January|February|March|April|May|June|July|August|September|October|November|December)'
+DATE=re.compile(r'\b'+MONTHS+r'\s+\d{1,2},?\s+20\d{2}\b',re.I)
 ROW=re.compile(r'\b(December|March|June|September)\s+(30|31),?\s+(20\d{2})\s*(?:\(\d+\))?\s+([\d,]+)\s+(\d{1,2}(?:\.\d+)?)\s*%\s+\$?\s*([\d,.]+)\s+\$?\s*([\d,]+)',re.I)
 ITEM=re.compile(r'\bItem\s+(1\.01|1\.02|2\.02|2\.03|5\.02|7\.01|8\.01)\b',re.I)
 ITEM_NAMES={'1.01':'material agreement disclosed','1.02':'agreement termination disclosed','2.02':'financial results furnished','2.03':'financial obligation disclosed','5.02':'leadership change disclosed','7.01':'regulation FD disclosure furnished','8.01':'other corporate event disclosed'}
+EVENTS=[
+ ('no shares tendered',r'\bno shares (?:were |have been )?(?:validly )?tendered\b|\bno (?:valid )?(?:tenders|repurchase requests)\b','result'),
+ ('no shares accepted',r'\baccepted no shares\b|\bno shares (?:were )?accepted for (?:purchase|repurchase)\b','result'),
+ ('tender offer expired',r'\b(?:tender|repurchase) offer (?:has )?expired\b|\bexpiration of (?:the |its )?(?:tender|repurchase) offer\b','result'),
+ ('tender results reported',r'\b(?:final|preliminary) results of (?:the |its )?(?:tender|repurchase) offer\b','result'),
+ ('tender terms changed',r'\b(?:amended|extended) (?:the |its )?(?:tender|repurchase) offer\b','offer'),
+ ('credit facility updated',r'\b(?:entered into|amended|extended|terminated)\b.{0,95}\b(?:credit facility|credit agreement)\b','corporate'),
+ ('distribution announced',r'\b(?:declared|announced)\b.{0,90}\b(?:dividend|distribution)\b','corporate'),
+]
+# Extract only when number is attached to a defined action; never pick the first number in a table.
+NUM=r'([\d][\d,]*(?:\.\d+)?)'
+SHARE_PATTERNS=[
+ ('requested_shares',re.compile(r'(?:an aggregate of |approximately |total of )?'+NUM+r'\s+(?:common )?shares\s+(?:were |have been )?(?:validly )?(?:tendered|submitted|requested)',re.I)),
+ ('requested_shares',re.compile(r'(?:shareholders|investors)\s+(?:validly )?tendered\s+(?:an aggregate of |approximately )?'+NUM+r'\s+(?:common )?shares',re.I)),
+ ('repurchased_shares',re.compile(r'(?:repurchased|purchased|accepted for (?:purchase|repurchase))\s+(?:an aggregate of |approximately )?'+NUM+r'\s+(?:common )?shares',re.I)),
+ ('repurchased_shares',re.compile(NUM+r'\s+(?:common )?shares\s+(?:were |have been )?(?:repurchased|purchased|accepted for (?:purchase|repurchase))',re.I)),
+]
+OFFER_LIMIT=re.compile(r'(?:offer(?:ing)? to repurchase|up to|maximum of|not more than)[^.;]{0,110}?(\d+(?:\.\d+)?)\s*%\s+of\s+(?:the |our |its )?(?:outstanding|common|shares|net asset value|NAV)',re.I)
+NAV_VALUE=re.compile(r'(?:aggregate (?:purchase price|net asset value)|total purchase price|net asset value of (?:the )?shares (?:repurchased|purchased))[^.;]{0,80}?\$\s*([\d,.]+)\s*(million|billion|thousand)?',re.I)
+EXPIRATION=re.compile(r'(?:offer (?:will )?expir(?:es|ed)|expiration date|offer expiration|tender deadline)[^.;]{0,90}',re.I)
 
-def parse(content, form, filing_date):
+def finding(headline,detail,evidence,category='tender',period=None,metrics=None):
+    return {'headline':headline,'detail':detail[:230],'evidence':evidence[:550],'category':category,'period':period,'metrics':metrics or {},'review_required':True}
+
+def parse(content,form,filing_date):
     text=html_text(content)
-    if len(text)<80: raise ValueError('SEC document contained insufficient readable text')
-    findings=[]
-    if form in ('10-K','10-Q'):
+    if len(text)<80:raise ValueError('SEC document contained insufficient readable text')
+    if form in ('10-Q','10-K'):
         rows=[]
         for m in ROW.finditer(text):
             preceding=text[max(0,m.start()-900):m.start()]
@@ -47,20 +59,46 @@ def parse(content, form, filing_date):
                 if period.isoformat()>filing_date or float(m.group(5))>100:continue
             except ValueError:continue
             rows.append((period,m))
-        if rows:
-            period,m=max(rows,key=lambda x:x[0])
-            findings.append({'headline':'repurchases for '+period.strftime('%b %d, %Y'), 'detail':f'{m.group(4)} shares repurchased; {m.group(5)}% of outstanding shares; ${m.group(6)} per share. Table amount: {m.group(7)} (units as filed).','evidence':m.group(0),'category':'repurchase','period':period.isoformat()})
-        return findings
+        if not rows:return []
+        period,m=max(rows,key=lambda x:x[0])
+        metrics={'repurchased_shares':m.group(4),'repurchased_percent':m.group(5)+'%','price_per_share':'$'+m.group(6),'reported_amount':m.group(7)+' (units as filed)'}
+        return [finding('repurchases for '+period.strftime('%b %d, %Y'),f'{m.group(4)} shares repurchased ({m.group(5)}% of outstanding shares) at ${m.group(6)} per share.',m.group(0),'repurchase',period.isoformat(),metrics)]
     sentences=re.split(r'(?<=[.!?])\s+(?=[A-Z0-9(])',text)
-    for title,pattern in RULES:
+    events=[];seen=set()
+    for title,pattern,category in EVENTS:
         for sentence in sentences:
             if 25<len(sentence)<750 and re.search(pattern,sentence,re.I):
-                findings.append({'headline':title,'detail':sentence[:230],'evidence':sentence[:500],'category':'tender' if 'tender' in title or 'shares' in title else 'corporate','period':None})
-                break
-    if not findings and form=='8-K':
+                events.append(finding(title,sentence,sentence,category))
+                seen.add(title);break
+    # Strongest qualitative outcome first, with a short factual line.
+    metrics={};sources={}
+    for sentence in sentences:
+        if not 30<len(sentence)<750:continue
+        if not re.search(r'tender|repurchas|offer|NAV|purchase price',sentence,re.I):continue
+        if re.search(r'\bno shares (?:were |have been )?(?:validly )?tendered\b',sentence,re.I):
+            metrics['requested_shares']='0';sources['requested_shares']=sentence
+        if re.search(r'\baccepted no shares\b|\bno shares (?:were )?accepted\b',sentence,re.I):
+            metrics['repurchased_shares']='0';sources['repurchased_shares']=sentence
+        for label,pat in SHARE_PATTERNS:
+            m=pat.search(sentence)
+            if m and label not in metrics:metrics[label]=m.group(1);sources[label]=sentence
+        m=OFFER_LIMIT.search(sentence)
+        if m and 'offer_limit_percent' not in metrics:metrics['offer_limit_percent']=m.group(1)+'%';sources['offer_limit_percent']=sentence
+        m=NAV_VALUE.search(sentence)
+        if m and 'purchase_value' not in metrics:metrics['purchase_value']='$'+m.group(1)+((' '+m.group(2)) if m.group(2) else ' (units as filed)');sources['purchase_value']=sentence
+        m=EXPIRATION.search(sentence)
+        if m and 'expiration_date' not in metrics:
+            date=DATE.search(sentence[m.start():m.end()+70])
+            if date:metrics['expiration_date']=date.group(0);sources['expiration_date']=sentence
+    if metrics:
+        order=['requested_shares','repurchased_shares','offer_limit_percent','purchase_value','expiration_date']
+        detail=' · '.join(k.replace('_',' ')+': '+metrics[k] for k in order if k in metrics)
+        evidence=' '.join(dict.fromkeys(sources.values()))[:550]
+        events.insert(0,finding('repurchase figures disclosed · review',detail,evidence,'tender',None,metrics))
+    if not events and form=='8-K':
         m=ITEM.search(text)
-        if m:findings.append({'headline':ITEM_NAMES[m.group(1)]+' · item '+m.group(1),'detail':'Review the original filing for the event details.','evidence':'SEC 8-K item '+m.group(1),'category':'corporate','period':None})
-    return findings[:3]
+        if m:events=[finding(ITEM_NAMES[m.group(1)]+' · item '+m.group(1),'See the SEC filing for event details.','SEC Form 8-K item '+m.group(1),'corporate')]
+    return events[:3]
 
 def results_8k(findings):
-    return any(x['headline'] in ('no shares tendered','no shares accepted','tender offer expired','tender results reported') for x in findings)
+    return any(x['headline'] in ('no shares tendered','no shares accepted','tender offer expired','tender results reported') or (x.get('metrics',{}).get('requested_shares') is not None and x.get('metrics',{}).get('repurchased_shares') is not None) for x in findings)
