@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:12:32.828167+00:00",
+  "updated_at": "2026-12-27T14:34:13.288669+00:00",
   "filings": [
     {
       "accession": "0001193125-26-505277",
@@ -51,7 +51,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 2
+      "parser_version": 2,
+      "exhibit_enrichment_version": 1
     },
     {
       "accession": "0001193125-26-505004",
@@ -96,7 +97,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 2
+      "parser_version": 2,
+      "exhibit_enrichment_version": 1
     },
     {
       "accession": "0001193125-26-504338",
@@ -106,11 +108,22 @@
       "filing_date": "2026-12-21",
       "url": "https://www.sec.gov/Archives/edgar/data/1872371/000119312526504338/d192166dsctoia.htm",
       "state": "read",
-      "findings": [],
+      "findings": [
+        {
+          "headline": "tender offer amended",
+          "detail": "Amendment filed. The change or outcome was not reliably extracted; review the original SEC document.",
+          "evidence": "Form SC TO-I/A",
+          "category": "tender",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
       "feeds": [
         "results"
       ],
-      "parser_version": 2
+      "parser_version": 2,
+      "exhibit_enrichment_version": 1
     },
     {
       "accession": "0001193125-26-503260",
@@ -206,7 +219,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 2
+      "parser_version": 2,
+      "exhibit_enrichment_version": 1
     },
     {
       "accession": "0001193125-26-489093",
@@ -216,11 +230,33 @@
       "filing_date": "2026-12-07",
       "url": "https://www.sec.gov/Archives/edgar/data/1920453/000119312526489093/d193191dsctoia.htm",
       "state": "read",
-      "findings": [],
+      "findings": [
+        {
+          "headline": "tender-offer update · preliminary estimates",
+          "detail": "requests 1.9%.",
+          "evidence": "delity Private Credit Fund (the “Fund”): We are pleased to announce that the Fund is fulfilling all repurchase requests this quarter, which are estimated to be approximately 1.9% of shares outstanding as of September 30, 2026 1 . The Fund has received capital subscriptions of approximately $50.4 million for the fourth quarter of 2026 2 resulting in both qu",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_percent": "1.9%"
+          },
+          "review_required": true
+        },
+        {
+          "headline": "tender offer amended",
+          "detail": "Amendment filed. The change or outcome was not reliably extracted; review the original SEC document.",
+          "evidence": "Form SC TO-I/A",
+          "category": "tender",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
       "feeds": [
         "results"
       ],
-      "parser_version": 2
+      "parser_version": 2,
+      "exhibit_enrichment_version": 1
     },
     {
       "accession": "0001213900-26-126661",
@@ -230,11 +266,36 @@
       "filing_date": "2026-12-04",
       "url": "https://www.sec.gov/Archives/edgar/data/1803498/000121390026126661/ea0314455-01_sctoia.htm",
       "state": "read",
-      "findings": [],
+      "findings": [
+        {
+          "headline": "fund estimates 55% fulfillment of tender requests",
+          "detail": "requests $3.7 billion, 9%; expected repurchases $2.0 billion; estimated fulfillment 55%.",
+          "evidence": "% annualized total net return for Class I shares, 3 outperforming leveraged loans by over 280bps. 2 Repurchase requests declined for the second consecutive quarter in Q4 to an estimated $3.7 billion or approximately 9% of shares outstanding. 4 This represents a 13% decline from Q3 and an 18% decline from Q2. 5 A significant portion of Q4 repurchase requests reflect resubmissions from i re repurchase program, which offers up to 5% of shares outstanding subject to Board approval, BCRED will fulfill repurchase requests of $2.0 billion, 6 estimated",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_value": "$3.7 billion",
+            "requested_percent": "9%",
+            "expected_repurchase_value": "$2.0 billion",
+            "estimated_fulfillment": "55%"
+          },
+          "review_required": true
+        },
+        {
+          "headline": "tender offer amended",
+          "detail": "Amendment filed. The change or outcome was not reliably extracted; review the original SEC document.",
+          "evidence": "Form SC TO-I/A",
+          "category": "tender",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
       "feeds": [
         "results"
       ],
-      "parser_version": 2
+      "parser_version": 2,
+      "exhibit_enrichment_version": 1
     },
     {
       "accession": "0001742313-26-000072",
@@ -262,7 +323,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 2
+      "parser_version": 2,
+      "exhibit_enrichment_version": 1
     }
   ]
 }
