@@ -41,7 +41,7 @@ SHARE_PATTERNS=[
 ]
 OFFER_LIMIT=re.compile(r'(?:offer(?:ing)? to repurchase|up to|maximum of|not more than)[^.;]{0,110}?(\d+(?:\.\d+)?)\s*%\s+of\s+(?:the |our |its )?(?:outstanding|common|shares|net asset value|NAV)',re.I)
 NAV_VALUE=re.compile(r'(?:aggregate (?:purchase price|net asset value)|total purchase price|net asset value of (?:the )?shares (?:repurchased|purchased))[^.;]{0,80}?\$\s*([\d,.]+)\s*(million|billion|thousand)?',re.I)
-EXPIRATION=re.compile(r'(?:offer (?:will )?expir(?:es|ed)|expiration date|offer expiration|tender deadline)[^.;]{0,90}',re.I)
+EXPIRATION=re.compile(r'(?:offer (?:will )?expir(?:e|es|ed)|expiration date|offer expiration|tender deadline)[^.;]{0,90}',re.I)
 
 def finding(headline,detail,evidence,category='tender',period=None,metrics=None):
     return {'headline':headline,'detail':detail[:230],'evidence':evidence[:550],'category':category,'period':period,'metrics':metrics or {},'review_required':True}
@@ -90,11 +90,17 @@ def parse(content,form,filing_date):
         if m and 'expiration_date' not in metrics:
             date=DATE.search(sentence[m.start():m.end()+70])
             if date:metrics['expiration_date']=date.group(0);sources['expiration_date']=sentence
+    if form in ('SC TO-I','SC TO-T') and not any(x['headline']=='tender offer filed' for x in events):
+        events.insert(0,finding('tender offer filed','New tender offer disclosed. Review the terms and dates below.','SEC Form '+form,'offer'))
     if metrics:
         order=['requested_shares','repurchased_shares','offer_limit_percent','purchase_value','expiration_date']
         detail=' · '.join(k.replace('_',' ')+': '+metrics[k] for k in order if k in metrics)
         evidence=' '.join(dict.fromkeys(sources.values()))[:550]
         events.insert(0,finding('repurchase figures disclosed · review',detail,evidence,'tender',None,metrics))
+    if not events and form in ('SC TO-I','SC TO-T'):
+        events=[finding('tender offer filed','New tender-offer filing. Specific terms were not reliably extracted; review the original SEC document.','Form '+form,'offer')]
+    if not events and form in ('SC TO-I/A','SC TO-T/A'):
+        events=[finding('tender offer amended','Amendment filed. The change or outcome was not reliably extracted; review the original SEC document.','Form '+form,'tender')]
     if not events and form=='8-K':
         m=ITEM.search(text)
         if m:events=[finding(ITEM_NAMES[m.group(1)]+' · item '+m.group(1),'See the SEC filing for event details.','SEC Form 8-K item '+m.group(1),'corporate')]
