@@ -1,1 +1,1164 @@
-{"updated_at":null,"cutoff":null,"fund_count":29,"pending":0,"errors":[],"filings":[]}
+{
+  "updated_at": "2026-12-27T13:27:47.270693+00:00",
+  "cutoff": "2026-11-27",
+  "fund_count": 29,
+  "pending": 0,
+  "errors": [],
+  "filings": [
+    {
+      "accession": "0001930087-26-000142",
+      "fund": "Golub Capital Private Credit Fund",
+      "cik": "1930087",
+      "form": "8-K",
+      "filing_date": "2026-12-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1930087/000193008726000142/gcred-20261222.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "regulation FD disclosure furnished · item 7.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 7.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001911321-26-000050",
+      "fund": "Kennedy Lewis Capital Company",
+      "cik": "1911321",
+      "form": "8-K",
+      "filing_date": "2026-12-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1911321/000191132126000050/ck0001911321-20261223.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "other corporate event disclosed · item 8.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 8.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001872371-26-000023",
+      "fund": "Oaktree Strategic Credit Fund",
+      "cik": "1872371",
+      "form": "8-K",
+      "filing_date": "2026-12-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872371/000187237126000023/oscf-20261223.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "distribution announced",
+          "detail": "December 2026 Distribution On December 22, 2026, the Board of Trustees of Oaktree Strategic Credit Fund (the “ Fund ”) declared a regular distribution on the Fund’s outstanding common shares of beneficial interest (the “ Shares ”)",
+          "evidence": "December 2026 Distribution On December 22, 2026, the Board of Trustees of Oaktree Strategic Credit Fund (the “ Fund ”) declared a regular distribution on the Fund’s outstanding common shares of beneficial interest (the “ Shares ”) in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee Net Distributions Class I Common Shares $ 0.1600 $ 0.0000 $ 0.1600 Class D Common Shares $ 0.1600 $ 0.0046 $ 0.1554 Class S Common Shares $ 0.1600 $ 0.0156 $ 0.144",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001628280-26-081111",
+      "fund": "HPS Corporate Lending Fund",
+      "cik": "1838126",
+      "form": "8-K",
+      "filing_date": "2026-12-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838126/000162828026081111/hlend-20261223.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "regulation FD disclosure furnished · item 7.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 7.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001140361-26-049452",
+      "fund": "BlackRock Private Credit Fund",
+      "cik": "1902649",
+      "form": "8-K",
+      "filing_date": "2026-12-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1902649/000114036126049452/ef20088456_8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "distribution announced",
+          "detail": "Distribution Declaration On December 22, 2026, the Fund declared a regular distribution for each class of its common shares of beneficial interest in the amounts per share set forth below: Gross Distribution Shareholder Servicing ",
+          "evidence": "Distribution Declaration On December 22, 2026, the Fund declared a regular distribution for each class of its common shares of beneficial interest in the amounts per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee Net Distribution Institutional Shares $0.1760 N/A $0.1760 Class S Shares $0.1760 $0.0165 $0.1595 Class D Shares $0.1760 $0.0049 $0.1711 The distribution will be payable to shareholders of record at the close of business on December 30, 2026 and w",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001869453-26-000074",
+      "fund": "Blue Owl Tech Income Corp",
+      "cik": "1869453",
+      "form": "8-K",
+      "filing_date": "2026-12-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1869453/000186945326000074/otic-20261222.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "other corporate event disclosed · item 8.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 8.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001812554-26-000070",
+      "fund": "Blue Owl Credit Income Corp",
+      "cik": "1812554",
+      "form": "8-K",
+      "filing_date": "2026-12-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1812554/000181255426000070/orcic-20261222.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "other corporate event disclosed · item 8.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 8.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001628280-26-080898",
+      "fund": "Ares Strategic Income Fund",
+      "cik": "1918712",
+      "form": "8-K",
+      "filing_date": "2026-12-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1918712/000162828026080898/asif-20261222.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "distribution announced",
+          "detail": "Distributions are calculated by annualizing the next month’s declared distribution per share and dividing by the most recent month-end NAV.",
+          "evidence": "Distributions are calculated by annualizing the next month’s declared distribution per share and dividing by the most recent month-end NAV.",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-506809",
+      "fund": "First Eagle Private Credit Fund",
+      "cik": "1890107",
+      "form": "8-K",
+      "filing_date": "2026-12-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1890107/000119312526506809/ck0001890107-20261222.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "regulation FD disclosure furnished · item 7.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 7.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001859919-26-000109",
+      "fund": "Barings Private Credit Corp",
+      "cik": "1859919",
+      "form": "8-K",
+      "filing_date": "2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1859919/000185991926000109/bdc-20261221.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "other corporate event disclosed · item 8.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 8.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001803498-26-000069",
+      "fund": "Blackstone Private Credit Fund",
+      "cik": "1803498",
+      "form": "8-K",
+      "filing_date": "2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1803498/000180349826000069/bcred-20261218.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "regulation FD disclosure furnished · item 7.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 7.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-505277",
+      "fund": "Apollo Debt Solutions BDC",
+      "cik": "1837532",
+      "form": "8-K",
+      "filing_date": "2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837532/000119312526505277/d212276d8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "tender results reported",
+          "detail": "The Fund expects to announce the final results of its tender offer at a later date.",
+          "evidence": "The Fund expects to announce the final results of its tender offer at a later date.",
+          "category": "tender",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly",
+        "results"
+      ]
+    },
+    {
+      "accession": "0001193125-26-505271",
+      "fund": "North Haven Private Income Fund LLC",
+      "cik": "1851322",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1851322/000119312526505271/d209612dsctoia.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "results"
+      ]
+    },
+    {
+      "accession": "0001193125-26-505250",
+      "fund": "Apollo Debt Solutions BDC",
+      "cik": "1837532",
+      "form": "8-K",
+      "filing_date": "2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837532/000119312526505250/d600340d8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "regulation FD disclosure furnished · item 7.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 7.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-505207",
+      "fund": "Monroe Capital Income Plus",
+      "cik": "1742313",
+      "form": "8-K",
+      "filing_date": "2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1742313/000119312526505207/ck0001742313-20261221.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "distribution announced",
+          "detail": "Distribution On December 21, 2026, the board of directors of the Company declared a distribution in the form of a dividend in the amount of $0.068 per share to stockholders of record as of the close of business on December 22, 202",
+          "evidence": "Distribution On December 21, 2026, the board of directors of the Company declared a distribution in the form of a dividend in the amount of $0.068 per share to stockholders of record as of the close of business on December 22, 2026, to be paid to stockholders on or about December 29, 2026.",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-505034",
+      "fund": "John Hancock Comvest Private Income Fund",
+      "cik": "1987221",
+      "form": "8-K",
+      "filing_date": "2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1987221/000119312526505034/d65940d8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "material agreement disclosed · item 1.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 1.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-505004",
+      "fund": "John Hancock Comvest Private Income Fund",
+      "cik": "1987221",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1987221/000119312526505004/d441339dsctoia.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "no shares tendered",
+          "detail": "No Shares were validly tendered prior to the expiration of the Offer.",
+          "evidence": "No Shares were validly tendered prior to the expiration of the Offer.",
+          "category": "tender",
+          "period": null
+        },
+        {
+          "headline": "no shares accepted",
+          "detail": "As a result, the Fund has accepted no Shares for purchase pursuant to the Offer.",
+          "evidence": "As a result, the Fund has accepted no Shares for purchase pursuant to the Offer.",
+          "category": "tender",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "results"
+      ]
+    },
+    {
+      "accession": "0001193125-26-504756",
+      "fund": "PGIM Private Credit Fund",
+      "cik": "1923622",
+      "form": "8-K",
+      "filing_date": "2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1923622/000119312526504756/ck0001923622-20261221.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "regulation FD disclosure furnished · item 7.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 7.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-504338",
+      "fund": "Oaktree Strategic Credit Fund",
+      "cik": "1872371",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872371/000119312526504338/d192166dsctoia.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "results"
+      ]
+    },
+    {
+      "accession": "0001104659-26-139637",
+      "fund": "KKR FS Income Trust",
+      "cik": "1930679",
+      "form": "8-K",
+      "filing_date": "2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1930679/000110465926139637/tm2632472d1_8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "other corporate event disclosed · item 8.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 8.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001104659-26-139632",
+      "fund": "KKR FS Income Trust Select",
+      "cik": "1975736",
+      "form": "8-K",
+      "filing_date": "2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1975736/000110465926139632/tm2632472d2_8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "other corporate event disclosed · item 8.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 8.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001628280-26-080408",
+      "fund": "TPG Twin Brook Capital Income Fund",
+      "cik": "1913724",
+      "form": "8-K",
+      "filing_date": "2026-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1913724/000162828026080408/agci-20261214.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "material agreement disclosed · item 1.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 1.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-503443",
+      "fund": "Goldman Sachs Private Credit Corp",
+      "cik": "1920145",
+      "form": "8-K",
+      "filing_date": "2026-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1920145/000119312526503443/d176147d8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "distribution announced",
+          "detail": "November 2026 Distribution On November 4, 2026, the Board of Directors of the Company declared a regular distribution per share with respect to the Class I, Class S and Class D shares for the month of November 2026 (the “November ",
+          "evidence": "November 2026 Distribution On November 4, 2026, the Board of Directors of the Company declared a regular distribution per share with respect to the Class I, Class S and Class D shares for the month of November 2026 (the “November Distribution”).",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-503260",
+      "fund": "Bain Capital Private Credit",
+      "cik": "1899017",
+      "form": "8-K",
+      "filing_date": "2026-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1899017/000119312526503260/ck0001899017-20261218.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "tender offer expired",
+          "detail": "Prior to the expiration of the tender offer, approximately 15,957 Class I shares were validly tendered, representing 0.04% of the Fund's outstanding shares as of September 30, 2026.",
+          "evidence": "Prior to the expiration of the tender offer, approximately 15,957 Class I shares were validly tendered, representing 0.04% of the Fund's outstanding shares as of September 30, 2026.",
+          "category": "tender",
+          "period": null
+        },
+        {
+          "headline": "distribution announced",
+          "detail": "December 2026 Distributions On December 18, 2026, the Fund declared a regular distribution for the Shares in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee* Net Distribution ",
+          "evidence": "December 2026 Distributions On December 18, 2026, the Fund declared a regular distribution for the Shares in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee* Net Distribution Class I Shares $ 0.1875 $ 0.00 $ 0.1875 On December 18, 2026, the Fund also declared a special distribution for the Shares in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee* Net Distribution Class I Shares $ 0.0300",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly",
+        "results"
+      ]
+    },
+    {
+      "accession": "0001193125-26-502098",
+      "fund": "AB Private Lending Fund",
+      "cik": "1982701",
+      "form": "8-K",
+      "filing_date": "2026-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1982701/000119312526502098/d70205d8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "regulation FD disclosure furnished · item 7.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 7.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-501753",
+      "fund": "Goldman Sachs Private Credit Corp",
+      "cik": "1920145",
+      "form": "8-K",
+      "filing_date": "2026-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1920145/000119312526501753/d207542d8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "material agreement disclosed · item 1.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 1.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001872371-26-000019",
+      "fund": "Oaktree Strategic Credit Fund",
+      "cik": "1872371",
+      "form": "10-K",
+      "filing_date": "2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872371/000187237126000019/oscf-20260930.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "repurchases for Sep 30, 2026",
+          "detail": "7,217,516 shares repurchased; 3.77% of outstanding shares; $22.24 per share. Table amount: 160,518 (units as filed).",
+          "evidence": "September 30, 2026 7,217,516 3.77 % 22.24 160,518",
+          "category": "repurchase",
+          "period": "2026-09-30"
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-500446",
+      "fund": "Fidelity Private Credit Fund",
+      "cik": "1920453",
+      "form": "8-K",
+      "filing_date": "2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1920453/000119312526500446/ck0001920453-20261215.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "material agreement disclosed · item 1.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 1.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001628280-26-079463",
+      "fund": "HPS Corporate Lending Fund",
+      "cik": "1838126",
+      "form": "8-K",
+      "filing_date": "2026-12-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838126/000162828026079463/hlend-20261216.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "regulation FD disclosure furnished · item 7.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 7.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-499452",
+      "fund": "North Haven Private Income Fund LLC",
+      "cik": "1851322",
+      "form": "8-K",
+      "filing_date": "2026-12-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1851322/000119312526499452/ck0001851322-20261215.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "regulation FD disclosure furnished · item 7.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 7.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001140361-26-048247",
+      "fund": "BlackRock Private Credit Fund",
+      "cik": "1902649",
+      "form": "8-K",
+      "filing_date": "2026-12-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1902649/000114036126048247/ef20087607_8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "tender results reported",
+          "detail": "The Fund expects to report the final results of its tender offer following the final calculation of the purchase price and the payment of proceeds of the tender offer to shareholders whose shares have been repurchased.",
+          "evidence": "The Fund expects to report the final results of its tender offer following the final calculation of the purchase price and the payment of proceeds of the tender offer to shareholders whose shares have been repurchased.",
+          "category": "tender",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly",
+        "results"
+      ]
+    },
+    {
+      "accession": "0001193125-26-495906",
+      "fund": "North Haven Private Income Fund LLC",
+      "cik": "1851322",
+      "form": "8-K",
+      "filing_date": "2026-12-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1851322/000119312526495906/d203594d8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "material agreement disclosed · item 1.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 1.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001104659-26-136895",
+      "fund": "KKR FS Income Trust Select",
+      "cik": "1975736",
+      "form": "8-K",
+      "filing_date": "2026-12-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1975736/000110465926136895/tm2631793d2_8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "distribution announced",
+          "detail": "On December 14, 2026, the Board of Trustees of KKR FS Income Trust Select (the “Company”) declared a monthly dividend of $0.175 per share on the Company’s common shares of beneficial interest, which will be paid on or about Januar",
+          "evidence": "On December 14, 2026, the Board of Trustees of KKR FS Income Trust Select (the “Company”) declared a monthly dividend of $0.175 per share on the Company’s common shares of beneficial interest, which will be paid on or about January 27, 2027 to shareholders of record as of the close of business on December 31, 2026.",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001104659-26-136894",
+      "fund": "KKR FS Income Trust",
+      "cik": "1930679",
+      "form": "8-K",
+      "filing_date": "2026-12-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1930679/000110465926136894/tm2631793d1_8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "distribution announced",
+          "detail": "On December 14, 2026, the Board of Trustees of KKR FS Income Trust (the “Company”) declared a monthly dividend of $0.225 per share on the Company’s common shares of beneficial interest, which will be paid on or about January 27, 2",
+          "evidence": "On December 14, 2026, the Board of Trustees of KKR FS Income Trust (the “Company”) declared a monthly dividend of $0.225 per share on the Company’s common shares of beneficial interest, which will be paid on or about January 27, 2027, to shareholders of record as of the close of business on December 31, 2026.",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001913724-26-000045",
+      "fund": "TPG Twin Brook Capital Income Fund",
+      "cik": "1913724",
+      "form": "8-K",
+      "filing_date": "2026-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1913724/000191372426000045/agci-20261211.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "regulation FD disclosure furnished · item 7.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 7.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-493327",
+      "fund": "North Haven Private Income Fund LLC",
+      "cik": "1851322",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1851322/000119312526493327/d110573dsctoia.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "results"
+      ]
+    },
+    {
+      "accession": "0001104659-26-135975",
+      "fund": "Antares Strategic Credit Fund",
+      "cik": "1993402",
+      "form": "8-K",
+      "filing_date": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1993402/000110465926135975/tm2631575d1_8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "credit facility updated",
+          "detail": "On December 7, 2026, Antares Strategic Credit Fund (the “Company”) entered into a Second Amended and Restated Senior Secured Revolving Credit Agreement (the “Agreement”), amending and restating its senior secured revolving credit ",
+          "evidence": "On December 7, 2026, Antares Strategic Credit Fund (the “Company”) entered into a Second Amended and Restated Senior Secured Revolving Credit Agreement (the “Agreement”), amending and restating its senior secured revolving credit facility (the “Facility”).",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001859919-26-000107",
+      "fund": "Barings Private Credit Corp",
+      "cik": "1859919",
+      "form": "8-K",
+      "filing_date": "2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1859919/000185991926000107/bdc-20261202.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "distribution announced",
+          "detail": "January 2027 Distribution On December 2, 2026, the Board of Directors declared a regular monthly distribution for January 2027 in the gross amount of $0.167 per share, payable on January 27, 2027 to stockholders of record on Janua",
+          "evidence": "January 2027 Distribution On December 2, 2026, the Board of Directors declared a regular monthly distribution for January 2027 in the gross amount of $0.167 per share, payable on January 27, 2027 to stockholders of record on January 25, 2027.",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-489093",
+      "fund": "Fidelity Private Credit Fund",
+      "cik": "1920453",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1920453/000119312526489093/d193191dsctoia.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "results"
+      ]
+    },
+    {
+      "accession": "0001193125-26-489058",
+      "fund": "Fidelity Private Credit Fund",
+      "cik": "1920453",
+      "form": "8-K",
+      "filing_date": "2026-12-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1920453/000119312526489058/ck0001920453-20261203.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "credit facility updated",
+          "detail": "Capitalized terms used herein shall have the meanings in the Second Amended and Restated Credit Agreement.",
+          "evidence": "Capitalized terms used herein shall have the meanings in the Second Amended and Restated Credit Agreement.",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001213900-26-126661",
+      "fund": "Blackstone Private Credit Fund",
+      "cik": "1803498",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1803498/000121390026126661/ea0314455-01_sctoia.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "results"
+      ]
+    },
+    {
+      "accession": "0001104659-26-134826",
+      "fund": "Antares Strategic Credit Fund",
+      "cik": "1993402",
+      "form": "8-K",
+      "filing_date": "2026-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1993402/000110465926134826/tm2631270d1_8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "material agreement disclosed · item 1.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 1.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001911321-26-000048",
+      "fund": "Kennedy Lewis Capital Company",
+      "cik": "1911321",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1911321/000191132126000048/ck0001911321-20261202.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "other corporate event disclosed · item 8.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 8.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001742313-26-000072",
+      "fund": "Monroe Capital Income Plus",
+      "cik": "1742313",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1742313/000174231326000072/mcip-scheduleto_aq42026.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "results"
+      ]
+    },
+    {
+      "accession": "0001193125-26-486299",
+      "fund": "John Hancock Comvest Private Income Fund",
+      "cik": "1987221",
+      "form": "8-K",
+      "filing_date": "2026-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1987221/000119312526486299/d83505d8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "credit facility updated",
+          "detail": "On December 2, 2026, John Hancock Comvest Private Income Fund (the “Fund”) entered into a First Amendment to Senior Secured Revolving Credit Agreement (the “First Amendment”), which amends that certain Senior Secured Revolving Cre",
+          "evidence": "On December 2, 2026, John Hancock Comvest Private Income Fund (the “Fund”) entered into a First Amendment to Senior Secured Revolving Credit Agreement (the “First Amendment”), which amends that certain Senior Secured Revolving Credit Agreement, dated as of December 2, 2025.",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001628280-26-076837",
+      "fund": "TPG Twin Brook Capital Income Fund",
+      "cik": "1913724",
+      "form": "8-K",
+      "filing_date": "2026-12-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1913724/000162828026076837/agci-20261202.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "regulation FD disclosure furnished · item 7.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 7.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001859919-26-000105",
+      "fund": "Barings Private Credit Corp",
+      "cik": "1859919",
+      "form": "SC TO-I",
+      "filing_date": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1859919/000185991926000105/december2026tofiling.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "offers"
+      ]
+    },
+    {
+      "accession": "0001140361-26-046162",
+      "fund": "Kennedy Lewis Capital Company",
+      "cik": "1911321",
+      "form": "SC TO-I",
+      "filing_date": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1911321/000114036126046162/ny20085924x1_sctoi.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "offers"
+      ]
+    },
+    {
+      "accession": "0001104659-26-133095",
+      "fund": "KKR FS Income Trust Select",
+      "cik": "1975736",
+      "form": "SC TO-I",
+      "filing_date": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1975736/000110465926133095/tm2630696d2_sctoi.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "offers"
+      ]
+    },
+    {
+      "accession": "0001104659-26-133094",
+      "fund": "KKR FS Income Trust",
+      "cik": "1930679",
+      "form": "SC TO-I",
+      "filing_date": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1930679/000110465926133094/tm2630696d1_sctoi.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "offers"
+      ]
+    },
+    {
+      "accession": "0001911066-26-000129",
+      "fund": "Nuveen Churchill Private Capital Income Fund",
+      "cik": "1911066",
+      "form": "8-K",
+      "filing_date": "2026-11-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1911066/000191106626000129/ncpif-20261130.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "credit facility updated",
+          "detail": "7 to Credit Agreement (the “Amendment”), amending the Credit Agreement, dated as of April 19, 2022 (as previously amended, and as further amended by the Amendment, the “Credit Agreement”), by and among SPV II, as the borrower, the",
+          "evidence": "7 to Credit Agreement (the “Amendment”), amending the Credit Agreement, dated as of April 19, 2022 (as previously amended, and as further amended by the Amendment, the “Credit Agreement”), by and among SPV II, as the borrower, the co-borrowers party thereto, the lenders party thereto, Bank of America, N.A., as administrative agent (the “Administrative Agent”), the Fund, as servicer, U.S.",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001911066-26-000126",
+      "fund": "Nuveen Churchill Private Capital Income Fund",
+      "cik": "1911066",
+      "form": "8-K",
+      "filing_date": "2026-11-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1911066/000191106626000126/ncpif-20261130.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "regulation FD disclosure furnished · item 7.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 7.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-482198",
+      "fund": "Antares Strategic Credit Fund",
+      "cik": "1993402",
+      "form": "8-K",
+      "filing_date": "2026-11-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1993402/000119312526482198/ck0001993402-20261124.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "distribution announced",
+          "detail": "On November 24, 2026, the Company declared a regular distribution in the amount of $0.1846 per share for its Common Shares, which is payable to shareholders of record as of November 30, 2026, and will be paid on or about December ",
+          "evidence": "On November 24, 2026, the Company declared a regular distribution in the amount of $0.1846 per share for its Common Shares, which is payable to shareholders of record as of November 30, 2026, and will be paid on or about December 30, 2026.",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-482193",
+      "fund": "Antares Private Credit Fund",
+      "cik": "1976336",
+      "form": "8-K",
+      "filing_date": "2026-11-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1976336/000119312526482193/ck0001976336-20261124.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "distribution announced",
+          "detail": "On November 24, 2026, Antares Private Credit Fund (the “Company”) declared a regular distribution in the amount of $0.1821 per share for its common shares of beneficial interest (the “Shares”), which is payable to shareholders of ",
+          "evidence": "On November 24, 2026, Antares Private Credit Fund (the “Company”) declared a regular distribution in the amount of $0.1821 per share for its common shares of beneficial interest (the “Shares”), which is payable to shareholders of record as of November 30, 2026, and will be paid on or about December 30, 2026.",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-481441",
+      "fund": "Fidelity Private Credit Fund",
+      "cik": "1920453",
+      "form": "8-K",
+      "filing_date": "2026-11-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1920453/000119312526481441/ck0001920453-20261130.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "financial results furnished · item 2.02",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 2.02",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-480945",
+      "fund": "Apollo Debt Solutions BDC",
+      "cik": "1837532",
+      "form": "8-K",
+      "filing_date": "2026-11-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837532/000119312526480945/d146728d8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "regulation FD disclosure furnished · item 7.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 7.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001913724-26-000041",
+      "fund": "TPG Twin Brook Capital Income Fund",
+      "cik": "1913724",
+      "form": "8-K",
+      "filing_date": "2026-11-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1913724/000191372426000041/agci-20261127.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "regulation FD disclosure furnished · item 7.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 7.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001140361-26-045898",
+      "fund": "T. Rowe Price OHA Select Private Credit Fund",
+      "cik": "1901164",
+      "form": "8-K",
+      "filing_date": "2026-11-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1901164/000114036126045898/ef20086561_8-k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "regulation FD disclosure furnished · item 7.01",
+          "detail": "Review the original filing for the event details.",
+          "evidence": "SEC 8-K item 7.01",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly"
+      ]
+    }
+  ]
+}

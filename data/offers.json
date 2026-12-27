@@ -1,4 +1,57 @@
 {
-  "updated_at": null,
-  "filings": []
+  "updated_at": "2026-12-27T13:27:47.270693+00:00",
+  "filings": [
+    {
+      "accession": "0001859919-26-000105",
+      "fund": "Barings Private Credit Corp",
+      "cik": "1859919",
+      "form": "SC TO-I",
+      "filing_date": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1859919/000185991926000105/december2026tofiling.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "offers"
+      ]
+    },
+    {
+      "accession": "0001140361-26-046162",
+      "fund": "Kennedy Lewis Capital Company",
+      "cik": "1911321",
+      "form": "SC TO-I",
+      "filing_date": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1911321/000114036126046162/ny20085924x1_sctoi.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "offers"
+      ]
+    },
+    {
+      "accession": "0001104659-26-133095",
+      "fund": "KKR FS Income Trust Select",
+      "cik": "1975736",
+      "form": "SC TO-I",
+      "filing_date": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1975736/000110465926133095/tm2630696d2_sctoi.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "offers"
+      ]
+    },
+    {
+      "accession": "0001104659-26-133094",
+      "fund": "KKR FS Income Trust",
+      "cik": "1930679",
+      "form": "SC TO-I",
+      "filing_date": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1930679/000110465926133094/tm2630696d1_sctoi.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "offers"
+      ]
+    }
+  ]
 }

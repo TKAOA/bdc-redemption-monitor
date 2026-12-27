@@ -1,4 +1,184 @@
 {
-  "updated_at": null,
-  "filings": []
+  "updated_at": "2026-12-27T13:27:47.270693+00:00",
+  "filings": [
+    {
+      "accession": "0001193125-26-505277",
+      "fund": "Apollo Debt Solutions BDC",
+      "cik": "1837532",
+      "form": "8-K",
+      "filing_date": "2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837532/000119312526505277/d212276d8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "tender results reported",
+          "detail": "The Fund expects to announce the final results of its tender offer at a later date.",
+          "evidence": "The Fund expects to announce the final results of its tender offer at a later date.",
+          "category": "tender",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly",
+        "results"
+      ]
+    },
+    {
+      "accession": "0001193125-26-505271",
+      "fund": "North Haven Private Income Fund LLC",
+      "cik": "1851322",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1851322/000119312526505271/d209612dsctoia.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "results"
+      ]
+    },
+    {
+      "accession": "0001193125-26-505004",
+      "fund": "John Hancock Comvest Private Income Fund",
+      "cik": "1987221",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1987221/000119312526505004/d441339dsctoia.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "no shares tendered",
+          "detail": "No Shares were validly tendered prior to the expiration of the Offer.",
+          "evidence": "No Shares were validly tendered prior to the expiration of the Offer.",
+          "category": "tender",
+          "period": null
+        },
+        {
+          "headline": "no shares accepted",
+          "detail": "As a result, the Fund has accepted no Shares for purchase pursuant to the Offer.",
+          "evidence": "As a result, the Fund has accepted no Shares for purchase pursuant to the Offer.",
+          "category": "tender",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "results"
+      ]
+    },
+    {
+      "accession": "0001193125-26-504338",
+      "fund": "Oaktree Strategic Credit Fund",
+      "cik": "1872371",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1872371/000119312526504338/d192166dsctoia.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "results"
+      ]
+    },
+    {
+      "accession": "0001193125-26-503260",
+      "fund": "Bain Capital Private Credit",
+      "cik": "1899017",
+      "form": "8-K",
+      "filing_date": "2026-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1899017/000119312526503260/ck0001899017-20261218.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "tender offer expired",
+          "detail": "Prior to the expiration of the tender offer, approximately 15,957 Class I shares were validly tendered, representing 0.04% of the Fund's outstanding shares as of September 30, 2026.",
+          "evidence": "Prior to the expiration of the tender offer, approximately 15,957 Class I shares were validly tendered, representing 0.04% of the Fund's outstanding shares as of September 30, 2026.",
+          "category": "tender",
+          "period": null
+        },
+        {
+          "headline": "distribution announced",
+          "detail": "December 2026 Distributions On December 18, 2026, the Fund declared a regular distribution for the Shares in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee* Net Distribution ",
+          "evidence": "December 2026 Distributions On December 18, 2026, the Fund declared a regular distribution for the Shares in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee* Net Distribution Class I Shares $ 0.1875 $ 0.00 $ 0.1875 On December 18, 2026, the Fund also declared a special distribution for the Shares in the amount per share set forth below: Gross Distribution Shareholder Servicing and/or Distribution Fee* Net Distribution Class I Shares $ 0.0300",
+          "category": "corporate",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly",
+        "results"
+      ]
+    },
+    {
+      "accession": "0001140361-26-048247",
+      "fund": "BlackRock Private Credit Fund",
+      "cik": "1902649",
+      "form": "8-K",
+      "filing_date": "2026-12-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1902649/000114036126048247/ef20087607_8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "tender results reported",
+          "detail": "The Fund expects to report the final results of its tender offer following the final calculation of the purchase price and the payment of proceeds of the tender offer to shareholders whose shares have been repurchased.",
+          "evidence": "The Fund expects to report the final results of its tender offer following the final calculation of the purchase price and the payment of proceeds of the tender offer to shareholders whose shares have been repurchased.",
+          "category": "tender",
+          "period": null
+        }
+      ],
+      "feeds": [
+        "quarterly",
+        "results"
+      ]
+    },
+    {
+      "accession": "0001193125-26-493327",
+      "fund": "North Haven Private Income Fund LLC",
+      "cik": "1851322",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1851322/000119312526493327/d110573dsctoia.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "results"
+      ]
+    },
+    {
+      "accession": "0001193125-26-489093",
+      "fund": "Fidelity Private Credit Fund",
+      "cik": "1920453",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1920453/000119312526489093/d193191dsctoia.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "results"
+      ]
+    },
+    {
+      "accession": "0001213900-26-126661",
+      "fund": "Blackstone Private Credit Fund",
+      "cik": "1803498",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1803498/000121390026126661/ea0314455-01_sctoia.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "results"
+      ]
+    },
+    {
+      "accession": "0001742313-26-000072",
+      "fund": "Monroe Capital Income Plus",
+      "cik": "1742313",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1742313/000174231326000072/mcip-scheduleto_aq42026.htm",
+      "state": "read",
+      "findings": [],
+      "feeds": [
+        "results"
+      ]
+    }
+  ]
 }
