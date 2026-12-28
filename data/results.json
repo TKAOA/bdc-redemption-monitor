@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-28T12:57:34.344857+00:00",
+  "updated_at": "2026-12-28T13:39:06.674852+00:00",
   "filings": [
+    {
+      "accession": "0001104659-26-140799",
+      "fund": "Ares Strategic Income Fund",
+      "cik": "1918712",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1918712/000110465926140799/tm2632535-1_sctoia.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "Repurchase demand update: 5% of outstanding shares",
+          "detail": "The Fund intends to accept repurchase requests for 5% of Shares outstanding as of October 31, 2026.",
+          "evidence": "The Fund intends to accept repurchase requests for 5% of Shares outstanding as of October 31, 2026.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_percent": "5%"
+          },
+          "review_required": true
+        },
+        {
+          "headline": "tender offer amended",
+          "detail": "Amendment filed. The change or outcome was not reliably extracted; review the original SEC document.",
+          "evidence": "Form SC TO-I/A",
+          "category": "tender",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "repurchase results reported",
+          "detail": "Kirkland & Ellis LLP 601 Lexington Avenue New York, New York 10022 (212) 446-4800 ​ November 19, 2026 (Date Tender Offer First Published, Sent or Given to Security Holders) ​ ​ ☐ Check the box if the filing relates solely to preli",
+          "evidence": "Kirkland & Ellis LLP 601 Lexington Avenue New York, New York 10022 (212) 446-4800 ​ November 19, 2026 (Date Tender Offer First Published, Sent or Given to Security Holders) ​ ​ ☐ Check the box if the filing relates solely to preliminary communications made before commencement of a tender offer. ​ Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ​ ☒ issuer tender offer subject to Rule 13e-4. ​ ☐ going-private transaction subject to Rule 13e-3. ​ ☐ am",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
+      "exhibit_enrichment_version": 7,
+      "parser_version": 9,
+      "feeds": [
+        "results"
+      ]
+    },
     {
       "accession": "0001193125-26-505277",
       "fund": "Apollo Debt Solutions BDC",
@@ -10,31 +55,6 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1837532/000119312526505277/d212276d8k.htm",
       "state": "read",
       "findings": [
-        {
-          "headline": "repurchase requests $0.7 billion; expected repurchases $0.7 billion",
-          "detail": "repurchase requests 13.3% of outstanding shares/units; estimated repurchase requests $0.7 billion; expected repurchases $0.7 billion; declined for consecutive quarters; previously unfulfilled requests noted.",
-          "evidence": "In the fourth quarter, repurchase requests declined for the second consecutive quarter to approximately 13.3% of shares outstanding 3 , with requests decelerating across both U.S. onshore and offshore investors. We estimate that the vast majority of fourth quarter requests came from investors re-tendering requests that went unfulfilled in prior quarters. Consistent with the Fund’s stated liquidity framework, ADS will honor repurchase requests for 5% of shares outstanding, or approximately $0.7 billion 4 . Following fulfillment of fourth quarter",
-          "category": "tender",
-          "period": null,
-          "metrics": {
-            "requested_percent": "13.3%",
-            "requested_value": "$0.7 billion",
-            "expected_repurchase_value": "$0.7 billion",
-            "repeat_requests": "substantial previously unfulfilled/prorated requests"
-          },
-          "review_required": true
-        },
-        {
-          "headline": "final tender figures pending",
-          "detail": "final results or amounts pending.",
-          "evidence": "High yield returns are based on the total return for the ICE BofA US High Yield Index as of November 30, 2026 versus January 7, 2022. 3 The tender offer results included herein are based on preliminary information, are subject to adjustment and should not be regarded as final. The Fund expects to announce the final results of its tender offer at a later date. 4 Based on November 30, 2026 NAV per share. 5 Assumes shareholders seeking liquidity in 1Q26 re-tendered for the unfulfilled portion of their repurchase request in each of 2Q26 and 3Q26 an",
-          "category": "tender",
-          "period": null,
-          "metrics": {
-            "final_status": "pending"
-          },
-          "review_required": true
-        },
         {
           "headline": "Repurchase requests declined to approximately 13.3% of outstanding shares (fourth quarter)",
           "detail": "In the fourth quarter, repurchase requests declined for the second consecutive quarter to approximately 13.3% of shares outstanding 3 , with requests decelerating across both U.S. onshore and offshore investors.",
@@ -83,7 +103,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-505271",
@@ -110,8 +130,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 7,
-      "exhibit_enrichment_version": 5
+      "parser_version": 9,
+      "exhibit_enrichment_version": 7
     },
     {
       "accession": "0001193125-26-505004",
@@ -183,8 +203,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 7,
-      "exhibit_enrichment_version": 5
+      "parser_version": 9,
+      "exhibit_enrichment_version": 7
     },
     {
       "accession": "0001193125-26-504338",
@@ -196,33 +216,33 @@
       "state": "read",
       "findings": [
         {
-          "headline": "repurchase requests 4.9% of outstanding shares/units",
-          "detail": "repurchase requests 4.9% of outstanding shares/units.",
-          "evidence": "urchase Activity The Fund received tender requests for approximately 4.9% of shares outstanding, below the 5.0% of shares outstanding offered in the quarterly tender that expired on December 11, 2026. This marks the third consecutive quarter in which tender requests have remained below the Fund’s quarterly 5.0% tender offer amount. Since its inception in June 2022, OSC has fulfilled 100% of eligible tender requests in the same quarter in which they were received. 2026 Performance and Fund Positioning Over the last three years, OSC has delivered",
+          "headline": "tender requests below quarterly offer limit",
+          "detail": "Tender requests were approximately 4.9% of outstanding shares, below the 5.0% quarterly tender limit. Requests remained below the limit for the third consecutive quarter.",
+          "evidence": "ad into 2027. December Quarter Repurchase Activity The Fund received tender requests for approximately 4.9% of shares outstanding, below the 5.0% of shares outstanding offered in the quarterly tender that expired on December 11, 2026. This marks the third consecutive quarter in which tender requests have remained below the Fund’s quarterly 5.0% tender offer amount. Since its inception in June 2022, OSC has fulfilled 100% of eligible tender requests in the same quarter in which they were received. 2026 Performance and Fu",
           "category": "tender",
           "period": null,
           "metrics": {
-            "requested_percent": "4.9%"
+            "requested_percent": "4.9%",
+            "offer_limit_percent": "5.0%",
+            "below_limit_streak": "third consecutive quarter"
           },
           "review_required": true
         },
         {
-          "headline": "repurchase requests 4.9% of outstanding shares/units",
-          "detail": "repurchase requests 4.9% of outstanding shares/units.",
-          "evidence": "urchase Activity The Fund received tender requests for approximately 4.9% of shares outstanding, below the 5.0% of shares outstanding offered in the quarterly tender that expired on December 11, 2026. This marks the third consecutive quarter in which tender requests have remained below the Fund’s quarterly 5.0% tender offer amount. Since its inception in June 2022, OSC has fulfilled 100% of eligible tender requests in the same quarter in which they were received. 2026 Performance and Fund Positioning Over the last three years, OSC has delivered",
-          "category": "tender",
+          "headline": "fund changed offer terms",
+          "detail": "Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to ",
+          "evidence": "Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to Rule 13e-3. ☐ amendment to Schedule 13D under Rule 13d-2.",
+          "category": "corporate",
           "period": null,
-          "metrics": {
-            "requested_percent": "4.9%"
-          },
+          "metrics": {},
           "review_required": true
         }
       ],
       "feeds": [
         "results"
       ],
-      "parser_version": 7,
-      "exhibit_enrichment_version": 5
+      "parser_version": 9,
+      "exhibit_enrichment_version": 7
     },
     {
       "accession": "0001193125-26-503260",
@@ -274,7 +294,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001140361-26-048247",
@@ -328,7 +348,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001913724-26-000045",
@@ -339,28 +359,6 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1913724/000191372426000045/agci-20261211.htm",
       "state": "read",
       "findings": [
-        {
-          "headline": "repurchase requests 1.2% of outstanding shares/units",
-          "detail": "repurchase requests 1.2% of outstanding shares/units.",
-          "evidence": "erly repurchase limit. 11 Of note, repurchase requests for TCAP have been approximately 2% or less and 100% fulfilled since inception. TCAP’s liquidity position remains strong with over $1.1 billion of available liquidity as of September 30, 2026, 12 and $134 million of new subscriptions received during the third quarter. End Notes Note: All numbers are as of September 30, 2026, unless otherwise noted. Returns shown are for Class I shares.",
-          "category": "tender",
-          "period": null,
-          "metrics": {
-            "requested_percent": "1.2%"
-          },
-          "review_required": true
-        },
-        {
-          "headline": "final tender figures pending",
-          "detail": "final results or amounts pending.",
-          "evidence": "The capital inflow and repurchase request amounts are estimates based on information provided by the Fund’s transfer agent. The Fund will disclose the final dollar value of fourth quarter repurchases in January (after striking December 31, 2026 NAV) as part of the Fund’s ordinary course filings. 12. Available liquidity is composed of cash and cash equivalents, excluding restricted cash, plus the amount available to draw upon across all revolving credit facilities, net of limitations related to each respective credit facility’s borrowing base. I",
-          "category": "tender",
-          "period": null,
-          "metrics": {
-            "final_status": "pending"
-          },
-          "review_required": true
-        },
         {
           "headline": "Repurchase demand update: 1.2% of outstanding shares",
           "detail": "Our active portfolio monitoring and robust risk management processes are evidenced through low payment-in-kind interest (“PIK”) and non-accrual rates of 1.4% 8 and 0.2%, 9 respectively, with minimal to no change from the prior qua",
@@ -386,7 +384,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-493327",
@@ -398,42 +396,21 @@
       "state": "read",
       "findings": [
         {
-          "headline": "repurchase requests declined to 9.1%",
-          "detail": "repurchase requests 9.1% of outstanding shares/units; down 20% from prior period; estimated repurchases 5.0% of outstanding shares/units.",
-          "evidence": "rchase offer, the Company received repurchase requests representing approximately 9.1% (1) of units outstanding as of September 30, 2026, representing a 20% decline from the prior period and continuing the trendline of reduced repurchase requests from prior quarters. Consistent with prior quarters and as disclosed in the Company’s offer to purchase, 5.0% of outstanding units (2) will be repurchased on a prorated basis, at a price equal to the net asset value (“NAV”) per unit as of December 11, 2026, with approximately 55.0% (3) of each investor",
+          "headline": "repurchase requests fell 20%; 55.0% expected fulfillment",
+          "detail": "Q4 repurchase requests represented approximately 9.1% of outstanding units; down 20% from the previous period; 5.0% of outstanding units expected to be repurchased; approximately 55.0% of each tender request expected to be fulfill",
+          "evidence": "received repurchase requests representing approximately 9.1% (1) of units outstanding as of September 30, 2026, representing a 20% decline from the prior period and continuing the trendline of reduced repurchase requests from prior quarters. Consistent with prior quarters and as disclosed in the Company’s offer to purchase, 5.0% of outstanding units (2) will be repurchased on a prorated basis, at a price equal to the net asset value (“NAV”) per unit as of December 11, 2026, with approximately 55.0% (3) of each investor’s tender request fulfille",
           "category": "tender",
           "period": null,
           "metrics": {
             "requested_percent": "9.1%",
             "request_decline_percent": "20%",
-            "estimated_repurchase_percent": "5.0%"
-          },
-          "review_required": true
-        },
-        {
-          "headline": "repurchase requests declined to 9.1%",
-          "detail": "repurchase requests 9.1% of outstanding shares/units; down 20% from prior period; estimated repurchases 5.0% of outstanding shares/units; estimated fulfillment 55.0%; previously unfulfilled requests noted.",
-          "evidence": "rchase offer, the Company received repurchase requests representing approximately 9.1% (1) of units outstanding as of September 30, 2026, representing a 20% decline from the prior period and continuing the trendline of reduced repurchase requests from prior quarters. Consistent with prior quarters and as disclosed in the Company’s offer to purchase, 5.0% of outstanding units (2) will be repurchased on a prorated basis, at a price equal to the net asset value (“NAV”) per unit as of December 11, 2026, with approximately 55.0% (3) of each investor",
-          "category": "tender",
-          "period": null,
-          "metrics": {
-            "requested_percent": "9.1%",
-            "request_decline_percent": "20%",
-            "estimated_repurchase_percent": "5.0%",
+            "expected_repurchase_percent": "5.0%",
             "estimated_fulfillment": "55.0%",
-            "repeat_requests": "substantial previously unfulfilled/prorated requests"
-          },
-          "review_required": true
-        },
-        {
-          "headline": "tender acceptance disclosed",
-          "detail": "accepted 55.0% of tendered shares/units; final results or amounts pending.",
-          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ FIRST AMENDMENT TO TENDER OFFER STATEMENT This Amendment No. 1 supplements and amends the Issuer Tender Offer Statement on Schedule TO (the “Statement”) originally filed on November 3, 2026 by North Haven Private Income Fund LLC (the “Company”) in connection with an offer by the Company to purchase up to 8,353,679 of its outstanding Class S Units (the “Units”), which represents 5.0% of Units outstanding as of September 30, 2026, at a price eq",
-          "category": "tender",
-          "period": null,
-          "metrics": {
-            "accepted_percent": "55.0%",
-            "final_status": "pending"
+            "repeat_requests": "more than two-thirds",
+            "estimated_net_nav_impact": "$109 million",
+            "nav_impact_percent": "3.7%",
+            "annual_repurchases": "$624 million",
+            "annual_repurchases_year": "2026"
           },
           "review_required": true
         },
@@ -452,8 +429,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 7,
-      "exhibit_enrichment_version": 5
+      "parser_version": 9,
+      "exhibit_enrichment_version": 7
     },
     {
       "accession": "0001580642-26-008183",
@@ -465,21 +442,17 @@
       "state": "read",
       "findings": [
         {
-          "headline": "estimated repurchases 0.12%; all tenders to be honored",
-          "detail": "estimated repurchases 0.12% of outstanding shares/units; all tenders to be honored; final results or amounts pending.",
-          "evidence": "ts section (e) with the following: Fourth quarter repurchases are estimated to be approximately 0.12% of shares outstanding as of September 30, 2026. 1 The Fund will honor all tenders for the latest quarterly repurchase period, which ended December 3, 2026. We will disclose the final dollar value of repurchases in connection with the Offer in February (after determining net asset value as of December 31, 2026) as part of the Fund’s ordinary course filings. 1 Based on information received from the Fund’s transfer agent as of December 3, 2026. Re",
+          "headline": "tender offer amended",
+          "detail": "Amendment filed. The change or outcome was not reliably extracted; review the original SEC document.",
+          "evidence": "Form SC TO-I/A",
           "category": "tender",
           "period": null,
-          "metrics": {
-            "estimated_repurchase_percent": "0.12%",
-            "expected_fulfillment": "all tenders",
-            "final_status": "pending"
-          },
+          "metrics": {},
           "review_required": true
         }
       ],
-      "exhibit_enrichment_version": 5,
-      "parser_version": 7,
+      "exhibit_enrichment_version": 7,
+      "parser_version": 9,
       "feeds": [
         "results"
       ]
@@ -494,20 +467,9 @@
       "state": "read",
       "findings": [
         {
-          "headline": "repurchase requests 1.9% of outstanding shares/units",
-          "detail": "repurchase requests 1.9% of outstanding shares/units.",
-          "evidence": "EX-99.(A)(1)(VI) 2 d193191dex99a1vi.htm EX-99.(A)(1)(VI) EX-99.(a)(1)(vi) Exhibit (a)(1)(vi) FIDELITY PRIVATE CREDIT FUND c/o Fidelity Diversifying Solutions LLC To the Shareholders of Fidelity Private Credit Fund (the “Fund”): We are pleased to announce that the Fund is fulfilling all repurchase requests this quarter, which are estimated to be approximately 1.9% of shares outstanding as of September 30, 2026 1 . The Fund has received capital subscriptions of approximately $50.4 million for the fourth quarter of 2026 2 resulting in both quarter",
-          "category": "tender",
-          "period": null,
-          "metrics": {
-            "requested_percent": "1.9%"
-          },
-          "review_required": true
-        },
-        {
-          "headline": "repurchase requests 1.9% of outstanding shares/units",
-          "detail": "repurchase requests 1.9% of outstanding shares/units.",
-          "evidence": "EX-99.(A)(1)(VI) 2 d193191dex99a1vi.htm EX-99.(A)(1)(VI) EX-99.(a)(1)(vi) Exhibit (a)(1)(vi) FIDELITY PRIVATE CREDIT FUND c/o Fidelity Diversifying Solutions LLC To the Shareholders of Fidelity Private Credit Fund (the “Fund”): We are pleased to announce that the Fund is fulfilling all repurchase requests this quarter, which are estimated to be approximately 1.9% of shares outstanding as of September 30, 2026 1 . The Fund has received capital subscriptions of approximately $50.4 million for the fourth quarter of 2026 2 resulting in both quarter",
+          "headline": "tender-offer update · preliminary estimates",
+          "detail": "requests 1.9%.",
+          "evidence": "delity Private Credit Fund (the “Fund”): We are pleased to announce that the Fund is fulfilling all repurchase requests this quarter, which are estimated to be approximately 1.9% of shares outstanding as of September 30, 2026 1 . The Fund has received capital subscriptions of approximately $50.4 million for the fourth quarter of 2026 2 resulting in both qu",
           "category": "tender",
           "period": null,
           "metrics": {
@@ -519,8 +481,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 7,
-      "exhibit_enrichment_version": 5
+      "parser_version": 9,
+      "exhibit_enrichment_version": 7
     },
     {
       "accession": "0001213900-26-126661",
@@ -532,38 +494,16 @@
       "state": "read",
       "findings": [
         {
-          "headline": "final tender figures pending",
-          "detail": "estimated repurchase requests $3.7 billion; declined for consecutive quarters; final results or amounts pending.",
-          "evidence": "leveraged loans by over 280bps. 2 Repurchase requests declined for the second consecutive quarter in Q4 to an estimated $3.7 billion or approximately 9% of shares outstanding. 4 This represents a 13% decline from Q3 and an 18% decline from Q2. 5 A significant portion of Q4 repurchase requests reflect resubmissions from investors whose previous requests were partially fulfilled. Consistent with the Fund’s quarterly share repurchase program, which offers up to 5% of shares outstanding subject to Board approval, BCRED will fulfill repurchase requ ",
+          "headline": "fund estimates 55% fulfillment of tender requests",
+          "detail": "requests $3.7 billion, 9%; expected repurchases $2.0 billion; estimated fulfillment 55%.",
+          "evidence": "% annualized total net return for Class I shares, 3 outperforming leveraged loans by over 280bps. 2 Repurchase requests declined for the second consecutive quarter in Q4 to an estimated $3.7 billion or approximately 9% of shares outstanding. 4 This represents a 13% decline from Q3 and an 18% decline from Q2. 5 A significant portion of Q4 repurchase requests reflect resubmissions from i re repurchase program, which offers up to 5% of shares outstanding subject to Board approval, BCRED will fulfill repurchase requests of $2.0 billion, 6 estimated",
           "category": "tender",
           "period": null,
           "metrics": {
             "requested_value": "$3.7 billion",
-            "final_status": "pending"
-          },
-          "review_required": true
-        },
-        {
-          "headline": "repurchase requests $3.7 billion; expected repurchases $2.0 billion",
-          "detail": "estimated repurchase requests $3.7 billion; expected repurchases $2.0 billion; estimated fulfillment 55%; declined for consecutive quarters.",
-          "evidence": " leveraged loans by over 280bps. 2 Repurchase requests declined for the second consecutive quarter in Q4 to an estimated $3.7 billion or approximately 9% of shares outstanding. 4 This represents a 13% decline from Q3 and an 18% decline from Q2. 5 A significant portion of Q4 repurchase requests reflect resubmissions from investors whose previous requests were partially fulfilled. Consistent with the Fund’s quarterly share repurchase program, which offers up to 5% of shares outstanding subject to Board approval, BCRED will fulfill repurchase requ",
-          "category": "tender",
-          "period": null,
-          "metrics": {
-            "requested_value": "$3.7 billion",
+            "requested_percent": "9%",
             "expected_repurchase_value": "$2.0 billion",
             "estimated_fulfillment": "55%"
-          },
-          "review_required": true
-        },
-        {
-          "headline": "final tender figures pending",
-          "detail": "final results or amounts pending.",
-          "evidence": "Shares accepted for repurchase will be repurchased at the December 31, 2026 NAV per share, and repurchase amounts are not yet final and are subject to finalization with BCRED's transfer agent. 5 Calculated on a dollar basis, comparing estimated Q4 repurchase requests, valued at the October 31, 2026 NAV per share, to Q3 and Q2 repurchase requests, valued at the September 30, 2026 and June 30, 2026 NAV per share, respectively. 6 The final dollar value of repurchases will be disclosed in February (after striking December 31, 2026 NAV) as part of B",
-          "category": "tender",
-          "period": null,
-          "metrics": {
-            "final_status": "pending"
           },
           "review_required": true
         }
@@ -571,8 +511,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 7,
-      "exhibit_enrichment_version": 5
+      "parser_version": 9,
+      "exhibit_enrichment_version": 7
     },
     {
       "accession": "0001742313-26-000072",
@@ -600,8 +540,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 7,
-      "exhibit_enrichment_version": 5
+      "parser_version": 9,
+      "exhibit_enrichment_version": 7
     }
   ]
 }

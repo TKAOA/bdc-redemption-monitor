@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:57:34.344857+00:00",
+  "updated_at": "2026-12-28T13:39:06.674852+00:00",
   "filings": [
     {
       "accession": "0001930087-26-000142",
@@ -25,7 +25,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001911321-26-000050",
@@ -51,7 +51,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001872371-26-000023",
@@ -84,7 +84,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001628280-26-081111",
@@ -108,7 +108,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001140361-26-049452",
@@ -132,7 +132,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001869453-26-000074",
@@ -156,7 +156,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001812554-26-000070",
@@ -180,7 +180,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001628280-26-080898",
@@ -215,7 +215,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001580642-26-008549",
@@ -236,7 +236,7 @@
           "review_required": true
         }
       ],
-      "parser_version": 7,
+      "parser_version": 9,
       "feeds": [
         "quarterly"
       ]
@@ -263,7 +263,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001859919-26-000109",
@@ -287,7 +287,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001803498-26-000069",
@@ -311,7 +311,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-505277",
@@ -322,31 +322,6 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1837532/000119312526505277/d212276d8k.htm",
       "state": "read",
       "findings": [
-        {
-          "headline": "repurchase requests $0.7 billion; expected repurchases $0.7 billion",
-          "detail": "repurchase requests 13.3% of outstanding shares/units; estimated repurchase requests $0.7 billion; expected repurchases $0.7 billion; declined for consecutive quarters; previously unfulfilled requests noted.",
-          "evidence": "In the fourth quarter, repurchase requests declined for the second consecutive quarter to approximately 13.3% of shares outstanding 3 , with requests decelerating across both U.S. onshore and offshore investors. We estimate that the vast majority of fourth quarter requests came from investors re-tendering requests that went unfulfilled in prior quarters. Consistent with the Fund’s stated liquidity framework, ADS will honor repurchase requests for 5% of shares outstanding, or approximately $0.7 billion 4 . Following fulfillment of fourth quarter",
-          "category": "tender",
-          "period": null,
-          "metrics": {
-            "requested_percent": "13.3%",
-            "requested_value": "$0.7 billion",
-            "expected_repurchase_value": "$0.7 billion",
-            "repeat_requests": "substantial previously unfulfilled/prorated requests"
-          },
-          "review_required": true
-        },
-        {
-          "headline": "final tender figures pending",
-          "detail": "final results or amounts pending.",
-          "evidence": "High yield returns are based on the total return for the ICE BofA US High Yield Index as of November 30, 2026 versus January 7, 2022. 3 The tender offer results included herein are based on preliminary information, are subject to adjustment and should not be regarded as final. The Fund expects to announce the final results of its tender offer at a later date. 4 Based on November 30, 2026 NAV per share. 5 Assumes shareholders seeking liquidity in 1Q26 re-tendered for the unfulfilled portion of their repurchase request in each of 2Q26 and 3Q26 an",
-          "category": "tender",
-          "period": null,
-          "metrics": {
-            "final_status": "pending"
-          },
-          "review_required": true
-        },
         {
           "headline": "Repurchase requests declined to approximately 13.3% of outstanding shares (fourth quarter)",
           "detail": "In the fourth quarter, repurchase requests declined for the second consecutive quarter to approximately 13.3% of shares outstanding 3 , with requests decelerating across both U.S. onshore and offshore investors.",
@@ -395,7 +370,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-505250",
@@ -419,7 +394,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-505207",
@@ -443,7 +418,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-505034",
@@ -467,7 +442,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-504756",
@@ -491,7 +466,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001104659-26-139637",
@@ -515,7 +490,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001104659-26-139632",
@@ -539,7 +514,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001628280-26-080408",
@@ -563,7 +538,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-503443",
@@ -587,7 +562,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-503260",
@@ -639,7 +614,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-502098",
@@ -663,7 +638,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-501753",
@@ -687,7 +662,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001872371-26-000019",
@@ -779,7 +754,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-500446",
@@ -803,7 +778,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001628280-26-079463",
@@ -827,7 +802,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-499452",
@@ -853,7 +828,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001140361-26-048247",
@@ -907,7 +882,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-495906",
@@ -931,7 +906,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001104659-26-136895",
@@ -955,7 +930,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001104659-26-136894",
@@ -979,7 +954,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001913724-26-000045",
@@ -990,28 +965,6 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1913724/000191372426000045/agci-20261211.htm",
       "state": "read",
       "findings": [
-        {
-          "headline": "repurchase requests 1.2% of outstanding shares/units",
-          "detail": "repurchase requests 1.2% of outstanding shares/units.",
-          "evidence": "erly repurchase limit. 11 Of note, repurchase requests for TCAP have been approximately 2% or less and 100% fulfilled since inception. TCAP’s liquidity position remains strong with over $1.1 billion of available liquidity as of September 30, 2026, 12 and $134 million of new subscriptions received during the third quarter. End Notes Note: All numbers are as of September 30, 2026, unless otherwise noted. Returns shown are for Class I shares.",
-          "category": "tender",
-          "period": null,
-          "metrics": {
-            "requested_percent": "1.2%"
-          },
-          "review_required": true
-        },
-        {
-          "headline": "final tender figures pending",
-          "detail": "final results or amounts pending.",
-          "evidence": "The capital inflow and repurchase request amounts are estimates based on information provided by the Fund’s transfer agent. The Fund will disclose the final dollar value of fourth quarter repurchases in January (after striking December 31, 2026 NAV) as part of the Fund’s ordinary course filings. 12. Available liquidity is composed of cash and cash equivalents, excluding restricted cash, plus the amount available to draw upon across all revolving credit facilities, net of limitations related to each respective credit facility’s borrowing base. I",
-          "category": "tender",
-          "period": null,
-          "metrics": {
-            "final_status": "pending"
-          },
-          "review_required": true
-        },
         {
           "headline": "Repurchase demand update: 1.2% of outstanding shares",
           "detail": "Our active portfolio monitoring and robust risk management processes are evidenced through low payment-in-kind interest (“PIK”) and non-accrual rates of 1.4% 8 and 0.2%, 9 respectively, with minimal to no change from the prior qua",
@@ -1037,7 +990,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001104659-26-135975",
@@ -1070,7 +1023,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001859919-26-000107",
@@ -1094,7 +1047,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-489058",
@@ -1127,7 +1080,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001104659-26-134826",
@@ -1151,7 +1104,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001911321-26-000048",
@@ -1177,7 +1130,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-486299",
@@ -1210,7 +1163,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001628280-26-076837",
@@ -1234,7 +1187,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001911066-26-000129",
@@ -1258,7 +1211,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001911066-26-000126",
@@ -1282,7 +1235,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-482198",
@@ -1306,7 +1259,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-482193",
@@ -1330,7 +1283,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-481441",
@@ -1354,7 +1307,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     },
     {
       "accession": "0001193125-26-480945",
@@ -1378,7 +1331,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 7
+      "parser_version": 9
     }
   ]
 }
