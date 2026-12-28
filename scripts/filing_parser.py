@@ -135,3 +135,13 @@ def parse(content, form, filing_date):
                 additions.insert(0, finding(headline, evidence[:260], evidence[:650], 'result'))
                 existing.add(headline)
     return (findings + additions)[:8]
+
+
+# OPTION1_INTERPRETER_V1
+from redemption_interpreter import clean_findings as _interpret_findings
+_before_option1_parse = parse
+
+def parse(content, form, filing_date):
+    findings = _before_option1_parse(content, form, filing_date)
+    text = html_text(content) if isinstance(content, bytes) else str(content)
+    return _interpret_findings(findings, text, form)
