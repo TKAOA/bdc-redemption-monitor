@@ -3,7 +3,7 @@ import re
 from datetime import datetime
 from html.parser import HTMLParser
 from html import unescape
-PARSER_VERSION=7
+PARSER_VERSION=9
 class Text(HTMLParser):
     def __init__(self):super().__init__();self.parts=[];self.skip=0
     def handle_starttag(self,tag,attrs):
@@ -163,13 +163,4 @@ def parse(content, form, filing_date):
             f.get('headline','').lower() in ('fund changed offer terms','repurchase results reported')
             and ('SCHEDULE TO' in f.get('evidence','').upper() or 'check the following box' in f.get('evidence','').lower())
         )]
-    return findings
-
-# Shared, issuer-independent tender interpretation after legacy extraction.
-from tender_engine import merge as _shared_merge
-_legacy_parse = parse
-def parse(content, form, filing_date):
-    findings = _legacy_parse(content, form, filing_date)
-    if form in ('SC TO-I', 'SC TO-I/A', 'SC TO-T', 'SC TO-T/A', '8-K'):
-        return _shared_merge(findings, html_text(content) if isinstance(content, bytes) else str(content))
     return findings
