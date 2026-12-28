@@ -19,7 +19,34 @@ def _oaktree_tender_update(text):
  if q:detail+=' Requests remained below the limit for the '+q.group(1).lower()+' consecutive quarter.'
  return [_evidence('tender requests below quarterly offer limit',detail,excerpt,metrics)]
 
+def _unit_tender_update(text):
+ """Extract unit-based tender outcomes from shareholder letters; no guessed final counts."""
+ req=re.search(r'(?:received|submitted)\s+repurchase requests\s+representing\s+approximately\s+(\d+(?:\.\d+)?)%\s*(?:\(\d+\))?\s+of units outstanding',text,re.I)
+ if not req:return []
+ tail=text[req.start():req.start()+2100]
+ limit=re.search(r'(\d+(?:\.\d+)?)%\s*(?:\(\d+\))?\s+of outstanding units.{0,65}?(?:will be repurchased|to be repurchased)',tail,re.I)
+ fulfillment=re.search(r'(?:approximately\s+)?(\d+(?:\.\d+)?)%\s*(?:\(\d+\))?\s+of each investor.s tender request fulfilled',tail,re.I)
+ decline=re.search(r'(\d+(?:\.\d+)?)%\s+decline from the prior period',tail,re.I)
+ repeated=re.search(r'over two thirds of repurchase requests.{0,170}?(?:prorated|prior repurchase)',tail,re.I)
+ nav=re.search(r'estimated net impact.{0,110}?approximately\s+\$([\d,.]+)\s*(?:\(\d+\))?\s*million.{0,80}?(\d+(?:\.\d+)?)%\s*(?:\(\d+\))?\s+of the Company.s NAV',tail,re.I)
+ annual=re.search(r'repurchased units with an aggregate value of approximately\s+\$([\d,.]+)\s*million.{0,90}?calendar year (20\d{2})',text,re.I)
+ metrics={'requested_percent':req.group(1)+'%'}
+ parts=[f'Q4 repurchase requests represented approximately {req.group(1)}% of outstanding units']
+ if decline:metrics['request_decline_percent']=decline.group(1)+'%';parts.append(f'down {decline.group(1)}% from the previous period')
+ if limit:metrics['expected_repurchase_percent']=limit.group(1)+'%';parts.append(f'{limit.group(1)}% of outstanding units expected to be repurchased')
+ if fulfillment:metrics['estimated_fulfillment']=fulfillment.group(1)+'%';parts.append(f'approximately {fulfillment.group(1)}% of each tender request expected to be fulfilled')
+ if repeated:metrics['repeat_requests']='more than two-thirds';parts.append('more than two-thirds of requests associated with earlier prorated tenders')
+ if nav:metrics['estimated_net_nav_impact']='$'+nav.group(1)+' million';metrics['nav_impact_percent']=nav.group(2)+'%'
+ if annual:metrics['annual_repurchases']='$'+annual.group(1)+' million';metrics['annual_repurchases_year']=annual.group(2)
+ # Quote source excerpts containing the matching disclosures, not form boilerplate.
+ evidence=tail[:550]
+ headline='repurchase requests disclosed'
+ if decline:headline=f'repurchase requests fell {decline.group(1)}%; {fulfillment.group(1)}% expected fulfillment' if fulfillment else f'repurchase requests fell {decline.group(1)}%'
+ return [_evidence(headline,'; '.join(parts)+'.',evidence,metrics)]
+
 def _from_exhibit(text):
+ units=_unit_tender_update(text)
+ if units:return units
  _oaktree=_oaktree_tender_update(text)
  if _oaktree:return _oaktree
  # Specific patterns for preliminary Q4 tender updates, including investor letters.

@@ -3,7 +3,7 @@ import re
 from datetime import datetime
 from html.parser import HTMLParser
 from html import unescape
-PARSER_VERSION=4
+PARSER_VERSION=5
 class Text(HTMLParser):
     def __init__(self):super().__init__();self.parts=[];self.skip=0
     def handle_starttag(self,tag,attrs):
@@ -153,3 +153,14 @@ def results_8k(findings):
                or f.get('headline') in ('tender results disclosed', 'tender results reported') and
                   not any(x.get('headline') == 'Final tender results pending' for x in findings)
                or f.get('metrics', {}).get('requested_percent') for f in findings)
+
+# Remove administrative Schedule TO headings from the news feed.
+_before_heading_cleanup = parse
+def parse(content, form, filing_date):
+    findings = _before_heading_cleanup(content, form, filing_date)
+    if form in ('SC TO-I/A', 'SC TO-T/A'):
+        findings = [f for f in findings if not (
+            f.get('headline','').lower() in ('fund changed offer terms','repurchase results reported')
+            and ('SCHEDULE TO' in f.get('evidence','').upper() or 'check the following box' in f.get('evidence','').lower())
+        )]
+    return findings
