@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:54:30.600019+00:00",
+  "updated_at": "2026-12-28T11:25:49.493225+00:00",
   "filings": [
     {
       "accession": "0001193125-26-505277",
@@ -11,12 +11,46 @@
       "state": "read",
       "findings": [
         {
-          "headline": "tender results reported",
-          "detail": "The Fund expects to announce the final results of its tender offer at a later date.",
-          "evidence": "The Fund expects to announce the final results of its tender offer at a later date.",
-          "category": "result",
+          "headline": "Repurchase requests declined to approximately 13.3% of outstanding shares (fourth quarter)",
+          "detail": "In the fourth quarter, repurchase requests declined for the second consecutive quarter to approximately 13.3% of shares outstanding 3 , with requests decelerating across both U.S. onshore and offshore investors.",
+          "evidence": "In the fourth quarter, repurchase requests declined for the second consecutive quarter to approximately 13.3% of shares outstanding 3 , with requests decelerating across both U.S. onshore and offshore investors.",
+          "category": "tender",
+          "period": "fourth quarter",
+          "metrics": {
+            "requested_percent": "13.3%",
+            "request_trend": "declining"
+          },
+          "review_required": true
+        },
+        {
+          "headline": "Repurchase demand update: 5% of outstanding shares",
+          "detail": "Consistent with the Fund’s stated liquidity framework, ADS will honor repurchase requests for 5% of shares outstanding, or approximately $0.7 billion 4 .",
+          "evidence": "Consistent with the Fund’s stated liquidity framework, ADS will honor repurchase requests for 5% of shares outstanding, or approximately $0.7 billion 4 .",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_percent": "5%"
+          },
+          "review_required": true
+        },
+        {
+          "headline": "Previously unfulfilled requests reportedly resubmitted",
+          "detail": "We estimate that the vast majority of fourth quarter requests came from investors re-tendering requests that went unfulfilled in prior quarters.",
+          "evidence": "We estimate that the vast majority of fourth quarter requests came from investors re-tendering requests that went unfulfilled in prior quarters.",
+          "category": "tender",
           "period": null,
           "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "Final tender results pending",
+          "detail": "The Fund expects to announce the final results of its tender offer at a later date. 4 Based on November 30, 2026 NAV per share. 5 Assumes shareholders seeking liquidity in 1Q26 re-tendered for the unfulfilled portion of their repu",
+          "evidence": "The Fund expects to announce the final results of its tender offer at a later date. 4 Based on November 30, 2026 NAV per share. 5 Assumes shareholders seeking liquidity in 1Q26 re-tendered for the unfulfilled portion of their repurchase request in each of 2Q26 and 3Q26 and 4Q26. 6 As of November 30, 2026.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "result_status": "pending"
+          },
           "review_required": true
         }
       ],
@@ -24,7 +58,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 2
+      "parser_version": 4
     },
     {
       "accession": "0001193125-26-505271",
@@ -46,13 +80,31 @@
             "expiration_date": "December 4, 2026"
           },
           "review_required": true
+        },
+        {
+          "headline": "repurchase results reported",
+          "detail": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☒ FINAL AMENDMENT TO TENDER OFFER STATEMENT This Amendment No.",
+          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☒ FINAL AMENDMENT TO TENDER OFFER STATEMENT This Amendment No.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "fund changed offer terms",
+          "detail": "20549 SCHEDULE TO TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
+          "evidence": "20549 SCHEDULE TO TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "results"
       ],
-      "parser_version": 2,
-      "exhibit_enrichment_version": 1
+      "parser_version": 4,
+      "exhibit_enrichment_version": 2
     },
     {
       "accession": "0001193125-26-505004",
@@ -92,13 +144,49 @@
           "period": null,
           "metrics": {},
           "review_required": true
+        },
+        {
+          "headline": "no investors tendered shares",
+          "detail": "No Shares were validly tendered prior to the expiration of the Offer.",
+          "evidence": "No Shares were validly tendered prior to the expiration of the Offer.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "fund accepted no shares",
+          "detail": "As a result, the Fund has accepted no Shares for purchase pursuant to the Offer.",
+          "evidence": "As a result, the Fund has accepted no Shares for purchase pursuant to the Offer.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "repurchase results reported",
+          "detail": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☒ FINAL AMENDMENT TO TENDER OFFER STATEMENT This Final Amendment (this “Final Amendment”) amends and supplements the Issuer Tend",
+          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☒ FINAL AMENDMENT TO TENDER OFFER STATEMENT This Final Amendment (this “Final Amendment”) amends and supplements the Issuer Tender Offer Statement on Schedule TO filed by John Hancock Comvest Private Income Fund (the “Fund”) with the U.S.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "fund changed offer terms",
+          "detail": "1) (Rule 13e-4) (Final Amendment) TENDER OFFER STATEMENT PURSUANT TO SECTION 14(D)(1) OR 13(E)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 John Hancock Comvest Private Income Fund (Name of Issuer) John Hancock Comvest Private Income",
+          "evidence": "1) (Rule 13e-4) (Final Amendment) TENDER OFFER STATEMENT PURSUANT TO SECTION 14(D)(1) OR 13(E)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 John Hancock Comvest Private Income Fund (Name of Issuer) John Hancock Comvest Private Income Fund (Name of Person(s) Filing Statement) Class I Shares of Beneficial Interest (Title of Class of Securities) 03116F309 (CUSIP Number of class of securities) Class S Shares of Beneficial Interest (Title of Class of Securities) 03116F101 (CUSIP Number of class of securities) Class D Shares of Beneficial Interest (Titl",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "results"
       ],
-      "parser_version": 2,
-      "exhibit_enrichment_version": 1
+      "parser_version": 4,
+      "exhibit_enrichment_version": 2
     },
     {
       "accession": "0001193125-26-504338",
@@ -110,10 +198,32 @@
       "state": "read",
       "findings": [
         {
-          "headline": "tender offer amended",
-          "detail": "Amendment filed. The change or outcome was not reliably extracted; review the original SEC document.",
-          "evidence": "Form SC TO-I/A",
+          "headline": "tender requests below quarterly offer limit",
+          "detail": "Tender requests were approximately 4.9% of outstanding shares, below the 5.0% quarterly tender limit. Requests remained below the limit for the third consecutive quarter.",
+          "evidence": "ad into 2027. December Quarter Repurchase Activity The Fund received tender requests for approximately 4.9% of shares outstanding, below the 5.0% of shares outstanding offered in the quarterly tender that expired on December 11, 2026. This marks the third consecutive quarter in which tender requests have remained below the Fund’s quarterly 5.0% tender offer amount. Since its inception in June 2022, OSC has fulfilled 100% of eligible tender requests in the same quarter in which they were received. 2026 Performance and Fu",
           "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_percent": "4.9%",
+            "offer_limit_percent": "5.0%",
+            "below_limit_streak": "third consecutive quarter"
+          },
+          "review_required": true
+        },
+        {
+          "headline": "repurchase results reported",
+          "detail": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ AMENDMENT TO TENDER OFFER STATEMENT This Amendment No.",
+          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ AMENDMENT TO TENDER OFFER STATEMENT This Amendment No.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "fund changed offer terms",
+          "detail": "Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to ",
+          "evidence": "Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to Rule 13e-3. ☐ amendment to Schedule 13D under Rule 13d-2.",
+          "category": "corporate",
           "period": null,
           "metrics": {},
           "review_required": true
@@ -122,8 +232,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 2,
-      "exhibit_enrichment_version": 1
+      "parser_version": 4,
+      "exhibit_enrichment_version": 2
     },
     {
       "accession": "0001193125-26-503260",
@@ -151,13 +261,31 @@
           "period": null,
           "metrics": {},
           "review_required": true
+        },
+        {
+          "headline": "tender offer ended",
+          "detail": "Prior to the expiration of the tender offer, approximately 15,957 Class I shares were validly tendered, representing 0.04% of the Fund's outstanding shares as of September 30, 2026.",
+          "evidence": "Prior to the expiration of the tender offer, approximately 15,957 Class I shares were validly tendered, representing 0.04% of the Fund's outstanding shares as of September 30, 2026.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "new repurchase offer announced",
+          "detail": "Common Shares Issued Total Consideration Class I Shares 51,069,743 $ 1,311.6 million Total 51,069,743 $ 1,311.6 million Share Repurchase and Subscription Update On November 2, 2026, the Fund commenced a tender offer to repurchase ",
+          "evidence": "Common Shares Issued Total Consideration Class I Shares 51,069,743 $ 1,311.6 million Total 51,069,743 $ 1,311.6 million Share Repurchase and Subscription Update On November 2, 2026, the Fund commenced a tender offer to repurchase up to 5% of its Class I shares outstanding as of September 30, 2026, which expired on December 2, 2026.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly",
         "results"
       ],
-      "parser_version": 2
+      "parser_version": 4
     },
     {
       "accession": "0001140361-26-048247",
@@ -187,13 +315,67 @@
           "period": null,
           "metrics": {},
           "review_required": true
+        },
+        {
+          "headline": "tender results disclosed",
+          "detail": "The Fund expects to report the final results of its tender offer following the final calculation of the purchase price and the payment of proceeds of the tender offer to shareholders whose shares have been repurchased.",
+          "evidence": "The Fund expects to report the final results of its tender offer following the final calculation of the purchase price and the payment of proceeds of the tender offer to shareholders whose shares have been repurchased.",
+          "category": "result",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "repurchase results reported",
+          "detail": "The Fund expects to report the final results of its tender offer following the final calculation of the purchase price and the payment of proceeds of the tender offer to shareholders whose shares have been repurchased.",
+          "evidence": "The Fund expects to report the final results of its tender offer following the final calculation of the purchase price and the payment of proceeds of the tender offer to shareholders whose shares have been repurchased.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "quarterly",
         "results"
       ],
-      "parser_version": 2
+      "parser_version": 4
+    },
+    {
+      "accession": "0001913724-26-000045",
+      "fund": "TPG Twin Brook Capital Income Fund",
+      "cik": "1913724",
+      "form": "8-K",
+      "filing_date": "2026-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1913724/000191372426000045/agci-20261211.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "Repurchase demand update: 1.2% of outstanding shares",
+          "detail": "Our active portfolio monitoring and robust risk management processes are evidenced through low payment-in-kind interest (“PIK”) and non-accrual rates of 1.4% 8 and 0.2%, 9 respectively, with minimal to no change from the prior qua",
+          "evidence": "Our active portfolio monitoring and robust risk management processes are evidenced through low payment-in-kind interest (“PIK”) and non-accrual rates of 1.4% 8 and 0.2%, 9 respectively, with minimal to no change from the prior quarter, and an interest coverage ratio of 2.5x. 10 Capital inflows from October 1, 2026 through December 11, 2026 were approximately $302 million, not including December dividend reinvestments. 11 TCAP will honor all repurchase requests this quarter, which represent 1.2% of shares outstanding as of September 30, 2026 (or",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_percent": "1.2%"
+          },
+          "review_required": true
+        },
+        {
+          "headline": "regulation FD disclosure furnished · item 7.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 7.01",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
+      "feeds": [
+        "quarterly",
+        "results"
+      ],
+      "parser_version": 4
     },
     {
       "accession": "0001193125-26-493327",
@@ -214,13 +396,31 @@
             "expiration_date": "December 4, 2026"
           },
           "review_required": true
+        },
+        {
+          "headline": "repurchase results reported",
+          "detail": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ FIRST AMENDMENT TO TENDER OFFER STATEMENT This Amendment No.",
+          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ FIRST AMENDMENT TO TENDER OFFER STATEMENT This Amendment No.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "fund changed offer terms",
+          "detail": "20549 SCHEDULE TO TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
+          "evidence": "20549 SCHEDULE TO TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "results"
       ],
-      "parser_version": 2,
-      "exhibit_enrichment_version": 1
+      "parser_version": 4,
+      "exhibit_enrichment_version": 2
     },
     {
       "accession": "0001193125-26-489093",
@@ -243,10 +443,19 @@
           "review_required": true
         },
         {
-          "headline": "tender offer amended",
-          "detail": "Amendment filed. The change or outcome was not reliably extracted; review the original SEC document.",
-          "evidence": "Form SC TO-I/A",
-          "category": "tender",
+          "headline": "repurchase results reported",
+          "detail": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ This Amendment No.",
+          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ This Amendment No.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "fund changed offer terms",
+          "detail": "20549 SCHEDULE TO (Rule 13e-4) TENDER OFFER STATEMENT PURSUANT TO SECTION 14(D)(1) OR 13(E)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
+          "evidence": "20549 SCHEDULE TO (Rule 13e-4) TENDER OFFER STATEMENT PURSUANT TO SECTION 14(D)(1) OR 13(E)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
+          "category": "corporate",
           "period": null,
           "metrics": {},
           "review_required": true
@@ -255,8 +464,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 2,
-      "exhibit_enrichment_version": 1
+      "parser_version": 4,
+      "exhibit_enrichment_version": 2
     },
     {
       "accession": "0001213900-26-126661",
@@ -282,10 +491,19 @@
           "review_required": true
         },
         {
-          "headline": "tender offer amended",
-          "detail": "Amendment filed. The change or outcome was not reliably extracted; review the original SEC document.",
-          "evidence": "Form SC TO-I/A",
-          "category": "tender",
+          "headline": "repurchase results reported",
+          "detail": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ If applicable, check the appropriate box(es) below to designate the appropriate rule provision(s) relied upon: ☐ Rule 13e -4 (",
+          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ If applicable, check the appropriate box(es) below to designate the appropriate rule provision(s) relied upon: ☐ Rule 13e -4 (i) (Cross -Border Issuer Tender Offer) ☐ Rule 14d -1 (d) (Cross -Border Third -Party Tender Offer) This Amendment No.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "fund changed offer terms",
+          "detail": "20549 ______________________ SCHEDULE TO (Rule 13e-4) TENDER OFFER STATEMENT PURSUANT TO SECTION 14(D)(1) OR 13(E)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
+          "evidence": "20549 ______________________ SCHEDULE TO (Rule 13e-4) TENDER OFFER STATEMENT PURSUANT TO SECTION 14(D)(1) OR 13(E)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
+          "category": "corporate",
           "period": null,
           "metrics": {},
           "review_required": true
@@ -294,8 +512,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 2,
-      "exhibit_enrichment_version": 1
+      "parser_version": 4,
+      "exhibit_enrichment_version": 2
     },
     {
       "accession": "0001742313-26-000072",
@@ -318,13 +536,31 @@
             "purchase_value": "$117,209,646. (units as filed)"
           },
           "review_required": true
+        },
+        {
+          "headline": "repurchase results reported",
+          "detail": "Check the following box if the filing is a final amendment reporting the results of the tender offer: x If applicable, check the appropriate box(es) below to designate the appropriate rule provision(s) relied upon: o Rule 13e-4(i)",
+          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: x If applicable, check the appropriate box(es) below to designate the appropriate rule provision(s) relied upon: o Rule 13e-4(i) (Cross-Border Issuer Tender Offer) o Rule 14d-1(d) (Cross-Border Third-Party Tender Offer) FINAL AMENDMENT TO TENDER OFFER STATEMENT This Amendment No.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "fund changed offer terms",
+          "detail": "20549 SCHEDULE TO TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
+          "evidence": "20549 SCHEDULE TO TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
         }
       ],
       "feeds": [
         "results"
       ],
-      "parser_version": 2,
-      "exhibit_enrichment_version": 1
+      "parser_version": 4,
+      "exhibit_enrichment_version": 2
     }
   ]
 }
