@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:27:07.578929+00:00",
+  "updated_at": "2026-12-28T12:36:36.362681+00:00",
   "filings": [
     {
       "accession": "0001859919-26-000105",
@@ -41,7 +41,7 @@
       "feeds": [
         "offers"
       ],
-      "parser_version": 5
+      "parser_version": 6
     },
     {
       "accession": "0001140361-26-046162",
@@ -83,7 +83,7 @@
       "feeds": [
         "offers"
       ],
-      "parser_version": 5
+      "parser_version": 6
     },
     {
       "accession": "0001104659-26-133095",
@@ -125,7 +125,7 @@
       "feeds": [
         "offers"
       ],
-      "parser_version": 5
+      "parser_version": 6
     },
     {
       "accession": "0001104659-26-133094",
@@ -167,7 +167,7 @@
       "feeds": [
         "offers"
       ],
-      "parser_version": 5
+      "parser_version": 6
     }
   ]
 }
