@@ -1,10 +1,118 @@
 {
-  "updated_at": "2026-12-28T20:41:45.164637+00:00",
+  "updated_at": "2026-12-28T21:40:38.788297+00:00",
   "cutoff": "2026-11-28",
   "fund_count": 30,
   "pending": 0,
   "errors": [],
   "filings": [
+    {
+      "accession": "0001193125-26-510778",
+      "fund": "Antares Strategic Credit Fund",
+      "cik": "1993402",
+      "form": "8-K",
+      "filing_date": "2026-12-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1993402/000119312526510778/ck0001993402-20261223.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "distribution announced",
+          "detail": "On December 23, 2026, the Company declared a regular distribution in the amount of $0.1905 per share for its Common Shares, which is payable to shareholders of record as of December 30, 2026, and will be paid on or about January 2",
+          "evidence": "On December 23, 2026, the Company declared a regular distribution in the amount of $0.1905 per share for its Common Shares, which is payable to shareholders of record as of December 30, 2026, and will be paid on or about January 29, 2027.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
+      "parser_version": 10,
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-510766",
+      "fund": "Antares Private Credit Fund",
+      "cik": "1976336",
+      "form": "8-K",
+      "filing_date": "2026-12-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1976336/000119312526510766/ck0001976336-20261223.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "distribution announced",
+          "detail": "On December 23, 2026, Antares Private Credit Fund (the “Company”) declared a regular distribution in the amount of $0.1877 per share for its common shares of beneficial interest (the “Shares”), which is payable to shareholders of ",
+          "evidence": "On December 23, 2026, Antares Private Credit Fund (the “Company”) declared a regular distribution in the amount of $0.1877 per share for its common shares of beneficial interest (the “Shares”), which is payable to shareholders of record as of December 30, 2026, and will be paid on or about January 29, 2027.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
+      "parser_version": 10,
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-510740",
+      "fund": "Crescent Private Credit Income Corp.",
+      "cik": "1954360",
+      "form": "8-K",
+      "filing_date": "2026-12-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1954360/000119312526510740/na-20261228.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "other corporate event disclosed · item 8.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 8.01",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
+      "parser_version": 10,
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001193125-26-510707",
+      "fund": "Crescent Private Credit Income Corp.",
+      "cik": "1954360",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1954360/000119312526510707/d214023dsctoia.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "repurchase figures disclosed · review",
+          "detail": "expiration date: December 24, 2026",
+          "evidence": "The Offer expired at 11:59 p.m., Eastern Time, on December 24, 2026.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "expiration_date": "December 24, 2026"
+          },
+          "review_required": true
+        },
+        {
+          "headline": "fund changed offer terms",
+          "detail": "Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to ",
+          "evidence": "Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to Rule 13e-3. ☐ amendment to Schedule 13D under Rule 13d-2.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
+      "exhibit_enrichment_version": 8,
+      "parser_version": 10,
+      "feeds": [
+        "results"
+      ]
+    },
     {
       "accession": "0001193125-26-509687",
       "fund": "Fidelity Private Credit Fund",
