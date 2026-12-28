@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:36:36.362681+00:00",
+  "updated_at": "2026-12-28T12:43:34.474954+00:00",
   "cutoff": "2026-11-28",
   "fund_count": 30,
   "pending": 0,
@@ -29,7 +29,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001911321-26-000050",
@@ -55,7 +55,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001872371-26-000023",
@@ -88,7 +88,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001628280-26-081111",
@@ -112,7 +112,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001140361-26-049452",
@@ -136,7 +136,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001869453-26-000074",
@@ -160,7 +160,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001812554-26-000070",
@@ -184,7 +184,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001628280-26-080898",
@@ -219,7 +219,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001580642-26-008549",
@@ -240,7 +240,7 @@
           "review_required": true
         }
       ],
-      "parser_version": 6,
+      "parser_version": 7,
       "feeds": [
         "quarterly"
       ]
@@ -267,7 +267,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001859919-26-000109",
@@ -291,7 +291,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001803498-26-000069",
@@ -315,7 +315,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-505277",
@@ -327,14 +327,27 @@
       "state": "read",
       "findings": [
         {
-          "headline": "repurchase requests 13.3% of outstanding shares/units",
-          "detail": "repurchase requests 13.3% of outstanding shares/units; declined for consecutive quarters; previously unfulfilled requests noted.",
+          "headline": "repurchase requests $0.7 billion; expected repurchases $0.7 billion",
+          "detail": "repurchase requests 13.3% of outstanding shares/units; estimated repurchase requests $0.7 billion; expected repurchases $0.7 billion; declined for consecutive quarters; previously unfulfilled requests noted.",
           "evidence": "In the fourth quarter, repurchase requests declined for the second consecutive quarter to approximately 13.3% of shares outstanding 3 , with requests decelerating across both U.S. onshore and offshore investors. We estimate that the vast majority of fourth quarter requests came from investors re-tendering requests that went unfulfilled in prior quarters. Consistent with the Fund’s stated liquidity framework, ADS will honor repurchase requests for 5% of shares outstanding, or approximately $0.7 billion 4 . Following fulfillment of fourth quarter",
           "category": "tender",
           "period": null,
           "metrics": {
             "requested_percent": "13.3%",
+            "requested_value": "$0.7 billion",
+            "expected_repurchase_value": "$0.7 billion",
             "repeat_requests": "substantial previously unfulfilled/prorated requests"
+          },
+          "review_required": true
+        },
+        {
+          "headline": "final tender figures pending",
+          "detail": "final results or amounts pending.",
+          "evidence": "High yield returns are based on the total return for the ICE BofA US High Yield Index as of November 30, 2026 versus January 7, 2022. 3 The tender offer results included herein are based on preliminary information, are subject to adjustment and should not be regarded as final. The Fund expects to announce the final results of its tender offer at a later date. 4 Based on November 30, 2026 NAV per share. 5 Assumes shareholders seeking liquidity in 1Q26 re-tendered for the unfulfilled portion of their repurchase request in each of 2Q26 and 3Q26 an",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "final_status": "pending"
           },
           "review_required": true
         },
@@ -386,7 +399,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-505271",
@@ -413,8 +426,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 6,
-      "exhibit_enrichment_version": 4
+      "parser_version": 7,
+      "exhibit_enrichment_version": 5
     },
     {
       "accession": "0001193125-26-505250",
@@ -438,7 +451,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-505207",
@@ -462,7 +475,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-505034",
@@ -486,7 +499,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-505004",
@@ -558,8 +571,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 6,
-      "exhibit_enrichment_version": 4
+      "parser_version": 7,
+      "exhibit_enrichment_version": 5
     },
     {
       "accession": "0001193125-26-504756",
@@ -583,7 +596,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-504338",
@@ -597,7 +610,7 @@
         {
           "headline": "repurchase requests 4.9% of outstanding shares/units",
           "detail": "repurchase requests 4.9% of outstanding shares/units.",
-          "evidence": "EX-99.(A)(1)(VII) 2 d192166dex99a1vii.htm EX-99.(A)(1)(VII) EX-99.(a)(1)(vii) Exhibit (a)(1)(vii) Oaktree Strategic Credit Fund Stakeholder and Tender Offer Update | December 21, 2026 Dear Stakeholders, We are pleased to share an update on Oaktree Strategic Credit Fund (“OSC” or the “Fund”) following our December 2026 tender offer, reflect on the Fund’s performance and positioning over the past year, and share our perspective on the Fund’s positioning and potential opportunities as we head into 2027. December Quarter Repurchase Activity The Fun",
+          "evidence": "urchase Activity The Fund received tender requests for approximately 4.9% of shares outstanding, below the 5.0% of shares outstanding offered in the quarterly tender that expired on December 11, 2026. This marks the third consecutive quarter in which tender requests have remained below the Fund’s quarterly 5.0% tender offer amount. Since its inception in June 2022, OSC has fulfilled 100% of eligible tender requests in the same quarter in which they were received. 2026 Performance and Fund Positioning Over the last three years, OSC has delivered",
           "category": "tender",
           "period": null,
           "metrics": {
@@ -606,20 +619,22 @@
           "review_required": true
         },
         {
-          "headline": "fund changed offer terms",
-          "detail": "Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to ",
-          "evidence": "Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to Rule 13e-3. ☐ amendment to Schedule 13D under Rule 13d-2.",
-          "category": "corporate",
+          "headline": "repurchase requests 4.9% of outstanding shares/units",
+          "detail": "repurchase requests 4.9% of outstanding shares/units.",
+          "evidence": "urchase Activity The Fund received tender requests for approximately 4.9% of shares outstanding, below the 5.0% of shares outstanding offered in the quarterly tender that expired on December 11, 2026. This marks the third consecutive quarter in which tender requests have remained below the Fund’s quarterly 5.0% tender offer amount. Since its inception in June 2022, OSC has fulfilled 100% of eligible tender requests in the same quarter in which they were received. 2026 Performance and Fund Positioning Over the last three years, OSC has delivered",
+          "category": "tender",
           "period": null,
-          "metrics": {},
+          "metrics": {
+            "requested_percent": "4.9%"
+          },
           "review_required": true
         }
       ],
       "feeds": [
         "results"
       ],
-      "parser_version": 6,
-      "exhibit_enrichment_version": 4
+      "parser_version": 7,
+      "exhibit_enrichment_version": 5
     },
     {
       "accession": "0001104659-26-139637",
@@ -643,7 +658,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001104659-26-139632",
@@ -667,7 +682,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001628280-26-080408",
@@ -691,7 +706,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-503443",
@@ -715,7 +730,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-503260",
@@ -767,7 +782,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-502098",
@@ -791,7 +806,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-501753",
@@ -815,7 +830,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001872371-26-000019",
@@ -907,7 +922,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-500446",
@@ -931,7 +946,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001628280-26-079463",
@@ -955,7 +970,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-499452",
@@ -981,7 +996,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001140361-26-048247",
@@ -1035,7 +1050,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-495906",
@@ -1059,7 +1074,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001104659-26-136895",
@@ -1083,7 +1098,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001104659-26-136894",
@@ -1107,7 +1122,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001913724-26-000045",
@@ -1121,7 +1136,7 @@
         {
           "headline": "repurchase requests 1.2% of outstanding shares/units",
           "detail": "repurchase requests 1.2% of outstanding shares/units.",
-          "evidence": "Our active portfolio monitoring and robust risk management processes are evidenced through low payment-in-kind interest (“PIK”) and non-accrual rates of 1.4% 8 and 0.2%, 9 respectively, with minimal to no change from the prior quarter, and an interest coverage ratio of 2.5x. 10 Capital inflows from October 1, 2026 through December 11, 2026 were approximately $302 million, not including December dividend reinvestments. 11 TCAP will honor all repurchase requests this quarter, which represent 1.2% of shares outstanding as of September 30, 2026 (or",
+          "evidence": "erly repurchase limit. 11 Of note, repurchase requests for TCAP have been approximately 2% or less and 100% fulfilled since inception. TCAP’s liquidity position remains strong with over $1.1 billion of available liquidity as of September 30, 2026, 12 and $134 million of new subscriptions received during the third quarter. End Notes Note: All numbers are as of September 30, 2026, unless otherwise noted. Returns shown are for Class I shares.",
           "category": "tender",
           "period": null,
           "metrics": {
@@ -1165,7 +1180,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-493327",
@@ -1178,20 +1193,21 @@
       "findings": [
         {
           "headline": "repurchase requests declined to 9.1%",
-          "detail": "repurchase requests 9.1% of outstanding shares/units; down 20% from prior period.",
-          "evidence": "We are writing to provide an update on the Company and the results of its most recent quarterly unit repurchase offer. In connection with the fourth quarter repurchase offer, the Company received repurchase requests representing approximately 9.1% (1) of units outstanding as of September 30, 2026, representing a 20% decline from the prior period and continuing the trendline of reduced repurchase requests from prior quarters. Consistent with prior quarters and as disclosed in the Company’s offer to purchase, 5.0% of outstanding units (2) will be",
+          "detail": "repurchase requests 9.1% of outstanding shares/units; down 20% from prior period; estimated repurchases 5.0% of outstanding shares/units.",
+          "evidence": "rchase offer, the Company received repurchase requests representing approximately 9.1% (1) of units outstanding as of September 30, 2026, representing a 20% decline from the prior period and continuing the trendline of reduced repurchase requests from prior quarters. Consistent with prior quarters and as disclosed in the Company’s offer to purchase, 5.0% of outstanding units (2) will be repurchased on a prorated basis, at a price equal to the net asset value (“NAV”) per unit as of December 11, 2026, with approximately 55.0% (3) of each investor",
           "category": "tender",
           "period": null,
           "metrics": {
             "requested_percent": "9.1%",
-            "request_decline_percent": "20%"
+            "request_decline_percent": "20%",
+            "estimated_repurchase_percent": "5.0%"
           },
           "review_required": true
         },
         {
           "headline": "repurchase requests declined to 9.1%",
           "detail": "repurchase requests 9.1% of outstanding shares/units; down 20% from prior period; estimated repurchases 5.0% of outstanding shares/units; estimated fulfillment 55.0%; previously unfulfilled requests noted.",
-          "evidence": "We are writing to provide an update on the Company and the results of its most recent quarterly unit repurchase offer. In connection with the fourth quarter repurchase offer, the Company received repurchase requests representing approximately 9.1% (1) of units outstanding as of September 30, 2026, representing a 20% decline from the prior period and continuing the trendline of reduced repurchase requests from prior quarters. Consistent with prior quarters and as disclosed in the Company’s offer to purchase, 5.0% of outstanding units (2) will be",
+          "evidence": "rchase offer, the Company received repurchase requests representing approximately 9.1% (1) of units outstanding as of September 30, 2026, representing a 20% decline from the prior period and continuing the trendline of reduced repurchase requests from prior quarters. Consistent with prior quarters and as disclosed in the Company’s offer to purchase, 5.0% of outstanding units (2) will be repurchased on a prorated basis, at a price equal to the net asset value (“NAV”) per unit as of December 11, 2026, with approximately 55.0% (3) of each investor",
           "category": "tender",
           "period": null,
           "metrics": {
@@ -1200,17 +1216,6 @@
             "estimated_repurchase_percent": "5.0%",
             "estimated_fulfillment": "55.0%",
             "repeat_requests": "substantial previously unfulfilled/prorated requests"
-          },
-          "review_required": true
-        },
-        {
-          "headline": "tender acceptance disclosed",
-          "detail": "accepted 55.0% of tendered shares/units.",
-          "evidence": "Carter Dechert LLP One International Place, 40th Floor 100 Oliver Street Boston, MA 02110-2605 ☐ Check the box if the filing relates solely to preliminary communications made before commencement of a tender offer. Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to Rule 13e-3. ☐ amendment to Schedule 13D under Rule 13d-2. Check the following box if the filing is a final",
-          "category": "tender",
-          "period": null,
-          "metrics": {
-            "accepted_percent": "55.0%"
           },
           "review_required": true
         },
@@ -1225,13 +1230,24 @@
             "final_status": "pending"
           },
           "review_required": true
+        },
+        {
+          "headline": "repurchase figures disclosed · review",
+          "detail": "expiration date: December 4, 2026",
+          "evidence": "The Offer expired at 12:01 a.m., Eastern Time, on December 4, 2026 and, the Company accepted for purchase approximately 55.0% of the Units of the Company that were validly tendered and not withdrawn prior to the expiration of the Offer on a pro rated basis.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "expiration_date": "December 4, 2026"
+          },
+          "review_required": true
         }
       ],
       "feeds": [
         "results"
       ],
-      "parser_version": 6,
-      "exhibit_enrichment_version": 4
+      "parser_version": 7,
+      "exhibit_enrichment_version": 5
     },
     {
       "accession": "0001104659-26-135975",
@@ -1264,7 +1280,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001859919-26-000107",
@@ -1288,7 +1304,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001580642-26-008183",
@@ -1302,7 +1318,7 @@
         {
           "headline": "estimated repurchases 0.12%; all tenders to be honored",
           "detail": "estimated repurchases 0.12% of outstanding shares/units; all tenders to be honored; final results or amounts pending.",
-          "evidence": "Past Contracts, Transactions, Negotiations and Agreements with Respect to the Issuer’s Securities. (a)-(d) Not applicable. (e) The Fund hereby supplements section (e) with the following: Fourth quarter repurchases are estimated to be approximately 0.12% of shares outstanding as of September 30, 2026. 1 The Fund will honor all tenders for the latest quarterly repurchase period, which ended December 3, 2026. We will disclose the final dollar value of repurchases in connection with the Offer in February (after determining net asset value as of Dec",
+          "evidence": "ts section (e) with the following: Fourth quarter repurchases are estimated to be approximately 0.12% of shares outstanding as of September 30, 2026. 1 The Fund will honor all tenders for the latest quarterly repurchase period, which ended December 3, 2026. We will disclose the final dollar value of repurchases in connection with the Offer in February (after determining net asset value as of December 31, 2026) as part of the Fund’s ordinary course filings. 1 Based on information received from the Fund’s transfer agent as of December 3, 2026. Re",
           "category": "tender",
           "period": null,
           "metrics": {
@@ -1313,8 +1329,8 @@
           "review_required": true
         }
       ],
-      "exhibit_enrichment_version": 4,
-      "parser_version": 6,
+      "exhibit_enrichment_version": 5,
+      "parser_version": 7,
       "feeds": [
         "results"
       ]
@@ -1354,8 +1370,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 6,
-      "exhibit_enrichment_version": 4
+      "parser_version": 7,
+      "exhibit_enrichment_version": 5
     },
     {
       "accession": "0001193125-26-489058",
@@ -1388,7 +1404,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001213900-26-126661",
@@ -1400,20 +1416,47 @@
       "state": "read",
       "findings": [
         {
-          "headline": "tender activity update",
-          "detail": "declined for consecutive quarters.",
-          "evidence": "EX-99.(A)(1)(VII) 2 ea031445501ex99a1vii.htm Q4 DISTRIBUTION AND TENDER OFFER UPDATE Exhibit (a)(1)(vii) December 4, 2026 Dear Investor, Thank you for your investment in Blackstone Private Credit Fund (“BCRED” or the “Fund”) and your continued trust in Blackstone as a steward of your capital. We are writing to provide an update on BCRED and the Fund’s quarterly share repurchase program. BCRED’s durable income has continued to drive attractive risk-adjusted returns through periods of volatility. BCRED currently pays a 9.2% annualized distributio",
+          "headline": "final tender figures pending",
+          "detail": "estimated repurchase requests $3.7 billion; declined for consecutive quarters; final results or amounts pending.",
+          "evidence": "leveraged loans by over 280bps. 2 Repurchase requests declined for the second consecutive quarter in Q4 to an estimated $3.7 billion or approximately 9% of shares outstanding. 4 This represents a 13% decline from Q3 and an 18% decline from Q2. 5 A significant portion of Q4 repurchase requests reflect resubmissions from investors whose previous requests were partially fulfilled. Consistent with the Fund’s quarterly share repurchase program, which offers up to 5% of shares outstanding subject to Board approval, BCRED will fulfill repurchase requ ",
           "category": "tender",
           "period": null,
-          "metrics": {},
+          "metrics": {
+            "requested_value": "$3.7 billion",
+            "final_status": "pending"
+          },
+          "review_required": true
+        },
+        {
+          "headline": "repurchase requests $3.7 billion; expected repurchases $2.0 billion",
+          "detail": "estimated repurchase requests $3.7 billion; expected repurchases $2.0 billion; estimated fulfillment 55%; declined for consecutive quarters.",
+          "evidence": " leveraged loans by over 280bps. 2 Repurchase requests declined for the second consecutive quarter in Q4 to an estimated $3.7 billion or approximately 9% of shares outstanding. 4 This represents a 13% decline from Q3 and an 18% decline from Q2. 5 A significant portion of Q4 repurchase requests reflect resubmissions from investors whose previous requests were partially fulfilled. Consistent with the Fund’s quarterly share repurchase program, which offers up to 5% of shares outstanding subject to Board approval, BCRED will fulfill repurchase requ",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_value": "$3.7 billion",
+            "expected_repurchase_value": "$2.0 billion",
+            "estimated_fulfillment": "55%"
+          },
+          "review_required": true
+        },
+        {
+          "headline": "final tender figures pending",
+          "detail": "final results or amounts pending.",
+          "evidence": "Shares accepted for repurchase will be repurchased at the December 31, 2026 NAV per share, and repurchase amounts are not yet final and are subject to finalization with BCRED's transfer agent. 5 Calculated on a dollar basis, comparing estimated Q4 repurchase requests, valued at the October 31, 2026 NAV per share, to Q3 and Q2 repurchase requests, valued at the September 30, 2026 and June 30, 2026 NAV per share, respectively. 6 The final dollar value of repurchases will be disclosed in February (after striking December 31, 2026 NAV) as part of B",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "final_status": "pending"
+          },
           "review_required": true
         }
       ],
       "feeds": [
         "results"
       ],
-      "parser_version": 6,
-      "exhibit_enrichment_version": 4
+      "parser_version": 7,
+      "exhibit_enrichment_version": 5
     },
     {
       "accession": "0001104659-26-134826",
@@ -1437,7 +1480,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001911321-26-000048",
@@ -1463,7 +1506,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001742313-26-000072",
@@ -1491,8 +1534,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 6,
-      "exhibit_enrichment_version": 4
+      "parser_version": 7,
+      "exhibit_enrichment_version": 5
     },
     {
       "accession": "0001193125-26-486299",
@@ -1525,7 +1568,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001628280-26-076837",
@@ -1549,7 +1592,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001859919-26-000105",
@@ -1591,7 +1634,7 @@
       "feeds": [
         "offers"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001140361-26-046162",
@@ -1633,7 +1676,7 @@
       "feeds": [
         "offers"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001104659-26-133095",
@@ -1675,7 +1718,7 @@
       "feeds": [
         "offers"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001104659-26-133094",
@@ -1717,7 +1760,7 @@
       "feeds": [
         "offers"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001911066-26-000129",
@@ -1741,7 +1784,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001911066-26-000126",
@@ -1765,7 +1808,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-482198",
@@ -1789,7 +1832,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-482193",
@@ -1813,7 +1856,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-481441",
@@ -1837,7 +1880,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     },
     {
       "accession": "0001193125-26-480945",
@@ -1861,7 +1904,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 6
+      "parser_version": 7
     }
   ]
 }
