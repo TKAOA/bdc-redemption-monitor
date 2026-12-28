@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:06:31.554752+00:00",
+  "updated_at": "2026-12-28T14:11:50.630686+00:00",
   "filings": [
     {
       "accession": "0001104659-26-140799",
@@ -11,37 +11,21 @@
       "state": "read",
       "findings": [
         {
-          "headline": "Repurchase demand update: 5% of outstanding shares",
-          "detail": "The Fund intends to accept repurchase requests for 5% of Shares outstanding as of October 31, 2026.",
-          "evidence": "The Fund intends to accept repurchase requests for 5% of Shares outstanding as of October 31, 2026.",
+          "headline": "preliminary tender activity disclosed",
+          "detail": "tender requests 11.9% of outstanding shares/units; intended repurchases 5% of outstanding shares/units; expected fulfillment 42.1%.",
+          "evidence": "Item 4 (a)(1)(ix) of the Statement is hereby amended and supplemented by adding the following: The Fund estimates that 44,305,975 Shares, or 11.9% of Shares outstanding as of October 31, 2026, were duly tendered to the Fund before the expiration of the Offer at 4:00 p.m., Eastern Time, on December 18, 2026 and not withdrawn. The Fund intends to accept repurchase requests for 5% of Shares outstanding as of October 31, 2026. Therefore the Fund intends to repurchase 42.1% of requested amounts.",
           "category": "tender",
           "period": null,
           "metrics": {
-            "requested_percent": "5%"
+            "requested_percent": "11.9%",
+            "expected_repurchase_percent": "5%",
+            "estimated_fulfillment": "42.1%"
           },
-          "review_required": true
-        },
-        {
-          "headline": "tender offer amended",
-          "detail": "Amendment filed. The change or outcome was not reliably extracted; review the original SEC document.",
-          "evidence": "Form SC TO-I/A",
-          "category": "tender",
-          "period": null,
-          "metrics": {},
-          "review_required": true
-        },
-        {
-          "headline": "repurchase results reported",
-          "detail": "Kirkland & Ellis LLP 601 Lexington Avenue New York, New York 10022 (212) 446-4800 ​ November 19, 2026 (Date Tender Offer First Published, Sent or Given to Security Holders) ​ ​ ☐ Check the box if the filing relates solely to preli",
-          "evidence": "Kirkland & Ellis LLP 601 Lexington Avenue New York, New York 10022 (212) 446-4800 ​ November 19, 2026 (Date Tender Offer First Published, Sent or Given to Security Holders) ​ ​ ☐ Check the box if the filing relates solely to preliminary communications made before commencement of a tender offer. ​ Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ​ ☒ issuer tender offer subject to Rule 13e-4. ​ ☐ going-private transaction subject to Rule 13e-3. ​ ☐ am",
-          "category": "corporate",
-          "period": null,
-          "metrics": {},
           "review_required": true
         }
       ],
-      "exhibit_enrichment_version": 7,
-      "parser_version": 9,
+      "exhibit_enrichment_version": 8,
+      "parser_version": 10,
       "feeds": [
         "results"
       ]
@@ -103,7 +87,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 9
+      "parser_version": 10
     },
     {
       "accession": "0001193125-26-505271",
@@ -114,6 +98,17 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1851322/000119312526505271/d209612dsctoia.htm",
       "state": "read",
       "findings": [
+        {
+          "headline": "preliminary tender activity disclosed",
+          "detail": "tender requests 50.5% of outstanding shares/units.",
+          "evidence": "Due to the oversubscription of the Offer, based on the final count by the Company’s transfer agent, the Company accepted for purchase on a pro rata basis approximately 50.5% of the Units validly tendered and not properly withdrawn prior to the expiration of the Offer.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_percent": "50.5%"
+          },
+          "review_required": true
+        },
         {
           "headline": "repurchase figures disclosed · review",
           "detail": "offer limit percent: 5% · expiration date: December 4, 2026",
@@ -130,8 +125,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 9,
-      "exhibit_enrichment_version": 7
+      "parser_version": 10,
+      "exhibit_enrichment_version": 8
     },
     {
       "accession": "0001193125-26-505004",
@@ -203,8 +198,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 9,
-      "exhibit_enrichment_version": 7
+      "parser_version": 10,
+      "exhibit_enrichment_version": 8
     },
     {
       "accession": "0001193125-26-504338",
@@ -229,6 +224,17 @@
           "review_required": true
         },
         {
+          "headline": "preliminary tender activity disclosed",
+          "detail": "tender requests 4.9% of outstanding shares/units.",
+          "evidence": "The Company estimates that approximately 9.2 million of Shares, or 4.9% of the outstanding Shares as of September 30, 2026, were validly tendered and not withdrawn in the Offer.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_percent": "4.9%"
+          },
+          "review_required": true
+        },
+        {
           "headline": "fund changed offer terms",
           "detail": "Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to ",
           "evidence": "Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to Rule 13e-3. ☐ amendment to Schedule 13D under Rule 13d-2.",
@@ -241,8 +247,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 9,
-      "exhibit_enrichment_version": 7
+      "parser_version": 10,
+      "exhibit_enrichment_version": 8
     },
     {
       "accession": "0001193125-26-503260",
@@ -294,7 +300,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 9
+      "parser_version": 10
     },
     {
       "accession": "0001140361-26-048247",
@@ -348,7 +354,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 9
+      "parser_version": 10
     },
     {
       "accession": "0001913724-26-000045",
@@ -384,7 +390,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 9
+      "parser_version": 10
     },
     {
       "accession": "0001193125-26-493327",
@@ -415,6 +421,17 @@
           "review_required": true
         },
         {
+          "headline": "preliminary tender activity disclosed",
+          "detail": "tender requests 55.0% of outstanding shares/units.",
+          "evidence": "The Offer expired at 12:01 a.m., Eastern Time, on December 4, 2026 and, the Company accepted for purchase approximately 55.0% of the Units of the Company that were validly tendered and not withdrawn prior to the expiration of the Offer on a pro rated basis.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_percent": "55.0%"
+          },
+          "review_required": true
+        },
+        {
           "headline": "repurchase figures disclosed · review",
           "detail": "expiration date: December 4, 2026",
           "evidence": "The Offer expired at 12:01 a.m., Eastern Time, on December 4, 2026 and, the Company accepted for purchase approximately 55.0% of the Units of the Company that were validly tendered and not withdrawn prior to the expiration of the Offer on a pro rated basis.",
@@ -429,8 +446,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 9,
-      "exhibit_enrichment_version": 7
+      "parser_version": 10,
+      "exhibit_enrichment_version": 8
     },
     {
       "accession": "0001580642-26-008183",
@@ -442,17 +459,19 @@
       "state": "read",
       "findings": [
         {
-          "headline": "tender offer amended",
-          "detail": "Amendment filed. The change or outcome was not reliably extracted; review the original SEC document.",
-          "evidence": "Form SC TO-I/A",
+          "headline": "preliminary tender activity disclosed",
+          "detail": "expected fulfillment 100%.",
+          "evidence": "1 The Fund will honor all tenders for the latest quarterly repurchase period, which ended December 3, 2026.",
           "category": "tender",
           "period": null,
-          "metrics": {},
+          "metrics": {
+            "estimated_fulfillment": "100%"
+          },
           "review_required": true
         }
       ],
-      "exhibit_enrichment_version": 7,
-      "parser_version": 9,
+      "exhibit_enrichment_version": 8,
+      "parser_version": 10,
       "feeds": [
         "results"
       ]
@@ -481,8 +500,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 9,
-      "exhibit_enrichment_version": 7
+      "parser_version": 10,
+      "exhibit_enrichment_version": 8
     },
     {
       "accession": "0001213900-26-126661",
@@ -511,8 +530,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 9,
-      "exhibit_enrichment_version": 7
+      "parser_version": 10,
+      "exhibit_enrichment_version": 8
     },
     {
       "accession": "0001742313-26-000072",
@@ -540,8 +559,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 9,
-      "exhibit_enrichment_version": 7
+      "parser_version": 10,
+      "exhibit_enrichment_version": 8
     }
   ]
 }
