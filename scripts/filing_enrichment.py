@@ -2,6 +2,7 @@
 import json,re
 from urllib.parse import quote
 from filing_parser import html_text
+from tender_engine import merge as _shared_merge, extract as _shared_extract
 
 def _evidence(headline,detail,excerpt,metrics):
  return {'headline':headline,'detail':detail[:230],'evidence':excerpt[:550],'category':'tender','period':None,'metrics':metrics,'review_required':True}
@@ -45,6 +46,8 @@ def _unit_tender_update(text):
  return [_evidence(headline,'; '.join(parts)+'.',evidence,metrics)]
 
 def _from_exhibit(text):
+ general=_shared_extract(text)
+ if general:return general
  units=_unit_tender_update(text)
  if units:return units
  _oaktree=_oaktree_tender_update(text)
@@ -89,5 +92,5 @@ def enrich_tender_amendment(record,existing,fetch):
  for name in candidates[:4]:
   try:extra=_from_exhibit(html_text(fetch(base+'/'+quote(name))))
   except Exception:continue
-  if extra:return extra+[x for x in existing if x.get('headline')!='tender offer amended'][:2]
+  if extra:return _shared_merge(extra+[x for x in existing if x.get('headline')!='tender offer amended'][:2], ' '.join(x.get('evidence','') for x in extra))
  return existing
