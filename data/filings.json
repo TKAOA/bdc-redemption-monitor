@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T11:49:33.530159+00:00",
+  "updated_at": "2026-12-28T12:27:07.578929+00:00",
   "cutoff": "2026-11-28",
-  "fund_count": 29,
+  "fund_count": 30,
   "pending": 0,
   "errors": [],
   "filings": [
@@ -29,7 +29,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001911321-26-000050",
@@ -55,7 +55,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001872371-26-000023",
@@ -88,7 +88,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001628280-26-081111",
@@ -112,7 +112,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001140361-26-049452",
@@ -136,7 +136,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001869453-26-000074",
@@ -160,7 +160,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001812554-26-000070",
@@ -184,7 +184,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001628280-26-080898",
@@ -219,7 +219,31 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
+    },
+    {
+      "accession": "0001580642-26-008549",
+      "fund": "New Mountain Private Credit Fund",
+      "cik": "2037804",
+      "form": "8-K",
+      "filing_date": "2026-12-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/2037804/000158064226008549/newcred-8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "distribution announced",
+          "detail": "December 2026 Distribution On December 22, 2026 , the Board of Trustees of New Mountain Private Credit Fund (the “Company”) declared a regular distribution in the amount of $0.19 per common share of beneficial interest (the “Share",
+          "evidence": "December 2026 Distribution On December 22, 2026 , the Board of Trustees of New Mountain Private Credit Fund (the “Company”) declared a regular distribution in the amount of $0.19 per common share of beneficial interest (the “Shares”), payable to shareholders of record as of the open of business on December 31, 2026 to be paid on or about January 29, 2027 .",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
+      "parser_version": 5,
+      "feeds": [
+        "quarterly"
+      ]
     },
     {
       "accession": "0001193125-26-506809",
@@ -243,7 +267,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001859919-26-000109",
@@ -267,7 +291,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001803498-26-000069",
@@ -291,7 +315,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-505277",
@@ -350,7 +374,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-505271",
@@ -372,31 +396,13 @@
             "expiration_date": "December 4, 2026"
           },
           "review_required": true
-        },
-        {
-          "headline": "repurchase results reported",
-          "detail": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☒ FINAL AMENDMENT TO TENDER OFFER STATEMENT This Amendment No.",
-          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☒ FINAL AMENDMENT TO TENDER OFFER STATEMENT This Amendment No.",
-          "category": "corporate",
-          "period": null,
-          "metrics": {},
-          "review_required": true
-        },
-        {
-          "headline": "fund changed offer terms",
-          "detail": "20549 SCHEDULE TO TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
-          "evidence": "20549 SCHEDULE TO TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
-          "category": "corporate",
-          "period": null,
-          "metrics": {},
-          "review_required": true
         }
       ],
       "feeds": [
         "results"
       ],
-      "parser_version": 4,
-      "exhibit_enrichment_version": 2
+      "parser_version": 5,
+      "exhibit_enrichment_version": 3
     },
     {
       "accession": "0001193125-26-505250",
@@ -420,7 +426,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-505207",
@@ -444,7 +450,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-505034",
@@ -468,7 +474,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-505004",
@@ -528,15 +534,6 @@
           "review_required": true
         },
         {
-          "headline": "repurchase results reported",
-          "detail": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☒ FINAL AMENDMENT TO TENDER OFFER STATEMENT This Final Amendment (this “Final Amendment”) amends and supplements the Issuer Tend",
-          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☒ FINAL AMENDMENT TO TENDER OFFER STATEMENT This Final Amendment (this “Final Amendment”) amends and supplements the Issuer Tender Offer Statement on Schedule TO filed by John Hancock Comvest Private Income Fund (the “Fund”) with the U.S.",
-          "category": "corporate",
-          "period": null,
-          "metrics": {},
-          "review_required": true
-        },
-        {
           "headline": "fund changed offer terms",
           "detail": "1) (Rule 13e-4) (Final Amendment) TENDER OFFER STATEMENT PURSUANT TO SECTION 14(D)(1) OR 13(E)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 John Hancock Comvest Private Income Fund (Name of Issuer) John Hancock Comvest Private Income",
           "evidence": "1) (Rule 13e-4) (Final Amendment) TENDER OFFER STATEMENT PURSUANT TO SECTION 14(D)(1) OR 13(E)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 John Hancock Comvest Private Income Fund (Name of Issuer) John Hancock Comvest Private Income Fund (Name of Person(s) Filing Statement) Class I Shares of Beneficial Interest (Title of Class of Securities) 03116F309 (CUSIP Number of class of securities) Class S Shares of Beneficial Interest (Title of Class of Securities) 03116F101 (CUSIP Number of class of securities) Class D Shares of Beneficial Interest (Titl",
@@ -549,8 +546,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 4,
-      "exhibit_enrichment_version": 2
+      "parser_version": 5,
+      "exhibit_enrichment_version": 3
     },
     {
       "accession": "0001193125-26-504756",
@@ -574,7 +571,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-504338",
@@ -599,15 +596,6 @@
           "review_required": true
         },
         {
-          "headline": "repurchase results reported",
-          "detail": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ AMENDMENT TO TENDER OFFER STATEMENT This Amendment No.",
-          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ AMENDMENT TO TENDER OFFER STATEMENT This Amendment No.",
-          "category": "corporate",
-          "period": null,
-          "metrics": {},
-          "review_required": true
-        },
-        {
           "headline": "fund changed offer terms",
           "detail": "Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to ",
           "evidence": "Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to Rule 13e-3. ☐ amendment to Schedule 13D under Rule 13d-2.",
@@ -620,8 +608,8 @@
       "feeds": [
         "results"
       ],
-      "parser_version": 4,
-      "exhibit_enrichment_version": 2
+      "parser_version": 5,
+      "exhibit_enrichment_version": 3
     },
     {
       "accession": "0001104659-26-139637",
@@ -645,7 +633,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001104659-26-139632",
@@ -669,7 +657,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001628280-26-080408",
@@ -693,7 +681,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-503443",
@@ -717,7 +705,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-503260",
@@ -769,7 +757,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-502098",
@@ -793,7 +781,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-501753",
@@ -817,7 +805,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001872371-26-000019",
@@ -909,7 +897,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-500446",
@@ -933,7 +921,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001628280-26-079463",
@@ -957,7 +945,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-499452",
@@ -983,7 +971,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001140361-26-048247",
@@ -1037,7 +1025,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-495906",
@@ -1061,7 +1049,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001104659-26-136895",
@@ -1085,7 +1073,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001104659-26-136894",
@@ -1109,7 +1097,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001913724-26-000045",
@@ -1145,7 +1133,7 @@
         "quarterly",
         "results"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-493327",
@@ -1157,6 +1145,25 @@
       "state": "read",
       "findings": [
         {
+          "headline": "repurchase requests fell 20%; 55.0% expected fulfillment",
+          "detail": "Q4 repurchase requests represented approximately 9.1% of outstanding units; down 20% from the previous period; 5.0% of outstanding units expected to be repurchased; approximately 55.0% of each tender request expected to be fulfill",
+          "evidence": "received repurchase requests representing approximately 9.1% (1) of units outstanding as of September 30, 2026, representing a 20% decline from the prior period and continuing the trendline of reduced repurchase requests from prior quarters. Consistent with prior quarters and as disclosed in the Company’s offer to purchase, 5.0% of outstanding units (2) will be repurchased on a prorated basis, at a price equal to the net asset value (“NAV”) per unit as of December 11, 2026, with approximately 55.0% (3) of each investor’s tender request fulfille",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_percent": "9.1%",
+            "request_decline_percent": "20%",
+            "expected_repurchase_percent": "5.0%",
+            "estimated_fulfillment": "55.0%",
+            "repeat_requests": "more than two-thirds",
+            "estimated_net_nav_impact": "$109 million",
+            "nav_impact_percent": "3.7%",
+            "annual_repurchases": "$624 million",
+            "annual_repurchases_year": "2026"
+          },
+          "review_required": true
+        },
+        {
           "headline": "repurchase figures disclosed · review",
           "detail": "expiration date: December 4, 2026",
           "evidence": "The Offer expired at 12:01 a.m., Eastern Time, on December 4, 2026 and, the Company accepted for purchase approximately 55.0% of the Units of the Company that were validly tendered and not withdrawn prior to the expiration of the Offer on a pro rated basis.",
@@ -1166,31 +1173,13 @@
             "expiration_date": "December 4, 2026"
           },
           "review_required": true
-        },
-        {
-          "headline": "repurchase results reported",
-          "detail": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ FIRST AMENDMENT TO TENDER OFFER STATEMENT This Amendment No.",
-          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ FIRST AMENDMENT TO TENDER OFFER STATEMENT This Amendment No.",
-          "category": "corporate",
-          "period": null,
-          "metrics": {},
-          "review_required": true
-        },
-        {
-          "headline": "fund changed offer terms",
-          "detail": "20549 SCHEDULE TO TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
-          "evidence": "20549 SCHEDULE TO TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
-          "category": "corporate",
-          "period": null,
-          "metrics": {},
-          "review_required": true
         }
       ],
       "feeds": [
         "results"
       ],
-      "parser_version": 4,
-      "exhibit_enrichment_version": 2
+      "parser_version": 5,
+      "exhibit_enrichment_version": 3
     },
     {
       "accession": "0001104659-26-135975",
@@ -1223,7 +1212,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001859919-26-000107",
@@ -1247,7 +1236,32 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
+    },
+    {
+      "accession": "0001580642-26-008183",
+      "fund": "New Mountain Private Credit Fund",
+      "cik": "2037804",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/2037804/000158064226008183/newcred_sctoia.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "tender offer amended",
+          "detail": "Amendment filed. The change or outcome was not reliably extracted; review the original SEC document.",
+          "evidence": "Form SC TO-I/A",
+          "category": "tender",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
+      "exhibit_enrichment_version": 3,
+      "parser_version": 5,
+      "feeds": [
+        "results"
+      ]
     },
     {
       "accession": "0001193125-26-489093",
@@ -1268,31 +1282,13 @@
             "requested_percent": "1.9%"
           },
           "review_required": true
-        },
-        {
-          "headline": "repurchase results reported",
-          "detail": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ This Amendment No.",
-          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ This Amendment No.",
-          "category": "corporate",
-          "period": null,
-          "metrics": {},
-          "review_required": true
-        },
-        {
-          "headline": "fund changed offer terms",
-          "detail": "20549 SCHEDULE TO (Rule 13e-4) TENDER OFFER STATEMENT PURSUANT TO SECTION 14(D)(1) OR 13(E)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
-          "evidence": "20549 SCHEDULE TO (Rule 13e-4) TENDER OFFER STATEMENT PURSUANT TO SECTION 14(D)(1) OR 13(E)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
-          "category": "corporate",
-          "period": null,
-          "metrics": {},
-          "review_required": true
         }
       ],
       "feeds": [
         "results"
       ],
-      "parser_version": 4,
-      "exhibit_enrichment_version": 2
+      "parser_version": 5,
+      "exhibit_enrichment_version": 3
     },
     {
       "accession": "0001193125-26-489058",
@@ -1325,7 +1321,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001213900-26-126661",
@@ -1349,31 +1345,13 @@
             "estimated_fulfillment": "55%"
           },
           "review_required": true
-        },
-        {
-          "headline": "repurchase results reported",
-          "detail": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ If applicable, check the appropriate box(es) below to designate the appropriate rule provision(s) relied upon: ☐ Rule 13e -4 (",
-          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ If applicable, check the appropriate box(es) below to designate the appropriate rule provision(s) relied upon: ☐ Rule 13e -4 (i) (Cross -Border Issuer Tender Offer) ☐ Rule 14d -1 (d) (Cross -Border Third -Party Tender Offer) This Amendment No.",
-          "category": "corporate",
-          "period": null,
-          "metrics": {},
-          "review_required": true
-        },
-        {
-          "headline": "fund changed offer terms",
-          "detail": "20549 ______________________ SCHEDULE TO (Rule 13e-4) TENDER OFFER STATEMENT PURSUANT TO SECTION 14(D)(1) OR 13(E)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
-          "evidence": "20549 ______________________ SCHEDULE TO (Rule 13e-4) TENDER OFFER STATEMENT PURSUANT TO SECTION 14(D)(1) OR 13(E)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
-          "category": "corporate",
-          "period": null,
-          "metrics": {},
-          "review_required": true
         }
       ],
       "feeds": [
         "results"
       ],
-      "parser_version": 4,
-      "exhibit_enrichment_version": 2
+      "parser_version": 5,
+      "exhibit_enrichment_version": 3
     },
     {
       "accession": "0001104659-26-134826",
@@ -1397,7 +1375,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001911321-26-000048",
@@ -1423,7 +1401,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001742313-26-000072",
@@ -1446,31 +1424,13 @@
             "purchase_value": "$117,209,646. (units as filed)"
           },
           "review_required": true
-        },
-        {
-          "headline": "repurchase results reported",
-          "detail": "Check the following box if the filing is a final amendment reporting the results of the tender offer: x If applicable, check the appropriate box(es) below to designate the appropriate rule provision(s) relied upon: o Rule 13e-4(i)",
-          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: x If applicable, check the appropriate box(es) below to designate the appropriate rule provision(s) relied upon: o Rule 13e-4(i) (Cross-Border Issuer Tender Offer) o Rule 14d-1(d) (Cross-Border Third-Party Tender Offer) FINAL AMENDMENT TO TENDER OFFER STATEMENT This Amendment No.",
-          "category": "corporate",
-          "period": null,
-          "metrics": {},
-          "review_required": true
-        },
-        {
-          "headline": "fund changed offer terms",
-          "detail": "20549 SCHEDULE TO TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
-          "evidence": "20549 SCHEDULE TO TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No.",
-          "category": "corporate",
-          "period": null,
-          "metrics": {},
-          "review_required": true
         }
       ],
       "feeds": [
         "results"
       ],
-      "parser_version": 4,
-      "exhibit_enrichment_version": 2
+      "parser_version": 5,
+      "exhibit_enrichment_version": 3
     },
     {
       "accession": "0001193125-26-486299",
@@ -1503,7 +1463,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001628280-26-076837",
@@ -1527,7 +1487,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001859919-26-000105",
@@ -1569,7 +1529,7 @@
       "feeds": [
         "offers"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001140361-26-046162",
@@ -1611,7 +1571,7 @@
       "feeds": [
         "offers"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001104659-26-133095",
@@ -1653,7 +1613,7 @@
       "feeds": [
         "offers"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001104659-26-133094",
@@ -1695,7 +1655,7 @@
       "feeds": [
         "offers"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001911066-26-000129",
@@ -1719,7 +1679,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001911066-26-000126",
@@ -1743,7 +1703,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-482198",
@@ -1767,7 +1727,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-482193",
@@ -1791,7 +1751,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-481441",
@@ -1815,7 +1775,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     },
     {
       "accession": "0001193125-26-480945",
@@ -1839,7 +1799,7 @@
       "feeds": [
         "quarterly"
       ],
-      "parser_version": 4
+      "parser_version": 5
     }
   ]
 }
