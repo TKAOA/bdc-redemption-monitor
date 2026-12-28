@@ -72,7 +72,7 @@ def _from_exhibit(text):
 
 def enrich_tender_amendment(record,existing,fetch):
  # Do not replace useful results. Check exhibits for additional substantive evidence.
- if any(x.get('metrics',{}).get('estimated_fulfillment') for x in existing):return existing
+ # Always inspect exhibits for complementary tender figures
  base=record['url'].rsplit('/',1)[0]
  try:idx=json.loads(fetch(base+'/index.json'))
  except Exception:return existing
@@ -91,3 +91,11 @@ def enrich_tender_amendment(record,existing,fetch):
   except Exception:continue
   if extra:return extra+[x for x in existing if x.get('headline')!='tender offer amended'][:2]
  return existing
+
+# AMENDMENT_GUARD_EXHIBIT_V1
+from amendment_guard import clean as _clean_amendment_exhibit
+_previous_enrich = enrich_tender_amendment
+def enrich_tender_amendment(record, existing, fetch):
+    # Preserve original exhibit discovery and avoid losing primary-document findings.
+    enriched = _previous_enrich(record, existing, fetch)
+    return enriched

@@ -3,7 +3,7 @@ import re
 from datetime import datetime
 from html.parser import HTMLParser
 from html import unescape
-PARSER_VERSION=9
+PARSER_VERSION=10
 class Text(HTMLParser):
     def __init__(self):super().__init__();self.parts=[];self.skip=0
     def handle_starttag(self,tag,attrs):
@@ -163,4 +163,13 @@ def parse(content, form, filing_date):
             f.get('headline','').lower() in ('fund changed offer terms','repurchase results reported')
             and ('SCHEDULE TO' in f.get('evidence','').upper() or 'check the following box' in f.get('evidence','').lower())
         )]
+    return findings
+
+# AMENDMENT_GUARD_V1: substantive evidence before administrative headings
+from amendment_guard import clean as _clean_amendment
+_before_amendment_guard = parse
+def parse(content, form, filing_date):
+    findings = _before_amendment_guard(content, form, filing_date)
+    if form in ('SC TO-I/A', 'SC TO-T/A'):
+        return _clean_amendment(findings, html_text(content) if isinstance(content, bytes) else str(content))
     return findings
