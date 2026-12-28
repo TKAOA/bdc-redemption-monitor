@@ -3,7 +3,7 @@ import re
 from datetime import datetime
 from html.parser import HTMLParser
 from html import unescape
-PARSER_VERSION=6
+PARSER_VERSION=7
 class Text(HTMLParser):
     def __init__(self):super().__init__();self.parts=[];self.skip=0
     def handle_starttag(self,tag,attrs):
