@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:40:38.788297+00:00",
+  "updated_at": "2026-12-28T22:44:09.948671+00:00",
   "cutoff": "2026-11-28",
   "fund_count": 30,
   "pending": 0,
@@ -126,6 +126,30 @@
           "headline": "financial results furnished · item 2.02",
           "detail": "See the SEC filing for event details.",
           "evidence": "SEC Form 8-K item 2.02",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
+      "parser_version": 10,
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001140361-26-049659",
+      "fund": "T. Rowe Price OHA Select Private Credit Fund",
+      "cik": "1901164",
+      "form": "8-K",
+      "filing_date": "2026-12-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1901164/000114036126049659/ef20088512_8-k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "regulation FD disclosure furnished · item 7.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 7.01",
           "category": "corporate",
           "period": null,
           "metrics": {},
