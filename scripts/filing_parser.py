@@ -108,3 +108,30 @@ def parse(content,form,filing_date):
 
 def results_8k(findings):
     return any(x['headline'] in ('no shares tendered','no shares accepted','tender offer expired','tender results reported') or (x.get('metrics',{}).get('requested_shares') is not None and x.get('metrics',{}).get('repurchased_shares') is not None) for x in findings)
+
+
+# BAT_REFERENCE_ADAPTER_V1
+from bat_reference_extract import spot_news as _bat_spot_news, quarterly_synopsis as _bat_quarterly_synopsis, tender_result_evidence as _bat_tender_results
+_original_parse = parse
+
+def parse(content, form, filing_date):
+    findings = _original_parse(content, form, filing_date)
+    text = html_text(content) if isinstance(content, bytes) else str(content)
+    existing = {f.get('headline', '').lower() for f in findings}
+    additions = []
+    for headline, evidence in _bat_spot_news(text, form):
+        if headline.lower() not in existing and evidence.strip():
+            additions.append(finding(headline, evidence[:260], evidence[:650], 'corporate'))
+            existing.add(headline.lower())
+    if form in ('10-Q', '10-K'):
+        for label, evidence in _bat_quarterly_synopsis(text):
+            if label.lower() not in existing and evidence.strip():
+                additions.append(finding(label, evidence[:260], evidence[:650], 'quarterly'))
+                existing.add(label.lower())
+    if form == '8-K':
+        for evidence in _bat_tender_results(text):
+            headline = 'tender results disclosed'
+            if headline not in existing:
+                additions.insert(0, finding(headline, evidence[:260], evidence[:650], 'result'))
+                existing.add(headline)
+    return (findings + additions)[:8]
