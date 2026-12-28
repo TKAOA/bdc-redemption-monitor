@@ -3,7 +3,7 @@ import re
 from datetime import datetime
 from html.parser import HTMLParser
 from html import unescape
-PARSER_VERSION=2
+PARSER_VERSION=4
 class Text(HTMLParser):
     def __init__(self):super().__init__();self.parts=[];self.skip=0
     def handle_starttag(self,tag,attrs):
@@ -145,3 +145,11 @@ def parse(content, form, filing_date):
     findings = _before_option1_parse(content, form, filing_date)
     text = html_text(content) if isinstance(content, bytes) else str(content)
     return _interpret_findings(findings, text, form)
+
+# Context-aware result classification supersedes the older keyword-only classifier.
+_prior_results_8k = results_8k
+def results_8k(findings):
+    return any(f.get('category') == 'result' and f.get('headline') not in ('tender results reported', 'tender results disclosed')
+               or f.get('headline') in ('tender results disclosed', 'tender results reported') and
+                  not any(x.get('headline') == 'Final tender results pending' for x in findings)
+               or f.get('metrics', {}).get('requested_percent') for f in findings)

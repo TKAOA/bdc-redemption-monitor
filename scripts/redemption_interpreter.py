@@ -39,4 +39,8 @@ def clean_findings(findings, text, form):
     # Avoid duplicate BAT headline when demand is already explicitly interpreted.
     if extra:
         findings=[f for f in findings if not (f.get('headline','').lower() in ('new repurchase offer announced', 'tender results reported') and pending)]
+    # The old BAT rules can misread future announcements as completed results.
+    if pending:
+        findings = [f for f in findings if not re.search(r'\b(?:results? reported|results? disclosed)\b', f.get('headline',''), re.I)
+                    and not re.search(r'expects? to announce.{0,70}results', f.get('evidence',''), re.I)]
     return (extra+findings)[:10]
