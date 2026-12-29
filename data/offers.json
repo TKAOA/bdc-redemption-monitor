@@ -1,6 +1,101 @@
 {
-  "updated_at": "2026-12-29T13:39:35.994473+00:00",
+  "updated_at": "2026-12-29T14:51:29.119889+00:00",
   "filings": [
+    {
+      "accession": "0001193125-26-511529",
+      "fund": "AB Private Lending Fund",
+      "cik": "1982701",
+      "form": "SC TO-I",
+      "filing_date": "2026-12-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1982701/000119312526511529/d191914dsctoi.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "Repurchase demand update: 5% of outstanding shares",
+          "detail": "After such anniversary, the total amount of repurchases of Shares held by EFLIC or its affiliates eligible for repurchase will be limited to no more than 1.67% of the total Shares outstanding per calendar quarter; provided that, i",
+          "evidence": "After such anniversary, the total amount of repurchases of Shares held by EFLIC or its affiliates eligible for repurchase will be limited to no more than 1.67% of the total Shares outstanding per calendar quarter; provided that, if in any quarter the total amount of aggregate repurchase requests of all classes of Shares does not exceed the overall Share repurchase plan limit of 5% of the Shares outstanding per calendar quarter, the repurchase limit on Shares held by EFLIC or its affiliates shall not apply to that quarter, and EFLIC or its affil",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_percent": "5%"
+          },
+          "review_required": true
+        },
+        {
+          "headline": "tender offer filed",
+          "detail": "New tender offer disclosed. Review the terms and dates below.",
+          "evidence": "SEC Form SC TO-I",
+          "category": "offer",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "repurchase results reported",
+          "detail": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ The information contained in the offer to purchase and the related Letter of Transmittal, respectively, as each may be amended",
+          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ The information contained in the offer to purchase and the related Letter of Transmittal, respectively, as each may be amended or supplemented from time to time, is hereby incorporated by reference in response to certain items of this Schedule TO.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "fund changed offer terms",
+          "detail": "Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to ",
+          "evidence": "Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to Rule 13e-3. ☐ amendment to Schedule 13D under Rule 13d-2.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
+      "parser_version": 10,
+      "feeds": [
+        "offers"
+      ]
+    },
+    {
+      "accession": "0001193125-26-511433",
+      "fund": "PGIM Private Credit Fund",
+      "cik": "1923622",
+      "form": "SC TO-I",
+      "filing_date": "2026-12-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1923622/000119312526511433/f47053d1.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "tender offer filed",
+          "detail": "New tender offer disclosed. Review the terms and dates below.",
+          "evidence": "SEC Form SC TO-I",
+          "category": "offer",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "repurchase results reported",
+          "detail": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ If applicable, check the appropriate box(es) below to designate the appropriate rule provision(s) relied upon: □ Rule 13e–4(i)",
+          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ If applicable, check the appropriate box(es) below to designate the appropriate rule provision(s) relied upon: □ Rule 13e–4(i) (Cross-Border Issuer Tender Offer) □ Rule 14d–1(d) (Cross-Border Third-Party Tender Offer) Item 1.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "fund changed offer terms",
+          "detail": "Check the appropriate boxes below to designate any transactions to which the statement relates: □ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. □ going-private transaction subject to ",
+          "evidence": "Check the appropriate boxes below to designate any transactions to which the statement relates: □ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. □ going-private transaction subject to Rule 13e-3. □ amendment to Schedule 13D under Rule 13d-2.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
+      "parser_version": 10,
+      "feeds": [
+        "offers"
+      ]
+    },
     {
       "accession": "0001859919-26-000105",
       "fund": "Barings Private Credit Corp",
