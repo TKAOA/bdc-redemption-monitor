@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:45:04.212112+00:00",
+  "updated_at": "2026-12-29T21:42:06.476892+00:00",
   "filings": [
     {
       "accession": "0001911066-26-000132",
@@ -41,6 +41,45 @@
       "parser_version": 10,
       "feeds": [
         "quarterly",
+        "results"
+      ]
+    },
+    {
+      "accession": "0001104659-26-141359",
+      "fund": "Ares Strategic Income Fund",
+      "cik": "1918712",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1918712/000110465926141359/tm2632535-2_sctoia.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "preliminary tender activity disclosed",
+          "detail": "tender requests 42.1% of outstanding shares/units.",
+          "evidence": "The Fund accepted for purchase 18,674,986 Shares on a pro rata basis based on the number of tendered Shares subject to “odd lot” priority for holders of fewer than 100 Shares as described in the Offer to Purchase, representing 42.1% of the Shares of the Fund that were validly tendered and not withdrawn prior to the expiration of the Offer. ​ 3.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_percent": "42.1%"
+          },
+          "review_required": true
+        },
+        {
+          "headline": "repurchase figures disclosed · review",
+          "detail": "repurchased shares: 18,674,986 · expiration date: December 18, 2026",
+          "evidence": "The Offer expired at 4:00 p.m., Eastern Time, on December 18, 2026. ​ 2. The Fund accepted for purchase 18,674,986 Shares on a pro rata basis based on the number of tendered Shares subject to “odd lot” priority for holders of fewer than 100 Shares as described in the Offer to Purchase, representing 42.1% of the Shares of the Fund that were validly tendered and not withdrawn prior to the expiration of the Offer. ​ 3.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "expiration_date": "December 18, 2026",
+            "repurchased_shares": "18,674,986"
+          },
+          "review_required": true
+        }
+      ],
+      "exhibit_enrichment_version": 8,
+      "parser_version": 10,
+      "feeds": [
         "results"
       ]
     },

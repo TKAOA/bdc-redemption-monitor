@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:45:04.212112+00:00",
+  "updated_at": "2026-12-29T21:42:06.476892+00:00",
   "cutoff": "2026-11-29",
   "fund_count": 30,
   "pending": 0,
@@ -165,6 +165,87 @@
       "parser_version": 10,
       "feeds": [
         "quarterly"
+      ]
+    },
+    {
+      "accession": "0001104659-26-141361",
+      "fund": "Golub Capital Private Credit Fund",
+      "cik": "1930087",
+      "form": "SC TO-I",
+      "filing_date": "2026-12-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1930087/000110465926141361/tm2632667d1_sctoi.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "tender offer filed",
+          "detail": "New tender offer disclosed. Review the terms and dates below.",
+          "evidence": "SEC Form SC TO-I",
+          "category": "offer",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "repurchase results reported",
+          "detail": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ¨ Item 1.",
+          "evidence": "Check the following box if the filing is a final amendment reporting the results of the tender offer: ¨ Item 1.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "fund changed offer terms",
+          "detail": "Check the appropriate boxes below to designate any transactions to which the statement relates: ¨ third-party tender offer subject to Rule 14d-1. x issuer tender offer subject to Rule 13e-4. ¨ going-private transaction subject to ",
+          "evidence": "Check the appropriate boxes below to designate any transactions to which the statement relates: ¨ third-party tender offer subject to Rule 14d-1. x issuer tender offer subject to Rule 13e-4. ¨ going-private transaction subject to Rule 13e-3. ¨ amendment to Schedule 13D under Rule 13d-2.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
+      "parser_version": 10,
+      "feeds": [
+        "offers"
+      ]
+    },
+    {
+      "accession": "0001104659-26-141359",
+      "fund": "Ares Strategic Income Fund",
+      "cik": "1918712",
+      "form": "SC TO-I/A",
+      "filing_date": "2026-12-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1918712/000110465926141359/tm2632535-2_sctoia.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "preliminary tender activity disclosed",
+          "detail": "tender requests 42.1% of outstanding shares/units.",
+          "evidence": "The Fund accepted for purchase 18,674,986 Shares on a pro rata basis based on the number of tendered Shares subject to “odd lot” priority for holders of fewer than 100 Shares as described in the Offer to Purchase, representing 42.1% of the Shares of the Fund that were validly tendered and not withdrawn prior to the expiration of the Offer. ​ 3.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "requested_percent": "42.1%"
+          },
+          "review_required": true
+        },
+        {
+          "headline": "repurchase figures disclosed · review",
+          "detail": "repurchased shares: 18,674,986 · expiration date: December 18, 2026",
+          "evidence": "The Offer expired at 4:00 p.m., Eastern Time, on December 18, 2026. ​ 2. The Fund accepted for purchase 18,674,986 Shares on a pro rata basis based on the number of tendered Shares subject to “odd lot” priority for holders of fewer than 100 Shares as described in the Offer to Purchase, representing 42.1% of the Shares of the Fund that were validly tendered and not withdrawn prior to the expiration of the Offer. ​ 3.",
+          "category": "tender",
+          "period": null,
+          "metrics": {
+            "expiration_date": "December 18, 2026",
+            "repurchased_shares": "18,674,986"
+          },
+          "review_required": true
+        }
+      ],
+      "exhibit_enrichment_version": 8,
+      "parser_version": 10,
+      "feeds": [
+        "results"
       ]
     },
     {
