@@ -107,9 +107,21 @@ def parse(content,form,filing_date):
     return events[:3]
 
 def results_8k(findings):
-    return any(x['headline'] in ('no shares tendered','no shares accepted','tender offer expired','tender results reported') or (x.get('metrics',{}).get('requested_shares') is not None and x.get('metrics',{}).get('repurchased_shares') is not None) for x in findings)
+    confirmed_results = {
+        "no shares tendered",
+        "no shares accepted",
+        "zero tender requests reported",
+        "tender results disclosed",
+    }
 
+    for finding in findings:
+        headline = finding.get("headline", "").strip().lower()
 
+        if headline in confirmed_results:
+            return True
+
+    return False
+    
 # BAT_REFERENCE_ADAPTER_V1
 from bat_reference_extract import spot_news as _bat_spot_news, quarterly_synopsis as _bat_quarterly_synopsis, tender_result_evidence as _bat_tender_results
 _original_parse = parse
