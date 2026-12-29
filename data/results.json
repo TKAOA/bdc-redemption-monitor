@@ -1,6 +1,49 @@
 {
-  "updated_at": "2026-12-29T17:45:29.356740+00:00",
+  "updated_at": "2026-12-29T18:52:38.924108+00:00",
   "filings": [
+    {
+      "accession": "0001911066-26-000132",
+      "fund": "Nuveen Churchill Private Capital Income Fund",
+      "cik": "1911066",
+      "form": "8-K",
+      "filing_date": "2026-12-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1911066/000191106626000132/ncpif-20261229.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "other corporate event disclosed · item 8.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 8.01",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "tender results disclosed",
+          "detail": "The Fund generally determines the NAV of the shares as of the last calendar day of each month within 20 business days after the last calendar day of each month, and the Fund will report the results of the tender offer, including t",
+          "evidence": "The Fund generally determines the NAV of the shares as of the last calendar day of each month within 20 business days after the last calendar day of each month, and the Fund will report the results of the tender offer, including the final dollar value of Common Shares validly tendered and not withdrawn once the NAV as of December 31, 2026 is determined.",
+          "category": "result",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        },
+        {
+          "headline": "repurchase results reported",
+          "detail": "The Fund generally determines the NAV of the shares as of the last calendar day of each month within 20 business days after the last calendar day of each month, and the Fund will report the results of the tender offer, including t",
+          "evidence": "The Fund generally determines the NAV of the shares as of the last calendar day of each month within 20 business days after the last calendar day of each month, and the Fund will report the results of the tender offer, including the final dollar value of Common Shares validly tendered and not withdrawn once the NAV as of December 31, 2026 is determined.",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
+      "parser_version": 10,
+      "feeds": [
+        "quarterly",
+        "results"
+      ]
+    },
     {
       "accession": "0001193125-26-510707",
       "fund": "Crescent Private Credit Income Corp.",
