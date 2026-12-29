@@ -3,7 +3,7 @@ import re
 from datetime import datetime
 from html.parser import HTMLParser
 from html import unescape
-PARSER_VERSION=10
+PARSER_VERSION=11
 class Text(HTMLParser):
     def __init__(self):super().__init__();self.parts=[];self.skip=0
     def handle_starttag(self,tag,attrs):
@@ -173,3 +173,11 @@ def parse(content, form, filing_date):
     if form in ('SC TO-I/A', 'SC TO-T/A'):
         return _clean_amendment(findings, html_text(content) if isinstance(content, bytes) else str(content))
     return findings
+
+# ZERO_TENDER_GUARD_V1
+from zero_tender_guard import refine as _refine_zero_tenders
+_previous_zero_parse = parse
+def parse(content, form, filing_date):
+    findings = _previous_zero_parse(content, form, filing_date)
+    text = html_text(content) if isinstance(content, bytes) else str(content)
+    return _refine_zero_tenders(findings, text, form)
