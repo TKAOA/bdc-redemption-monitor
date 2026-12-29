@@ -7,7 +7,15 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from filing_parser import html_text, parse, results_8k
+import inspect
+import filing_parser
 
+print("PARSER FILE:", filing_parser.__file__)
+print("RESULTS_8K SOURCE:")
+print(inspect.getsource(filing_parser.results_8k))
+print("DIRECT TEST:", filing_parser.results_8k([
+    {"headline": "no shares tendered"}
+]))
 
 class FilingParserTests(unittest.TestCase):
     def test_html_text_extracts_visible_content(self):
