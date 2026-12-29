@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-29T10:26:09.230560+00:00",
+  "updated_at": "2026-12-29T11:24:41.686698+00:00",
   "filings": [
+    {
+      "accession": "0001193125-26-510936",
+      "fund": "Goldman Sachs Private Credit Corp",
+      "cik": "1920145",
+      "form": "8-K",
+      "filing_date": "2026-12-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1920145/000119312526510936/d182616d8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "material agreement disclosed · item 1.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 1.01",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
+      "parser_version": 10,
+      "feeds": [
+        "quarterly"
+      ]
+    },
     {
       "accession": "0001193125-26-510778",
       "fund": "Antares Strategic Credit Fund",
