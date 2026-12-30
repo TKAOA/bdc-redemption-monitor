@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:16:12.725366+00:00",
+  "updated_at": "2026-12-30T23:11:23.476673+00:00",
   "cutoff": "2026-11-30",
   "fund_count": 30,
   "pending": 0,
@@ -18,6 +18,30 @@
           "headline": "material agreement disclosed · item 1.01",
           "detail": "See the SEC filing for event details.",
           "evidence": "SEC Form 8-K item 1.01",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
+      "parser_version": 10,
+      "feeds": [
+        "quarterly"
+      ]
+    },
+    {
+      "accession": "0001104659-26-141739",
+      "fund": "Monroe Capital Income Plus",
+      "cik": "1742313",
+      "form": "8-K",
+      "filing_date": "2026-12-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1742313/000110465926141739/tm2632974d1_8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "other corporate event disclosed · item 8.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 8.01",
           "category": "corporate",
           "period": null,
           "metrics": {},
