@@ -1,10 +1,34 @@
 {
-  "updated_at": "2026-12-30T20:18:25.190768+00:00",
+  "updated_at": "2026-12-30T21:16:09.581467+00:00",
   "cutoff": "2026-11-30",
   "fund_count": 30,
   "pending": 0,
   "errors": [],
   "filings": [
+    {
+      "accession": "0001193125-26-515216",
+      "fund": "Crescent Private Credit Income Corp.",
+      "cik": "1954360",
+      "form": "8-K",
+      "filing_date": "2026-12-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1954360/000119312526515216/d33336d8k.htm",
+      "state": "read",
+      "findings": [
+        {
+          "headline": "material agreement disclosed · item 1.01",
+          "detail": "See the SEC filing for event details.",
+          "evidence": "SEC Form 8-K item 1.01",
+          "category": "corporate",
+          "period": null,
+          "metrics": {},
+          "review_required": true
+        }
+      ],
+      "parser_version": 10,
+      "feeds": [
+        "quarterly"
+      ]
+    },
     {
       "accession": "0001913724-26-000048",
       "fund": "TPG Twin Brook Capital Income Fund",
