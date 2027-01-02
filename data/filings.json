@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T23:08:07.322077+00:00",
-  "cutoff": "2026-12-02",
+  "updated_at": "2027-01-02T00:05:42.002247+00:00",
+  "cutoff": "2026-12-03",
   "fund_count": 30,
   "pending": 0,
   "errors": [],
@@ -1989,30 +1989,6 @@
           "headline": "credit facility update",
           "detail": "On December 2, 2026, John Hancock Comvest Private Income Fund (the “Fund”) entered into a First Amendment to Senior Secured Revolving Credit Agreement (the “First Amendment”), which amends that certain Senior Secured Revolving Cre",
           "evidence": "On December 2, 2026, John Hancock Comvest Private Income Fund (the “Fund”) entered into a First Amendment to Senior Secured Revolving Credit Agreement (the “First Amendment”), which amends that certain Senior Secured Revolving Credit Agreement, dated as of December 2, 2025.",
-          "category": "corporate",
-          "period": null,
-          "metrics": {},
-          "review_required": true
-        }
-      ],
-      "feeds": [
-        "quarterly"
-      ],
-      "parser_version": 10
-    },
-    {
-      "accession": "0001628280-26-076837",
-      "fund": "TPG Twin Brook Capital Income Fund",
-      "cik": "1913724",
-      "form": "8-K",
-      "filing_date": "2026-12-02",
-      "url": "https://www.sec.gov/Archives/edgar/data/1913724/000162828026076837/agci-20261202.htm",
-      "state": "read",
-      "findings": [
-        {
-          "headline": "regulation FD disclosure furnished · item 7.01",
-          "detail": "See the SEC filing for event details.",
-          "evidence": "SEC Form 8-K item 7.01",
           "category": "corporate",
           "period": null,
           "metrics": {},
